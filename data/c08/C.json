@@ -1,0 +1,3104 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 8,
+  "stage": "C",
+  "status": "pending_HQ_review",
+  "comments": [
+    {
+      "question_id": "08-475-01",
+      "chapter": 8,
+      "reference_pages": [
+        474,
+        475
+      ],
+      "title": "高感度トロポニン",
+      "category": "検査・診断",
+      "textbook_context": "原本はAST、LDH、CK、トロポニンなどを心筋障害の検査として列挙。",
+      "medical_update": "急性心筋梗塞の評価では高感度心筋トロポニン（hs-cTn）が優先される。値の上昇・下降と心筋虚血の所見を組み合わせて診断する。トロポニン上昇だけでは心筋梗塞とは確定できない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "publication_year": "2025",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009",
+          "region": "米国",
+          "locator": "初期院内評価・心筋バイオマーカー"
+        }
+      ],
+      "comment": "急性心筋梗塞の評価では高感度心筋トロポニン（hs-cTn）が優先される。値の上昇・下降と心筋虚血の所見を組み合わせて診断する。トロポニン上昇だけでは心筋梗塞とは確定できない。"
+    },
+    {
+      "question_id": "08-477-04",
+      "chapter": 8,
+      "reference_pages": [
+        477
+      ],
+      "title": "冠動脈CTの画像再構成",
+      "category": "検査・診断",
+      "textbook_context": "原本はマルチスライスCTと冠動脈描出について説明。",
+      "medical_update": "冠動脈CTでは横断像に加え、多断面再構成（MPR）や血管走行に沿った曲面再構成を利用する。2026年のSCCT文書でもこれらの画像表示法が整理されている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Interpretation and reporting of coronary computed tomographic angiography (2026 update): An expert consensus document of the Society of Cardiovascular Computed Tomography (SCCT)",
+          "publication_year": "2026",
+          "url": "https://www.journalofcardiovascularct.com/article/S1934-5925%2826%2900480-6/fulltext",
+          "region": "国際専門学会",
+          "locator": "Image reconstruction / image display"
+        }
+      ],
+      "comment": "冠動脈CTでは横断像に加え、多断面再構成（MPR）や血管走行に沿った曲面再構成を利用する。2026年のSCCT文書でもこれらの画像表示法が整理されている。"
+    },
+    {
+      "question_id": "08-479-02",
+      "chapter": 8,
+      "reference_pages": [
+        479
+      ],
+      "title": "リウマチ熱の診断基準",
+      "category": "診断基準",
+      "textbook_context": "原本は症状とASO、炎症反応などの検査所見を記載。",
+      "medical_update": "WHOの2024年指針はリウマチ熱の診断にJones基準を推奨する。先行するA群溶連菌感染の証拠と主要・副次所見を組み合わせ、心エコーによる無症候性心炎も評価する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease (Summary of recommendations)",
+          "publication_year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK609692/",
+          "region": "WHO",
+          "locator": "Diagnosis of rheumatic fever"
+        },
+        {
+          "name": "WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease, section 4.5 / revised Jones criteria",
+          "publication_year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK609686/",
+          "region": "WHO",
+          "locator": "4.5、改訂Jones基準"
+        }
+      ],
+      "comment": "WHOの2024年指針はリウマチ熱の診断にJones基準を推奨する。先行するA群溶連菌感染の証拠と主要・副次所見を組み合わせ、心エコーによる無症候性心炎も評価する。"
+    },
+    {
+      "question_id": "08-479-03",
+      "chapter": 8,
+      "reference_pages": [
+        479
+      ],
+      "title": "リウマチ熱の再発予防",
+      "category": "治療・予防",
+      "textbook_context": "原本はペニシリン、抗炎症薬、ステロイドを治療として記載。",
+      "medical_update": "急性期の治療に加え、再発予防も重要である。WHOの2024年指針は長期の抗菌薬予防投与を推奨し、ベンザチンベンジルペニシリン筋注を第一選択としている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "WHO guideline on the prevention and diagnosis of rheumatic fever and rheumatic heart disease (Summary of recommendations)",
+          "publication_year": "2024",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK609692/",
+          "region": "WHO",
+          "locator": "Antibiotic prophylaxis for the prevention of recurrent rheumatic fever, recommendations 1, 4, 5"
+        }
+      ],
+      "comment": "急性期の治療に加え、再発予防も重要である。WHOの2024年指針は長期の抗菌薬予防投与を推奨し、ベンザチンベンジルペニシリン筋注を第一選択としている。"
+    },
+    {
+      "question_id": "08-481-01",
+      "chapter": 8,
+      "reference_pages": [
+        481
+      ],
+      "title": "僧帽弁狭窄症の重症度評価",
+      "category": "診断基準",
+      "textbook_context": "原本の弁口面積による重症度区分に対する補足。",
+      "medical_update": "2025年欧州指針では僧帽弁口面積1.5 cm²以下を臨床的に重要な重症リウマチ性僧帽弁狭窄症の目安とする。症状、平均圧較差、肺動脈圧、弁の形態も考慮して治療を判断する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "第10章、図14・経皮的交連切開術の適応"
+        }
+      ],
+      "comment": "2025年欧州指針では僧帽弁口面積1.5 cm²以下を臨床的に重要な重症リウマチ性僧帽弁狭窄症の目安とする。症状、平均圧較差、肺動脈圧、弁の形態も考慮して治療を判断する。"
+    },
+    {
+      "question_id": "08-481-02",
+      "chapter": 8,
+      "reference_pages": [
+        481
+      ],
+      "title": "僧帽弁狭窄症と抗凝固療法",
+      "category": "薬剤選択",
+      "textbook_context": "原本は心房細動合併時の抗凝固療法を記載。",
+      "medical_update": "心房細動に合併する中等度以上の僧帽弁狭窄症では、直接作用型経口抗凝固薬（DOAC）よりワルファリンなどのビタミンK拮抗薬を用いる。心房細動でも基礎弁膜症によって薬剤選択が異なる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "第5章、弁膜症と心房細動の抗凝固管理（弁口面積2.0 cm²以下はDOAC推奨の例外）"
+        }
+      ],
+      "comment": "心房細動に合併する中等度以上の僧帽弁狭窄症では、直接作用型経口抗凝固薬（DOAC）よりワルファリンなどのビタミンK拮抗薬を用いる。心房細動でも基礎弁膜症によって薬剤選択が異なる。"
+    },
+    {
+      "question_id": "08-481-05",
+      "chapter": 8,
+      "reference_pages": [
+        482,
+        483
+      ],
+      "title": "僧帽弁逆流の定量評価",
+      "category": "検査・診断",
+      "textbook_context": "原本P483は逆流ジェットの到達範囲による重症度評価を提示。",
+      "medical_update": "僧帽弁逆流の重症度はジェットの到達距離だけで判断しない。有効逆流弁口面積、逆流量、逆流率や左房・左室の変化を組み合わせ、逆流の原因も考慮する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "9.1.2.1 心エコー評価、9.2.2 二次性逆流の評価"
+        }
+      ],
+      "comment": "僧帽弁逆流の重症度はジェットの到達距離だけで判断しない。有効逆流弁口面積、逆流量、逆流率や左房・左室の変化を組み合わせ、逆流の原因も考慮する。"
+    },
+    {
+      "question_id": "08-483-01",
+      "chapter": 8,
+      "reference_pages": [
+        483
+      ],
+      "title": "僧帽弁のカテーテル治療",
+      "category": "治療技術",
+      "textbook_context": "原本は弁形成術と弁置換術を中心に記載。",
+      "medical_update": "僧帽弁閉鎖不全症では、手術リスクが高い重症例などに経カテーテル僧帽弁接合不全修復術（M-TEER）が用いられる。弁尖をクリップなどで接合し逆流を減らす治療で、日本では2018年に経カテーテル治療が導入された。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "9.1.4、9.2 二次性僧帽弁逆流"
+        },
+        {
+          "name": "JCS/JSCS/JATS/JSVS 2020 Guidelines on the Management of Valvular Heart Disease",
+          "publication_year": "2020",
+          "url": "https://www.jstage.jst.go.jp/article/circj/84/11/84_CJ-20-0135/_html/-char/ja",
+          "region": "日本",
+          "locator": "序文、経カテーテル治療の導入"
+        }
+      ],
+      "comment": "僧帽弁閉鎖不全症では、手術リスクが高い重症例などに経カテーテル僧帽弁接合不全修復術（M-TEER）が用いられる。弁尖をクリップなどで接合し逆流を減らす治療で、日本では2018年に経カテーテル治療が導入された。"
+    },
+    {
+      "question_id": "08-483-04",
+      "chapter": 8,
+      "reference_pages": [
+        484
+      ],
+      "title": "大動脈弁狭窄症の重症度基準",
+      "category": "診断基準",
+      "textbook_context": "原本は左室・大動脈間の圧較差と弁口面積で旧重症度を区分。",
+      "medical_update": "2025年欧州指針では高圧較差型の重症大動脈弁狭窄症の一致基準を最大血流速度4.0 m/s以上、平均圧較差40 mmHg以上、弁口面積1.0 cm²以下とする。低流量・低圧較差型は別に評価する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "第8章、図6・一致基準と不一致基準"
+        }
+      ],
+      "comment": "2025年欧州指針では高圧較差型の重症大動脈弁狭窄症の一致基準を最大血流速度4.0 m/s以上、平均圧較差40 mmHg以上、弁口面積1.0 cm²以下とする。低流量・低圧較差型は別に評価する。"
+    },
+    {
+      "question_id": "08-483-05",
+      "chapter": 8,
+      "reference_pages": [
+        484
+      ],
+      "title": "TAVIの適応拡大",
+      "category": "治療適応",
+      "textbook_context": "原本は手術不適応例に対するTAVIを説明。",
+      "medical_update": "TAVIは手術不能例だけの治療ではない。2025年欧州指針では重症の三尖大動脈弁狭窄症で、弁形態が適し経大腿動脈治療が可能な70歳以上にTAVIを推奨する。日本の2020年指針では80歳以上をTAVI優先の目安としている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "8.5、治療法選択（経大腿動脈アプローチが可能な症例）"
+        },
+        {
+          "name": "JCS/JSCS/JATS/JSVS 2020 Guidelines on the Management of Valvular Heart Disease",
+          "publication_year": "2020",
+          "url": "https://www.jstage.jst.go.jp/article/circj/84/11/84_CJ-20-0135/_html/-char/ja",
+          "region": "日本",
+          "locator": "大動脈弁狭窄症、TAVIとSAVRの選択"
+        },
+        {
+          "name": "国立循環器病研究センター 経カテーテル大動脈弁植え込み術（TAVI）",
+          "publication_year": "公表年不明（2020年国内指針の解説）",
+          "url": "https://www.ncvc.go.jp/static/tavi/",
+          "region": "日本",
+          "locator": "年齢に関係なくTAVIは受けられますか？"
+        }
+      ],
+      "comment": "TAVIは手術不能例だけの治療ではない。2025年欧州指針では重症の三尖大動脈弁狭窄症で、弁形態が適し経大腿動脈治療が可能な70歳以上にTAVIを推奨する。日本の2020年指針では80歳以上をTAVI優先の目安としている。"
+    },
+    {
+      "question_id": "08-485-05",
+      "chapter": 8,
+      "reference_pages": [
+        486
+      ],
+      "title": "大動脈弁逆流と手術時期",
+      "category": "検査・治療",
+      "textbook_context": "原本は逆流ジェットの範囲、Sellers分類、弁置換を記載。",
+      "medical_update": "大動脈弁逆流は心エコーの複数の所見を組み合わせて重症度を判定する。治療時期は逆流の程度だけでなく、症状、左室径・容積、左室駆出率、大動脈径も考慮する。必要に応じ心臓MRIで補足する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC/EACTS Guidelines for the management of valvular heart disease",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/44/4635/8234488",
+          "region": "欧州",
+          "locator": "7.2 画像評価・7.4 手術適応"
+        }
+      ],
+      "comment": "大動脈弁逆流は心エコーの複数の所見を組み合わせて重症度を判定する。治療時期は逆流の程度だけでなく、症状、左室径・容積、左室駆出率、大動脈径も考慮する。必要に応じ心臓MRIで補足する。"
+    },
+    {
+      "question_id": "08-487-02",
+      "chapter": 8,
+      "reference_pages": [
+        487,
+        488
+      ],
+      "title": "心室中隔欠損症と閉鎖適応",
+      "category": "治療適応",
+      "textbook_context": "原本は欠損孔の大きさ、短絡、肺高血圧への進行を説明。",
+      "medical_update": "成人の心室中隔欠損症では欠損孔の大きさだけでなく、肺体血流比（Qp/Qs）、左室の容量負荷、肺血管抵抗を評価する。肺血管抵抗が上昇した例では閉鎖術の適応を専門医が慎重に判断する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
+          "publication_year": "2025",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2025.09.006",
+          "region": "米国",
+          "locator": "Ventricular septal defect: recommendations for closure and pulmonary arterial hypertension"
+        }
+      ],
+      "comment": "成人の心室中隔欠損症では欠損孔の大きさだけでなく、肺体血流比（Qp/Qs）、左室の容量負荷、肺血管抵抗を評価する。肺血管抵抗が上昇した例では閉鎖術の適応を専門医が慎重に判断する。"
+    },
+    {
+      "question_id": "08-487-05",
+      "chapter": 8,
+      "reference_pages": [
+        488
+      ],
+      "title": "感染性心内膜炎の予防",
+      "category": "治療・予防",
+      "textbook_context": "原本は心室中隔欠損症の合併症として感染性心内膜炎を挙げる。",
+      "medical_update": "日本の2026年感染性心内膜炎指針では、未修復の心室中隔欠損症などは歯科侵襲処置前の予防的抗菌薬投与を考慮する。根治術後6か月以上経過し残存短絡がない例は低リスクとされ、予防投与は推奨されない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本循環器学会 2026年改訂版 感染性心内膜炎診療ガイドライン（2026年5月29日更新）",
+          "publication_year": "2026",
+          "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf",
+          "region": "日本",
+          "locator": "推奨表16（p.68）、推奨表17（p.71）"
+        }
+      ],
+      "comment": "日本の2026年感染性心内膜炎指針では、未修復の心室中隔欠損症などは歯科侵襲処置前の予防的抗菌薬投与を考慮する。根治術後6か月以上経過し残存短絡がない例は低リスクとされ、予防投与は推奨されない。"
+    },
+    {
+      "question_id": "08-489-01",
+      "chapter": 8,
+      "reference_pages": [
+        489,
+        490
+      ],
+      "title": "心房中隔欠損症の閉鎖適応",
+      "category": "治療適応",
+      "textbook_context": "原本は短絡量と右心系への負荷、外科治療・経皮的閉鎖を記載。",
+      "medical_update": "2025年米国指針では成人の二次孔型心房中隔欠損症で、解剖学的に適した例にはカテーテル閉鎖を優先する。閉鎖の適応は短絡量、右室拡大、肺血管抵抗、左心疾患の有無から判断する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
+          "publication_year": "2025",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006",
+          "region": "米国",
+          "locator": "4.1.1 Atrial Septal Defect（2025年オンライン公表、2026年誌面掲載）"
+        }
+      ],
+      "comment": "2025年米国指針では成人の二次孔型心房中隔欠損症で、解剖学的に適した例にはカテーテル閉鎖を優先する。閉鎖の適応は短絡量、右室拡大、肺血管抵抗、左心疾患の有無から判断する。"
+    },
+    {
+      "question_id": "08-493-04",
+      "chapter": 8,
+      "reference_pages": [
+        493,
+        494
+      ],
+      "title": "ファロー四徴症の術後管理",
+      "category": "治療・長期管理",
+      "textbook_context": "原本は根治術と姑息術を中心に記載。",
+      "medical_update": "ファロー四徴症は根治術後も肺動脈弁逆流や右室拡大が問題となる。2025年米国指針では心エコーや心臓MRIで評価し、適応例に外科的または経カテーテル肺動脈弁置換術を検討する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
+          "publication_year": "2025",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006",
+          "region": "米国",
+          "locator": "4.3.5 Tetralogy of Fallot（2025年オンライン公表、2026年誌面掲載）"
+        }
+      ],
+      "comment": "ファロー四徴症は根治術後も肺動脈弁逆流や右室拡大が問題となる。2025年米国指針では心エコーや心臓MRIで評価し、適応例に外科的または経カテーテル肺動脈弁置換術を検討する。"
+    },
+    {
+      "question_id": "08-493-05",
+      "chapter": 8,
+      "reference_pages": [
+        494,
+        495
+      ],
+      "title": "アイゼンメンゲル症候群の薬物療法",
+      "category": "治療",
+      "textbook_context": "原本は短絡閉鎖術の禁忌を記載。",
+      "medical_update": "アイゼンメンゲル症候群では短絡の閉鎖は禁忌である。2025年米国指針では症状のある成人に肺動脈性肺高血圧症治療薬（エンドセリン受容体拮抗薬やPDE5阻害薬）を用いる選択肢が示されている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/HRS/ISACHD/SCAI Guideline for the Management of Adults With Congenital Heart Disease",
+          "publication_year": "2025",
+          "url": "https://www.jacc.org/doi/10.1016/j.jacc.2025.09.006",
+          "region": "米国",
+          "locator": "4.4.6 Eisenmenger Syndrome（2025年オンライン公表、2026年誌面掲載）"
+        }
+      ],
+      "comment": "アイゼンメンゲル症候群では短絡の閉鎖は禁忌である。2025年米国指針では症状のある成人に肺動脈性肺高血圧症治療薬（エンドセリン受容体拮抗薬やPDE5阻害薬）を用いる選択肢が示されている。"
+    },
+    {
+      "question_id": "08-495-05",
+      "chapter": 8,
+      "reference_pages": [
+        496
+      ],
+      "title": "高血圧の診断基準と降圧目標",
+      "category": "診断・治療基準",
+      "textbook_context": "原本の血圧分類表は2014年版指針を参照。",
+      "medical_update": "日本の2025年指針では高血圧の診断基準は診察室140/90 mmHg以上、家庭135/85 mmHg以上である。降圧目標は原則それぞれ130/80、125/75 mmHg未満で、忍容性を考慮する。診断基準と治療目標は異なる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本高血圧学会：高血圧管理・治療ガイドライン2025 発刊のお知らせ",
+          "publication_year": "2025",
+          "url": "https://www.jpnsh.jp/topics/827.html",
+          "region": "日本",
+          "locator": "降圧目標の改訂"
+        },
+        {
+          "name": "厚生労働省 第15回循環器病対策推進協議会 資料1",
+          "publication_year": "2025",
+          "url": "https://www.mhlw.go.jp/content/10905000/001580087.pdf#page=3",
+          "region": "日本",
+          "locator": "p.2 血圧に関する指標等について（2025年10月17日）"
+        }
+      ],
+      "comment": "日本の2025年指針では高血圧の診断基準は診察室140/90 mmHg以上、家庭135/85 mmHg以上である。降圧目標は原則それぞれ130/80、125/75 mmHg未満で、忍容性を考慮する。診断基準と治療目標は異なる。"
+    },
+    {
+      "question_id": "08-497-02",
+      "chapter": 8,
+      "reference_pages": [
+        497
+      ],
+      "title": "原発性アルドステロン症の発見",
+      "category": "検査・診断",
+      "textbook_context": "原本は内分泌性高血圧の原因疾患を列挙。",
+      "medical_update": "2025年の内分泌学会指針は、全高血圧患者で原発性アルドステロン症のスクリーニングを条件付きで提案している。アルドステロンとレニンの測定が基本で、低カリウム血症がない例も対象となる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Primary Aldosteronism: An Endocrine Society Clinical Practice Guideline",
+          "publication_year": "2025",
+          "url": "https://www.endocrine.org/clinical-practice-guidelines/primary-aldosteronism-2",
+          "region": "国際専門学会",
+          "locator": "Recommendation 1, 3"
+        }
+      ],
+      "comment": "2025年の内分泌学会指針は、全高血圧患者で原発性アルドステロン症のスクリーニングを条件付きで提案している。アルドステロンとレニンの測定が基本で、低カリウム血症がない例も対象となる。"
+    },
+    {
+      "question_id": "08-497-04",
+      "chapter": 8,
+      "reference_pages": [
+        498
+      ],
+      "title": "腎デナベーションという治療選択肢",
+      "category": "新規治療",
+      "textbook_context": "原本は生活習慣改善と降圧薬を中心に記載。",
+      "medical_update": "日本の2025年高血圧指針では、治療抵抗性高血圧に対する補助療法として腎デナベーションが新たな選択肢となり得る。腎動脈周囲の交感神経を標的とするカテーテル治療で、薬物療法に代わる一律の治療ではない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本循環器学会：腎デナベーションシステムの適正使用に向けた3学会合意事項について",
+          "publication_year": "2025",
+          "url": "https://www.j-circ.or.jp/topics/appropriate_use_of_renal_denervation_systems/",
+          "region": "日本",
+          "locator": "JSH2025における位置付け"
+        }
+      ],
+      "comment": "日本の2025年高血圧指針では、治療抵抗性高血圧に対する補助療法として腎デナベーションが新たな選択肢となり得る。腎動脈周囲の交感神経を標的とするカテーテル治療で、薬物療法に代わる一律の治療ではない。"
+    },
+    {
+      "question_id": "08-499-04",
+      "chapter": 8,
+      "reference_pages": [
+        499,
+        500
+      ],
+      "title": "腎動脈狭窄の血行再建適応",
+      "category": "治療適応",
+      "textbook_context": "原本は経皮的腎動脈形成術と薬物療法を記載。",
+      "medical_update": "動脈硬化性腎動脈狭窄では、ステント治療が薬物療法より有利とは限らない。AHAの2022年声明では一律の血行再建を避け、反復する急性肺水腫など、利益が見込まれる高リスク例を選択して検討する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Revascularization for Renovascular Disease: A Scientific Statement From the American Heart Association",
+          "publication_year": "2022",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11731842/",
+          "region": "米国",
+          "locator": "Randomized clinical trials / Congestive heart failure"
+        }
+      ],
+      "comment": "動脈硬化性腎動脈狭窄では、ステント治療が薬物療法より有利とは限らない。AHAの2022年声明では一律の血行再建を避け、反復する急性肺水腫など、利益が見込まれる高リスク例を選択して検討する。"
+    },
+    {
+      "question_id": "08-501-03",
+      "chapter": 8,
+      "reference_pages": [
+        501,
+        502
+      ],
+      "title": "INOCAと冠微小循環障害",
+      "category": "疾患概念",
+      "textbook_context": "原本は労作性、安静時、異型、不安定狭心症を分類。",
+      "medical_update": "冠動脈に閉塞性病変がなくても心筋虚血が起こる病態をINOCAと呼ぶ。冠攣縮や冠微小循環障害が原因となり、2023年の国内指針では病態を区別するための冠機能検査と治療が整理されている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/CVIT/JCC 2023 Guideline Focused Update on Diagnosis and Treatment of Vasospastic Angina and Coronary Microvascular Dysfunction",
+          "publication_year": "2023",
+          "url": "https://www.jstage.jst.go.jp/article/circj/87/6/87_CJ-22-0779/_html/-char/en",
+          "region": "日本",
+          "locator": "INOCAの定義・病態"
+        }
+      ],
+      "comment": "冠動脈に閉塞性病変がなくても心筋虚血が起こる病態をINOCAと呼ぶ。冠攣縮や冠微小循環障害が原因となり、2023年の国内指針では病態を区別するための冠機能検査と治療が整理されている。"
+    },
+    {
+      "question_id": "08-503-01",
+      "chapter": 8,
+      "reference_pages": [
+        503
+      ],
+      "title": "冠動脈狭窄の機能的評価",
+      "category": "検査・診断",
+      "textbook_context": "原本は冠動脈造影による狭窄の評価を記載。",
+      "medical_update": "冠動脈造影で中等度の狭窄が見つかった場合、2024年欧州指針は血行再建前にFFR（冠血流予備量比）やiFRによる機能的評価を推奨する。狭窄の見た目だけでなく虚血への影響を評価する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2024 ESC Guidelines for Management of Chronic Coronary Syndromes: Key Points（ACCによる要約）",
+          "publication_year": "2024",
+          "url": "https://www.acc.org/Latest-in-Cardiology/ten-points-to-remember/2024/09/01/15/01/2024-esc-guidelines-for-ccs-esc-2024",
+          "region": "欧州（米国学会の要約）",
+          "locator": "Key point 6"
+        }
+      ],
+      "comment": "冠動脈造影で中等度の狭窄が見つかった場合、2024年欧州指針は血行再建前にFFR（冠血流予備量比）やiFRによる機能的評価を推奨する。狭窄の見た目だけでなく虚血への影響を評価する。"
+    },
+    {
+      "question_id": "08-503-04",
+      "chapter": 8,
+      "reference_pages": [
+        501,
+        504
+      ],
+      "title": "心筋梗塞の病型分類",
+      "category": "疾患概念",
+      "textbook_context": "原本は粥腫破綻と冠動脈閉塞による心筋梗塞を説明。",
+      "medical_update": "心筋梗塞は原因によって分類される。粥腫破綻やびらんに伴う冠動脈血栓による梗塞は1型で、急性冠動脈血栓によらない心筋酸素需給の不均衡による梗塞は2型に分類される。2025年米国ACS指針でも区別されている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "publication_year": "2025",
+          "url": "https://www.jacc.org/doi/full/10.1016/j.jacc.2024.11.009",
+          "region": "米国",
+          "locator": "Table 4: Types of Acute Myocardial Infarction"
+        }
+      ],
+      "comment": "心筋梗塞は原因によって分類される。粥腫破綻やびらんに伴う冠動脈血栓による梗塞は1型で、急性冠動脈血栓によらない心筋酸素需給の不均衡による梗塞は2型に分類される。2025年米国ACS指針でも区別されている。"
+    },
+    {
+      "question_id": "08-505-04",
+      "chapter": 8,
+      "reference_pages": [
+        505,
+        506
+      ],
+      "title": "ST上昇型心筋梗塞の再灌流",
+      "category": "治療",
+      "textbook_context": "原本は冠動脈内血栓溶解療法、静注血栓溶解療法、primary PCIを列挙。",
+      "medical_update": "2025年米国指針ではST上昇型心筋梗塞（STEMI）に迅速なprimary PCIを重視する。非PCI施設からの搬送を含め初回医療接触から120分以内にPCIが可能ならこれを優先し、困難な場合は発症時期や禁忌を考慮し血栓溶解療法を検討する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ACC/AHA/ACEP/NAEMSP/SCAI Guideline for the Management of Patients With Acute Coronary Syndromes",
+          "publication_year": "2025",
+          "url": "https://www.ahajournals.org/doi/10.1161/CIR.0000000000001309",
+          "region": "米国",
+          "locator": "STEMIの再灌流・搬送体制"
+        }
+      ],
+      "comment": "2025年米国指針ではST上昇型心筋梗塞（STEMI）に迅速なprimary PCIを重視する。非PCI施設からの搬送を含め初回医療接触から120分以内にPCIが可能ならこれを優先し、困難な場合は発症時期や禁忌を考慮し血栓溶解療法を検討する。"
+    },
+    {
+      "question_id": "08-507-04",
+      "chapter": 8,
+      "reference_pages": [
+        508
+      ],
+      "title": "Dダイマーと検査前確率",
+      "category": "検査・診断",
+      "textbook_context": "原本はDダイマー上昇、肺血流シンチグラム、CTなどを列挙。",
+      "medical_update": "2025年国内指針では肺塞栓症の疑いを臨床所見から評価し、検査前確率とDダイマーを組み合わせて画像検査の要否を判断する。Dダイマー陽性だけでは確定できず、必要に応じて造影CTで肺動脈内の血栓を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "「肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン（2025年改訂版）」における静脈血栓塞栓症の診断",
+          "publication_year": "2025",
+          "url": "https://www.jstage.jst.go.jp/article/jjsth/36/6/36_2025_JJTH_36_6_737-743/_html/-char/ja",
+          "region": "日本",
+          "locator": "日本血栓止血学会誌36巻6号、初期診断"
+        }
+      ],
+      "comment": "2025年国内指針では肺塞栓症の疑いを臨床所見から評価し、検査前確率とDダイマーを組み合わせて画像検査の要否を判断する。Dダイマー陽性だけでは確定できず、必要に応じて造影CTで肺動脈内の血栓を確認する。"
+    },
+    {
+      "question_id": "08-507-05",
+      "chapter": 8,
+      "reference_pages": [
+        508
+      ],
+      "title": "直接作用型経口抗凝固薬（DOAC）",
+      "category": "治療",
+      "textbook_context": "原本はヘパリン、ワルファリン、血栓溶解療法などを記載。",
+      "medical_update": "2025年国内指針では急性肺血栓塞栓症の抗凝固療法と再発予防にDOACが第一選択薬として位置づけられる。腎機能や出血リスクなどによって薬剤を選ぶ。DOACは血栓を直接溶解する薬ではなく、凝固反応を抑える薬である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本循環器学会／日本肺高血圧・肺循環学会 2025年改訂版 肺血栓塞栓症・深部静脈血栓症および肺高血圧症に関するガイドライン",
+          "publication_year": "2025",
+          "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2025/03/JCS2025_Tamura.pdf#page=132",
+          "region": "日本",
+          "locator": "p.132 抗凝固療法（急性PTEへのDOACの位置づけ）"
+        }
+      ],
+      "comment": "2025年国内指針では急性肺血栓塞栓症の抗凝固療法と再発予防にDOACが第一選択薬として位置づけられる。腎機能や出血リスクなどによって薬剤を選ぶ。DOACは血栓を直接溶解する薬ではなく、凝固反応を抑える薬である。"
+    },
+    {
+      "question_id": "08-509-02",
+      "chapter": 8,
+      "reference_pages": [
+        508,
+        509
+      ],
+      "title": "肺高血圧症の血行動態基準",
+      "category": "診断基準",
+      "textbook_context": "原本は右心カテーテルによる肺動脈圧上昇と肺動脈楔入圧の評価を記載。",
+      "medical_update": "2025年国内指針では安静時平均肺動脈圧が20 mmHgを超える場合を肺高血圧症とする。前毛細血管性肺高血圧症ではさらに肺動脈楔入圧15 mmHg以下、肺血管抵抗2 Wood単位超を満たす。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/JPCPHS 2025 Guideline on Pulmonary Hypertension and Pulmonary Embolism/Deep Vein Thrombosis",
+          "publication_year": "2025",
+          "url": "https://www.jstage.jst.go.jp/article/circj/90/10/90_CJ-25-1144/_html/-char/en",
+          "region": "日本",
+          "locator": "肺高血圧の血行動態定義（英語版2026年9月25日掲載）"
+        }
+      ],
+      "comment": "2025年国内指針では安静時平均肺動脈圧が20 mmHgを超える場合を肺高血圧症とする。前毛細血管性肺高血圧症ではさらに肺動脈楔入圧15 mmHg以下、肺血管抵抗2 Wood単位超を満たす。"
+    },
+    {
+      "question_id": "08-511-01",
+      "chapter": 8,
+      "reference_pages": [
+        511
+      ],
+      "title": "急性心膜炎の画像診断と治療",
+      "category": "診断・治療",
+      "textbook_context": "原本は心膜摩擦音、ST上昇、心エコー、アスピリンなどを記載。",
+      "medical_update": "2025年欧州指針では心膜炎の診断に心臓MRIによる炎症評価も活用する。特発性・ウイルス性の急性心膜炎ではアスピリンまたはNSAIDsにコルヒチンを併用し再発を抑える。国内の薬剤適応とは区別して理解する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "region": "欧州",
+          "locator": "診断基準・心膜炎の抗炎症療法（表4、表13）"
+        }
+      ],
+      "comment": "2025年欧州指針では心膜炎の診断に心臓MRIによる炎症評価も活用する。特発性・ウイルス性の急性心膜炎ではアスピリンまたはNSAIDsにコルヒチンを併用し再発を抑える。国内の薬剤適応とは区別して理解する。"
+    },
+    {
+      "question_id": "08-513-04",
+      "chapter": 8,
+      "reference_pages": [
+        514
+      ],
+      "title": "感染性心内膜炎の新しい診断基準",
+      "category": "診断基準",
+      "textbook_context": "原本は血液培養と心エコーによる疣贅の確認を中心に記載。",
+      "medical_update": "2026年国内指針は2023 Duke-ISCVID診断基準を採用する。血液培養・心エコーに加え、心臓CTや一定条件を満たすFDG-PET/CTの異常所見も大基準に含まれる。人工弁などの感染を評価する際に役立つ。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本循環器学会 2026年改訂版感染性心内膜炎診療ガイドライン",
+          "publication_year": "2026",
+          "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/03/JCS2026_Izumi.pdf#page=19",
+          "region": "日本",
+          "locator": "p.19 2023 Duke-ISCVID診断基準"
+        }
+      ],
+      "comment": "2026年国内指針は2023 Duke-ISCVID診断基準を採用する。血液培養・心エコーに加え、心臓CTや一定条件を満たすFDG-PET/CTの異常所見も大基準に含まれる。人工弁などの感染を評価する際に役立つ。"
+    },
+    {
+      "question_id": "08-515-01",
+      "chapter": 8,
+      "reference_pages": [
+        515
+      ],
+      "title": "免疫チェックポイント阻害薬と心筋炎",
+      "category": "原因・病態",
+      "textbook_context": "原本は感染、化学的・物理的因子、全身性疾患などの原因を列挙。",
+      "medical_update": "がん免疫療法に用いる免疫チェックポイント阻害薬は、免疫関連有害事象として心筋炎を起こすことがある。2025年欧州指針でも薬剤性心筋炎の原因として扱われ、無症状の心筋障害にも注意が必要である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "region": "欧州",
+          "locator": "3.3.1 Diagnostic criteria for myocarditis"
+        }
+      ],
+      "comment": "がん免疫療法に用いる免疫チェックポイント阻害薬は、免疫関連有害事象として心筋炎を起こすことがある。2025年欧州指針でも薬剤性心筋炎の原因として扱われ、無症状の心筋障害にも注意が必要である。"
+    },
+    {
+      "question_id": "08-515-03",
+      "chapter": 8,
+      "reference_pages": [
+        515,
+        516
+      ],
+      "title": "心臓MRIによる心筋炎の診断",
+      "category": "検査・診断",
+      "textbook_context": "原本は血液検査、心電図、心エコー、シンチグラム、心筋生検などを記載。",
+      "medical_update": "2025年欧州指針では心筋炎の診断に心臓MRIを重視する。T2系の画像で浮腫、T1系の画像で心筋傷害を評価する。心筋生検は組織型や原因の特定が治療に影響する例などで重要である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2025 ESC Guidelines for the management of myocarditis and pericarditis",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/eurheartj/article/46/40/3952/8234483",
+          "region": "欧州",
+          "locator": "3.3.1、updated Lake Louise criteria"
+        }
+      ],
+      "comment": "2025年欧州指針では心筋炎の診断に心臓MRIを重視する。T2系の画像で浮腫、T1系の画像で心筋傷害を評価する。心筋生検は組織型や原因の特定が治療に影響する例などで重要である。"
+    },
+    {
+      "question_id": "08-515-05",
+      "chapter": 8,
+      "reference_pages": [
+        516
+      ],
+      "title": "心筋症の新しい表現型分類",
+      "category": "疾患分類",
+      "textbook_context": "原本はWHO/ISFCによる5つの心筋症分類を紹介。",
+      "medical_update": "2023年欧州指針は非拡張型左室心筋症（NDLVC）を表現型の一つに位置づける。左室拡大がなくても非虚血性の心筋瘢痕や原因不明の全体的な収縮機能低下がみられる病態で、心臓MRIが評価に役立つ。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2023 ESC Guidelines for the management of cardiomyopathies",
+          "publication_year": "2023",
+          "url": "https://academic.oup.com/eurheartj/article/44/37/3503/7246608",
+          "region": "欧州",
+          "locator": "7.3 Non-dilated left ventricular cardiomyopathy"
+        }
+      ],
+      "comment": "2023年欧州指針は非拡張型左室心筋症（NDLVC）を表現型の一つに位置づける。左室拡大がなくても非虚血性の心筋瘢痕や原因不明の全体的な収縮機能低下がみられる病態で、心臓MRIが評価に役立つ。"
+    },
+    {
+      "question_id": "08-517-05",
+      "chapter": 8,
+      "reference_pages": [
+        518
+      ],
+      "title": "心筋ミオシン阻害薬マバカムテン",
+      "category": "新規治療薬",
+      "textbook_context": "原本はβ遮断薬、Ca拮抗薬、中隔縮小治療などを記載。",
+      "medical_update": "日本では2025年5月から症候性の閉塞性肥大型心筋症にマバカムテンが使用可能となった。心筋ミオシンを阻害して過剰な収縮を抑え、左室流出路の圧較差を軽減する。2026年の適正使用指針は心エコーによる駆出率の監視を重視する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本循環器学会 マバカムテンの適正使用に関するステートメント（第2版）",
+          "publication_year": "2026",
+          "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/06/statement_on_proper_use_of_mavacamten_2026-1.pdf",
+          "region": "日本",
+          "locator": "p.1 2026年6月改訂・適応と心エコーによる監視"
+        },
+        {
+          "name": "日本循環器学会 マバカムテンの適正使用に関するステートメント（第1版）",
+          "publication_year": "2025",
+          "url": "https://www.j-circ.or.jp/cms/wp-content/uploads/2026/06/statement_on_proper_use_of_mavacamten_2025.pdf#page=1",
+          "region": "日本",
+          "locator": "p.1 作用機序"
+        }
+      ],
+      "comment": "日本では2025年5月から症候性の閉塞性肥大型心筋症にマバカムテンが使用可能となった。心筋ミオシンを阻害して過剰な収縮を抑え、左室流出路の圧較差を軽減する。2026年の適正使用指針は心エコーによる駆出率の監視を重視する。"
+    },
+    {
+      "question_id": "08-519-03",
+      "chapter": 8,
+      "reference_pages": [
+        519,
+        520
+      ],
+      "title": "左室駆出率による心不全分類",
+      "category": "疾患分類",
+      "textbook_context": "原本は心機能の規定因子と左右心不全の血行動態を説明。",
+      "medical_update": "2025年国内指針では左室駆出率40％以下をHFrEF、41～49％をHFmrEF、50％以上をHFpEFと分類する。駆出率が保たれていても心不全は起こり得る。左心不全・右心不全の分類とは異なる視点である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure",
+          "publication_year": "2025",
+          "url": "https://www.jstage.jst.go.jp/article/circj/89/8/89_CJ-25-0002/_html/-char/en",
+          "region": "日本",
+          "locator": "左室駆出率による心不全分類"
+        }
+      ],
+      "comment": "2025年国内指針では左室駆出率40％以下をHFrEF、41～49％をHFmrEF、50％以上をHFpEFと分類する。駆出率が保たれていても心不全は起こり得る。左心不全・右心不全の分類とは異なる視点である。"
+    },
+    {
+      "question_id": "08-521-04",
+      "chapter": 8,
+      "reference_pages": [
+        522,
+        523
+      ],
+      "title": "心不全治療の4本柱",
+      "category": "治療",
+      "textbook_context": "原本は強心薬、利尿薬、血管拡張薬、ACE阻害薬・ARBなどを記載。",
+      "medical_update": "2025年国内指針では、駆出率が低下した心不全（HFrEF）の基本治療にACE阻害薬・ARB・ARNIのいずれか、β遮断薬、MRA、SGLT2阻害薬の4系統を用いる。症状の軽減に加え予後改善を目指す。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/JHFS 2025 Guideline on Diagnosis and Treatment of Heart Failure",
+          "publication_year": "2025",
+          "url": "https://www.jstage.jst.go.jp/article/circj/89/8/89_CJ-25-0002/_html/-char/ja",
+          "region": "日本",
+          "locator": "Stage C：薬物療法（GDMT）"
+        }
+      ],
+      "comment": "2025年国内指針では、駆出率が低下した心不全（HFrEF）の基本治療にACE阻害薬・ARB・ARNIのいずれか、β遮断薬、MRA、SGLT2阻害薬の4系統を用いる。症状の軽減に加え予後改善を目指す。"
+    },
+    {
+      "question_id": "08-525-01",
+      "chapter": 8,
+      "reference_pages": [
+        524,
+        525,
+        526
+      ],
+      "title": "心房細動と脳塞栓予防",
+      "category": "治療",
+      "textbook_context": "原本は心房細動の病態と不整脈治療を記載。",
+      "medical_update": "2024年国内不整脈指針では脳卒中リスクの評価にCHADS₂やHELT-E₂S₂を用いる。抗凝固療法の適応がある例ではDOACが優先されるが、機械弁や中等度以上の僧帽弁狭窄症ではワルファリンが基本となる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/JHRS 2024 Guideline Focused Update on Management of Cardiac Arrhythmias",
+          "publication_year": "2024",
+          "url": "https://www.jstage.jst.go.jp/article/circj/89/7/89_CJ-24-0073/_html/-char/ja",
+          "region": "日本",
+          "locator": "III.5.2.3 脳卒中予防（英語版2025年掲載）"
+        },
+        {
+          "name": "2024 ESC Guidelines for the management of atrial fibrillation",
+          "publication_year": "2024",
+          "url": "https://academic.oup.com/eurheartj/article/45/36/3314/7738779",
+          "region": "欧州",
+          "locator": "経口抗凝固薬の選択"
+        }
+      ],
+      "comment": "2024年国内不整脈指針では脳卒中リスクの評価にCHADS₂やHELT-E₂S₂を用いる。抗凝固療法の適応がある例ではDOACが優先されるが、機械弁や中等度以上の僧帽弁狭窄症ではワルファリンが基本となる。"
+    },
+    {
+      "question_id": "08-525-04",
+      "chapter": 8,
+      "reference_pages": [
+        526
+      ],
+      "title": "パルスフィールドアブレーション",
+      "category": "新規治療技術",
+      "textbook_context": "原本はカテーテル焼灼術やペースメーカーなどを記載。",
+      "medical_update": "心房細動のカテーテル治療にはパルスフィールドアブレーション（PFA）も登場した。高電圧の短いパルスにより心筋細胞膜を不可逆的に障害する非熱性の治療で、周囲組織への熱損傷の低減が期待される。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/JHRS 2024 Guideline Focused Update on Management of Cardiac Arrhythmias",
+          "publication_year": "2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12168493/",
+          "region": "日本",
+          "locator": "II.3 New Ablation Therapy for Atrial Fibrillation: Pulsed Field Ablation（英語版2025年掲載）"
+        }
+      ],
+      "comment": "心房細動のカテーテル治療にはパルスフィールドアブレーション（PFA）も登場した。高電圧の短いパルスにより心筋細胞膜を不可逆的に障害する非熱性の治療で、周囲組織への熱損傷の低減が期待される。"
+    },
+    {
+      "question_id": "08-527-03",
+      "chapter": 8,
+      "reference_pages": [
+        527
+      ],
+      "title": "くも膜下出血と腰椎穿刺",
+      "category": "検査・診断",
+      "textbook_context": "原本は髄液のキサントクロミー、頭部CT、脳血管造影などを記載。",
+      "medical_update": "2023年米国指針では、くも膜下出血が疑われる急性頭痛に単純頭部CTを用いる。発症から6時間を超える例や新たな神経脱落症状がある例では、CT陰性でも禁忌を確認した上で腰椎穿刺を行い出血の有無を調べる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "AHA/ASA Management of Patients With Aneurysmal Subarachnoid Hemorrhage Guideline Summary",
+          "publication_year": "2023",
+          "url": "https://www.guidelinecentral.com/guideline/4445401/",
+          "region": "米国",
+          "locator": "Clinical Manifestations and Diagnosis of aSAH（学会指針の要約）"
+        }
+      ],
+      "comment": "2023年米国指針では、くも膜下出血が疑われる急性頭痛に単純頭部CTを用いる。発症から6時間を超える例や新たな神経脱落症状がある例では、CT陰性でも禁忌を確認した上で腰椎穿刺を行い出血の有無を調べる。"
+    },
+    {
+      "question_id": "08-529-02",
+      "chapter": 8,
+      "reference_pages": [
+        529
+      ],
+      "title": "慢性硬膜下血腫の中硬膜動脈塞栓術",
+      "category": "新規治療技術",
+      "textbook_context": "原本は慢性硬膜下血腫の経過、CT所見、外科的治療を記載。",
+      "medical_update": "慢性硬膜下血腫では中硬膜動脈塞栓術が注目されている。2026年の米国神経血管内治療学会指針では、外科的排液に併用して再介入を要する再発を減らすことを推奨する。全例に行う治療ではなく国内の適用条件も確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Current state of the field and recommendations for middle meningeal artery embolization in chronic subdural hematoma: A Report of the SNIS Standards and Guidelines Committee",
+          "publication_year": "2026",
+          "url": "https://jnis.bmj.com/content/early/2026/04/29/jnis-2026-024979",
+          "region": "米国専門学会・国際協力",
+          "locator": "Recommendations 1–2"
+        },
+        {
+          "name": "Current Status of Middle Meningeal Artery Embolization for Chronic Subdural Hematoma: An International Perspective Including Japan",
+          "publication_year": "2026",
+          "url": "https://www.jstage.jst.go.jp/article/jnet/20/1/20_ra.2025-0153/_html/-char/ja",
+          "region": "日本を含む国際的総説",
+          "locator": "Abstract・治療の現状"
+        }
+      ],
+      "comment": "慢性硬膜下血腫では中硬膜動脈塞栓術が注目されている。2026年の米国神経血管内治療学会指針では、外科的排液に併用して再介入を要する再発を減らすことを推奨する。全例に行う治療ではなく国内の適用条件も確認する。"
+    },
+    {
+      "question_id": "08-531-01",
+      "chapter": 8,
+      "reference_pages": [
+        531
+      ],
+      "title": "脳梗塞の血栓回収療法",
+      "category": "治療",
+      "textbook_context": "原本は急性期の血栓溶解療法、脳保護薬、抗凝固療法などを記載。",
+      "medical_update": "2026年米国脳卒中指針では、大血管閉塞による脳梗塞に対する機械的血栓回収療法の適応が拡大した。画像や重症度などで選択した患者では発症24時間以内まで対象となり、一定の広範梗塞例や脳底動脈閉塞例も含まれる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2026 Guideline for the Early Management of Patients With Acute Ischemic Stroke: A Guideline From the AHA/ASA",
+          "publication_year": "2026",
+          "url": "https://www.ahajournals.org/doi/10.1161/STR.0000000000000513",
+          "region": "米国",
+          "locator": "4.7.2 Endovascular Thrombectomy for Adults、4.7.3 Posterior Circulation Stroke"
+        }
+      ],
+      "comment": "2026年米国脳卒中指針では、大血管閉塞による脳梗塞に対する機械的血栓回収療法の適応が拡大した。画像や重症度などで選択した患者では発症24時間以内まで対象となり、一定の広範梗塞例や脳底動脈閉塞例も含まれる。"
+    },
+    {
+      "question_id": "08-531-03",
+      "chapter": 8,
+      "reference_pages": [
+        532
+      ],
+      "title": "もやもや病の診断基準",
+      "category": "診断基準",
+      "textbook_context": "原本はウィリス動脈輪周辺の閉塞性病変と特徴的血管像を記載。",
+      "medical_update": "2021年改訂の国内診断基準では、頭蓋内内頸動脈終末部を中心とする狭窄・閉塞と異常血管網を評価する。片側病変も診断対象となり、片側例や動脈硬化を伴う例では他疾患との鑑別に脳血管造影が重要である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Diagnostic Criteria for Moyamoya Disease - 2021 Revised Version",
+          "publication_year": "2022",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9357455/",
+          "region": "日本",
+          "locator": "Table 2：2021年改訂診断基準"
+        }
+      ],
+      "comment": "2021年改訂の国内診断基準では、頭蓋内内頸動脈終末部を中心とする狭窄・閉塞と異常血管網を評価する。片側病変も診断対象となり、片側例や動脈硬化を伴う例では他疾患との鑑別に脳血管造影が重要である。"
+    },
+    {
+      "question_id": "08-531-04",
+      "chapter": 8,
+      "reference_pages": [
+        532
+      ],
+      "title": "粥状硬化の病変部位：原本記述の補正",
+      "category": "病態・記載補正",
+      "textbook_context": "原本は動脈の特に中層に脂肪が沈着すると記載。粥状硬化の病理としては不正確。",
+      "medical_update": "粥状硬化ではLDLなどが動脈の内膜に蓄積し、マクロファージの泡沫細胞化や炎症を経てプラークを形成する。原本P532の中層という記述は粥状硬化の説明として不正確であり、中膜石灰化とは区別して理解する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "MSD Manual Professional Version: Atherosclerosis",
+          "publication_year": "2026",
+          "url": "https://www.msdmanuals.com/professional/cardiovascular-disorders/arteriosclerosis/atherosclerosis",
+          "region": "医学専門資料",
+          "locator": "Atherosclerotic plaque formation（2026年3月更新）"
+        }
+      ],
+      "comment": "粥状硬化ではLDLなどが動脈の内膜に蓄積し、マクロファージの泡沫細胞化や炎症を経てプラークを形成する。原本P532の中層という記述は粥状硬化の説明として不正確であり、中膜石灰化とは区別して理解する。"
+    },
+    {
+      "question_id": "08-533-05",
+      "chapter": 8,
+      "reference_pages": [
+        533,
+        534
+      ],
+      "title": "急性B型大動脈解離とTEVAR",
+      "category": "治療",
+      "textbook_context": "原本は降圧療法と上行大動脈に解離がある場合の手術を記載。",
+      "medical_update": "2024年欧州指針では合併症のない急性B型大動脈解離は薬物治療が基本である。破裂や臓器虚血などを伴う例では緊急介入が必要で、解剖学的に適した患者では胸部ステントグラフト内挿術（TEVAR）が第一選択となる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2024 ESC Guidelines for the management of peripheral arterial and aortic diseases",
+          "publication_year": "2024",
+          "url": "https://academic.oup.com/eurheartj/article/45/36/3538/7738955",
+          "region": "欧州",
+          "locator": "Acute type B aortic dissection interventional treatment／Recommendation Table 49"
+        },
+        {
+          "name": "大動脈瘤と大動脈解離｜国立循環器病研究センター",
+          "publication_year": "公表年未確定",
+          "url": "https://www.ncvc.go.jp/hospital/pub/knowledge/disease/aortic-aneurysm_dissection/",
+          "region": "日本",
+          "locator": "大動脈解離の治療"
+        }
+      ],
+      "comment": "2024年欧州指針では合併症のない急性B型大動脈解離は薬物治療が基本である。破裂や臓器虚血などを伴う例では緊急介入が必要で、解剖学的に適した患者では胸部ステントグラフト内挿術（TEVAR）が第一選択となる。"
+    },
+    {
+      "question_id": "08-539-01",
+      "chapter": 8,
+      "reference_pages": [
+        538,
+        539
+      ],
+      "title": "末梢型深部静脈血栓症の治療選択",
+      "category": "治療",
+      "textbook_context": "原本は静脈血栓症の抗凝固療法、血栓溶解療法、下大静脈フィルターなどを記載。",
+      "medical_update": "2025年国内指針では、低リスクの末梢型深部静脈血栓症は抗凝固薬を投与せず、7～14日後の超音波検査で血栓の中枢進展を確認する選択肢がある。進展や再発のリスクが高い例では抗凝固療法を検討する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "JCS/JPCPHS 2025 Guideline on Pulmonary Hypertension and Pulmonary Embolism/Deep Vein Thrombosis",
+          "publication_year": "2025",
+          "url": "https://www.jstage.jst.go.jp/article/circj/90/10/90_CJ-25-1144/_html/-char/ja",
+          "region": "日本",
+          "locator": "Treatment of Deep Vein Thrombosis：distal DVT（英語版2026年掲載）"
+        }
+      ],
+      "comment": "2025年国内指針では、低リスクの末梢型深部静脈血栓症は抗凝固薬を投与せず、7～14日後の超音波検査で血栓の中枢進展を確認する選択肢がある。進展や再発のリスクが高い例では抗凝固療法を検討する。"
+    },
+    {
+      "question_id": "08-539-04",
+      "chapter": 8,
+      "reference_pages": [
+        539,
+        540
+      ],
+      "title": "下肢静脈瘤のグルー治療",
+      "category": "治療",
+      "textbook_context": "原本は弾力ストッキング、硬化療法、外科的治療などを説明。",
+      "medical_update": "下肢静脈瘤には医療用接着材で逆流する静脈を閉鎖するグルー治療（CAC）がある。日本では2019年に保険認可された。熱による焼灼を必要とせず、有症状の一次性静脈瘤が対象となる。接着材へのアレルギー歴は禁忌である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本静脈学会 下肢静脈瘤に対するシアノアクリレート系接着材による血管内治療のガイドライン",
+          "publication_year": "2020",
+          "url": "https://www.jstage.jst.go.jp/article/phlebol/31/3/31_20-20/_article/-char/ja/",
+          "region": "日本",
+          "locator": "抄録・適応と禁忌"
+        }
+      ],
+      "comment": "下肢静脈瘤には医療用接着材で逆流する静脈を閉鎖するグルー治療（CAC）がある。日本では2019年に保険認可された。熱による焼灼を必要とせず、有症状の一次性静脈瘤が対象となる。接着材へのアレルギー歴は禁忌である。"
+    },
+    {
+      "question_id": "08-541-03",
+      "chapter": 8,
+      "reference_pages": [
+        541
+      ],
+      "title": "食道静脈瘤出血と早期TIPS",
+      "category": "治療",
+      "textbook_context": "原本はS-Bチューブによる止血と内視鏡的硬化療法・結紮術を記載。",
+      "medical_update": "2026年のBaveno VIII国際合意では、食道静脈瘤出血の止血に内視鏡的結紮術を推奨する。再出血リスクの高い一定の症例では72時間以内のTIPS（経頸静脈的肝内門脈体循環短絡術）も推奨される。門脈圧を下げる治療である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Baveno VIII – Advancing consensus in portal hypertension",
+          "publication_year": "2026",
+          "url": "https://www.journal-of-hepatology.eu/cms/10.1016/j.jhep.2026.07.030/attachment/90bfb286-92c7-432b-99b4-a7da61cd1eec/mmc3.pdf",
+          "region": "国際",
+          "locator": "勧告5.29・5.31、本文テキスト取得済・ページ画像取得失敗"
+        },
+        {
+          "name": "Baveno VIII – Advancing consensus in portal hypertension（書誌情報）",
+          "publication_year": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42624290/",
+          "region": "国際",
+          "locator": "J Hepatol 85:993–1018, 2026年11月号"
+        }
+      ],
+      "comment": "2026年のBaveno VIII国際合意では、食道静脈瘤出血の止血に内視鏡的結紮術を推奨する。再出血リスクの高い一定の症例では72時間以内のTIPS（経頸静脈的肝内門脈体循環短絡術）も推奨される。門脈圧を下げる治療である。"
+    },
+    {
+      "question_id": "08-547-03",
+      "chapter": 8,
+      "reference_pages": [
+        546,
+        547
+      ],
+      "title": "換気障害の判定と正常下限値",
+      "category": "検査・診断",
+      "textbook_context": "原本図26は％肺活量80％と1秒率70％で換気障害を区分。",
+      "medical_update": "2022年ERS/ATS技術基準では、一般的な肺機能判定に年齢などを考慮した正常下限値（LLN）を用いる。拘束性換気障害の確定には全肺気量の低下が必要である。原本の分類図は学習用の目安であり、臨床の判定法とは区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "ERS/ATS technical standard on interpretive strategies for routine lung function tests",
+          "publication_year": "2022",
+          "url": "https://publications.ersnet.org/content/erj/60/1/2101499",
+          "region": "国際",
+          "locator": "換気障害の判定、TLC、LLN（取得できた本文抜粋に基づく）"
+        }
+      ],
+      "comment": "2022年ERS/ATS技術基準では、一般的な肺機能判定に年齢などを考慮した正常下限値（LLN）を用いる。拘束性換気障害の確定には全肺気量の低下が必要である。原本の分類図は学習用の目安であり、臨床の判定法とは区別する。"
+    },
+    {
+      "question_id": "08-549-03",
+      "chapter": 8,
+      "reference_pages": [
+        550
+      ],
+      "title": "新しい抗インフルエンザ薬",
+      "category": "治療",
+      "textbook_context": "原本はノイラミニダーゼ阻害薬などを記載。",
+      "medical_update": "バロキサビルはウイルスのRNA転写に必要なキャップ依存性エンドヌクレアーゼを阻害する。ノイラミニダーゼ阻害薬とは作用点が異なる。厚生労働省の2026年度資料にも治療薬として掲載されている。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 令和8年度冬季 急性呼吸器感染症（ARI）総合対策に関するQ&A",
+          "publication_year": "2026",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/kenkou/kekkaku-kansenshou/infulenza/QA2026.html",
+          "region": "日本",
+          "locator": "Q16 治療薬"
+        },
+        {
+          "name": "CDC Influenza Antiviral Medications: Summary for Clinicians",
+          "publication_year": "2026",
+          "url": "https://www.cdc.gov/flu/hcp/antivirals/summary-clinicians.html",
+          "region": "米国",
+          "locator": "抗ウイルス薬の作用機序"
+        }
+      ],
+      "comment": "バロキサビルはウイルスのRNA転写に必要なキャップ依存性エンドヌクレアーゼを阻害する。ノイラミニダーゼ阻害薬とは作用点が異なる。厚生労働省の2026年度資料にも治療薬として掲載されている。"
+    },
+    {
+      "question_id": "08-549-05",
+      "chapter": 8,
+      "reference_pages": [
+        550,
+        551
+      ],
+      "title": "誤嚥性肺炎と嫌気性菌カバー",
+      "category": "治療",
+      "textbook_context": "原本は誤嚥性肺炎を肺炎の病型として説明。",
+      "medical_update": "日本呼吸器学会の2024年成人肺炎指針では、誤嚥性肺炎に対する嫌気性菌を対象とした抗菌薬の使用は、根拠が限られるため推奨度を決定できないとした。誤嚥性肺炎という病名だけで抗菌薬を一律に決めないことが重要である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本呼吸器学会 成人肺炎診療ガイドライン2024",
+          "publication_year": "2024",
+          "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20240319125656.html",
+          "region": "日本",
+          "locator": "CQ18"
+        },
+        {
+          "name": "日本呼吸器学会 第64回学術講演会 成人肺炎診療ガイドライン2024 臨床上重要なピットフォール",
+          "publication_year": "2024",
+          "url": "https://www.jrs.or.jp/search/abstract/entry.php?id=44247",
+          "region": "日本",
+          "locator": "CQ18の結論（公開講演抄録）"
+        }
+      ],
+      "comment": "日本呼吸器学会の2024年成人肺炎指針では、誤嚥性肺炎に対する嫌気性菌を対象とした抗菌薬の使用は、根拠が限られるため推奨度を決定できないとした。誤嚥性肺炎という病名だけで抗菌薬を一律に決めないことが重要である。"
+    },
+    {
+      "question_id": "08-551-01",
+      "chapter": 8,
+      "reference_pages": [
+        551
+      ],
+      "title": "多項目遺伝子検査による病原体検出",
+      "category": "検査・診断",
+      "textbook_context": "原本は培養、抗原検査、PCRなどの病原体検査を記載。",
+      "medical_update": "2024年国内成人肺炎指針では、多項目遺伝子検査の使用を弱く推奨している。複数の病原体を同時に調べる検査で、従来の培養や単一病原体の検査を補う。検査結果は臨床像と合わせて解釈する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本呼吸器学会 成人肺炎診療ガイドライン2024",
+          "publication_year": "2024",
+          "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20240319125656.html",
+          "region": "日本",
+          "locator": "CQ19"
+        },
+        {
+          "name": "日本呼吸器学会 第64回学術講演会 成人肺炎診療ガイドライン2024 臨床上重要なピットフォール",
+          "publication_year": "2024",
+          "url": "https://www.jrs.or.jp/search/abstract/entry.php?id=44247",
+          "region": "日本",
+          "locator": "CQ19の結論（公開講演抄録）"
+        }
+      ],
+      "comment": "2024年国内成人肺炎指針では、多項目遺伝子検査の使用を弱く推奨している。複数の病原体を同時に調べる検査で、従来の培養や単一病原体の検査を補う。検査結果は臨床像と合わせて解釈する。"
+    },
+    {
+      "question_id": "08-551-03",
+      "chapter": 8,
+      "reference_pages": [
+        551,
+        552
+      ],
+      "title": "ウイルス陽性肺炎と抗菌薬",
+      "category": "治療",
+      "textbook_context": "原本はウイルス肺炎の対症療法と細菌混合感染への抗菌薬投与を記載。",
+      "medical_update": "米国胸部学会の2025年指針は、ウイルス陽性の成人市中肺炎で併存疾患のない外来患者には経験的抗菌薬を控えることを条件付きで提案する。一方、併存疾患がある例や入院例では細菌混合感染を考慮する。根拠の確実性は非常に低い。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Diagnosis and Management of Community-acquired Pneumonia: An Official American Thoracic Society Clinical Practice Guideline",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/ajrccm/article/212/1/24/8435770",
+          "region": "米国",
+          "locator": "Question 2（2025年公開、2026年1月号掲載）"
+        }
+      ],
+      "comment": "米国胸部学会の2025年指針は、ウイルス陽性の成人市中肺炎で併存疾患のない外来患者には経験的抗菌薬を控えることを条件付きで提案する。一方、併存疾患がある例や入院例では細菌混合感染を考慮する。根拠の確実性は非常に低い。"
+    },
+    {
+      "question_id": "08-553-05",
+      "chapter": 8,
+      "reference_pages": [
+        554
+      ],
+      "title": "マイコプラズマのマクロライド耐性",
+      "category": "治療・薬剤耐性",
+      "textbook_context": "原本はマクロライド系、テトラサイクリン系、ニューキノロン系を治療薬として記載。",
+      "medical_update": "2024年の国内流行を受けた調査では、マクロライド耐性の機序として23S rRNA遺伝子の点変異が報告されている。小児ではマクロライドが第一選択だが、耐性や治療反応を考慮して薬剤を選ぶ。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "国立感染症研究所 マイコプラズマ肺炎の発生状況について",
+          "publication_year": "2024",
+          "url": "https://id-info.jihs.go.jp/relevant-information/mycoplasma-pneumoniae-infection/20240919/index.html",
+          "region": "日本",
+          "locator": "マクロライド耐性の機序"
+        },
+        {
+          "name": "IASR 45(1) マイコプラズマ肺炎 2023年現在",
+          "publication_year": "2024",
+          "url": "https://idsc.nih.go.jp/surveillance/iasr/pathogens/vol45/527/527t.html",
+          "region": "日本",
+          "locator": "治療薬と小児における注意"
+        }
+      ],
+      "comment": "2024年の国内流行を受けた調査では、マクロライド耐性の機序として23S rRNA遺伝子の点変異が報告されている。小児ではマクロライドが第一選択だが、耐性や治療反応を考慮して薬剤を選ぶ。"
+    },
+    {
+      "question_id": "08-555-04",
+      "chapter": 8,
+      "reference_pages": [
+        556
+      ],
+      "title": "侵襲性肺アスペルギルス症の抗真菌薬",
+      "category": "治療・原本補正",
+      "textbook_context": "原本は肺炎様病変型の治療薬にフルコナゾールなども挙げている。",
+      "medical_update": "侵襲性肺アスペルギルス症にはボリコナゾールなど糸状菌に有効な薬剤を用いる。原本にあるフルコナゾールは適さない。2025年米国胸部学会指針では、糸状菌に有効なアゾール薬の単剤またはエキノキャンディン系との併用を条件付きで提案する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "IDSA Clinical Practice Guideline Update for the Management of Aspergillosis",
+          "publication_year": "2016",
+          "url": "https://www.idsociety.org/practice-guideline/aspergillosis",
+          "region": "米国",
+          "locator": "侵襲性肺アスペルギルス症の治療、fluconazoleの抗糸状菌活性"
+        },
+        {
+          "name": "ATS Clinical Practice Guideline: Treatment of Invasive Pulmonary Aspergillosis and Preventive and Empirical Therapy for Invasive Candidiasis",
+          "publication_year": "2025",
+          "url": "https://academic.oup.com/ajrccm/article/211/1/34/8513348",
+          "region": "米国",
+          "locator": "Question 1、条件付き推奨（根拠の確実性は低い）"
+        }
+      ],
+      "comment": "侵襲性肺アスペルギルス症にはボリコナゾールなど糸状菌に有効な薬剤を用いる。原本にあるフルコナゾールは適さない。2025年米国胸部学会指針では、糸状菌に有効なアゾール薬の単剤またはエキノキャンディン系との併用を条件付きで提案する。"
+    },
+    {
+      "question_id": "08-557-02",
+      "chapter": 8,
+      "reference_pages": [
+        557
+      ],
+      "title": "ABPAの新しい診断基準",
+      "category": "検査・診断",
+      "textbook_context": "原本は血清IgE、好酸球、皮内反応、沈降抗体などの検査を記載。",
+      "medical_update": "2024年ISHAM国際指針では、アレルギー性気管支肺アスペルギルス症（ABPA）の診断に真菌への感作と総IgE 500 IU/mL以上を基本とし、特異的IgG、好酸球増加、画像所見のうち2項目を組み合わせる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Revised ISHAM-ABPA working group clinical practice guidelines",
+          "publication_year": "2024",
+          "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.00061-2024",
+          "region": "国際",
+          "locator": "診断基準 Table 1、適合する臨床像・基礎疾患、例外条件あり"
+        }
+      ],
+      "comment": "2024年ISHAM国際指針では、アレルギー性気管支肺アスペルギルス症（ABPA）の診断に真菌への感作と総IgE 500 IU/mL以上を基本とし、特異的IgG、好酸球増加、画像所見のうち2項目を組み合わせる。"
+    },
+    {
+      "question_id": "08-557-04",
+      "chapter": 8,
+      "reference_pages": [
+        558
+      ],
+      "title": "肺クリプトコックス症の重症度と治療",
+      "category": "治療",
+      "textbook_context": "原本は胸部画像、抗原検査および抗真菌薬などを記載。",
+      "medical_update": "2024年国際指針では、軽症の孤立性肺クリプトコックス症にはフルコナゾールを用いる。一方、重症肺病変や中枢神経系への感染がある場合は髄膜炎に準じた治療を行う。病変の広がりと重症度が薬剤選択を左右する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "ECMM/ISHAM/ASM Global guideline for the diagnosis and management of cryptococcosis",
+          "publication_year": "2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11526416/",
+          "region": "国際",
+          "locator": "肺クリプトコックス症の重症度と治療（公開検索本文抜粋）"
+        }
+      ],
+      "comment": "2024年国際指針では、軽症の孤立性肺クリプトコックス症にはフルコナゾールを用いる。一方、重症肺病変や中枢神経系への感染がある場合は髄膜炎に準じた治療を行う。病変の広がりと重症度が薬剤選択を左右する。"
+    },
+    {
+      "question_id": "08-557-05",
+      "chapter": 8,
+      "reference_pages": [
+        558
+      ],
+      "title": "喀痰カンジダ陽性と肺カンジダ症",
+      "category": "検査・原本補足",
+      "textbook_context": "原本はカンジダの内因性感染と培養検査を説明。",
+      "medical_update": "喀痰や気管支肺胞洗浄液からカンジダが検出されても、多くは気道への定着である。肺カンジダ症の確定には組織への侵入を示す病理所見が重要で、呼吸器検体の培養陽性だけでは抗真菌薬の開始根拠にならない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "IDSA Clinical Practice Guideline Update for the Management of Candidiasis",
+          "publication_year": "2016",
+          "url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+          "region": "米国",
+          "locator": "第IX節 Recommendation 58。新規改訂ではなく原本の臨床的補足"
+        }
+      ],
+      "comment": "喀痰や気管支肺胞洗浄液からカンジダが検出されても、多くは気道への定着である。肺カンジダ症の確定には組織への侵入を示す病理所見が重要で、呼吸器検体の培養陽性だけでは抗真菌薬の開始根拠にならない。"
+    },
+    {
+      "question_id": "08-561-02",
+      "chapter": 8,
+      "reference_pages": [
+        561,
+        563,
+        564
+      ],
+      "title": "COPDの吸入薬と生物学的製剤",
+      "category": "治療",
+      "textbook_context": "原本は慢性気管支炎・肺気腫の病態、気管支拡張薬などの治療を説明。",
+      "medical_update": "COPDの維持治療には長時間作用性気管支拡張薬を用い、増悪歴や好酸球数に応じて吸入ステロイドを追加する。国内では既存治療で効果不十分な一部の患者に、IL-4・IL-13の作用を抑えるデュピルマブも使用できる。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "GOLD 2027 Report",
+          "publication_year": "2027",
+          "url": "https://goldcopd.org/2027-gold-report-and-pocket-guide/",
+          "region": "国際",
+          "locator": "2026年11月公表、Follow-up pharmacological treatment（本文抜粋確認、PDF画像取得失敗）"
+        },
+        {
+          "name": "日本呼吸器学会 COPD診断と治療のためのガイドライン2026 第7版",
+          "publication_year": "2026",
+          "url": "https://www.jrs.or.jp/publication/jrs_guidelines/20260209000000.html",
+          "region": "日本",
+          "locator": "第III章C安定期の薬物療法（公開目次のみ確認）"
+        },
+        {
+          "name": "デュピクセント適正使用ガイド 第18版（PMDA掲載）",
+          "publication_year": "2026",
+          "url": "https://www.pmda.go.jp/RMP/www/780069/55daa4ba-44b7-4625-9633-3e7a2f574750/780069_4490405G1024_01_012RMPm.pdf",
+          "region": "日本",
+          "locator": "2026年3月、p.12–13、対象患者の選択、画像確認済み"
+        }
+      ],
+      "comment": "COPDの維持治療には長時間作用性気管支拡張薬を用い、増悪歴や好酸球数に応じて吸入ステロイドを追加する。国内では既存治療で効果不十分な一部の患者に、IL-4・IL-13の作用を抑えるデュピルマブも使用できる。"
+    },
+    {
+      "question_id": "08-565-02",
+      "chapter": 8,
+      "reference_pages": [
+        565,
+        566
+      ],
+      "title": "重症喘息と生物学的製剤",
+      "category": "疾患概念・治療",
+      "textbook_context": "原本はアトピー型・感染型・混合型の分類と薬物療法を説明。",
+      "medical_update": "現在の重症喘息では、血中好酸球数などの炎症指標や併存疾患を考慮して生物学的製剤を選ぶ。GINA 2026でも治療選択の指針が更新されている。旧来のアトピー型・感染型という分類だけでは説明できない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2026 Global Initiative for Asthma strategy report: executive summary and key changes",
+          "publication_year": "2026",
+          "url": "https://publications.ersnet.org/content/erj/68/6/2602304",
+          "region": "国際",
+          "locator": "成人・思春期の治療、重症喘息の生物学的製剤（公開本文・要約）"
+        }
+      ],
+      "comment": "現在の重症喘息では、血中好酸球数などの炎症指標や併存疾患を考慮して生物学的製剤を選ぶ。GINA 2026でも治療選択の指針が更新されている。旧来のアトピー型・感染型という分類だけでは説明できない。"
+    },
+    {
+      "question_id": "08-565-05",
+      "chapter": 8,
+      "reference_pages": [
+        566
+      ],
+      "title": "喘息の発作治療と抗炎症薬",
+      "category": "治療",
+      "textbook_context": "原本は気管支拡張薬と吸入ステロイド薬などを記載。",
+      "medical_update": "GINA 2026では、成人・思春期の喘息に短時間作用性β2刺激薬（SABA）だけを用いる治療を避ける。低用量吸入ステロイドとホルモテロールの配合薬を症状時に使う方法が優先される。国内の承認用法とは区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "2026 Global Initiative for Asthma strategy report: executive summary and key changes",
+          "publication_year": "2026",
+          "url": "https://publications.ersnet.org/content/erj/68/6/2602304",
+          "region": "国際",
+          "locator": "成人・思春期の治療、重症喘息の生物学的製剤（公開本文・要約）"
+        }
+      ],
+      "comment": "GINA 2026では、成人・思春期の喘息に短時間作用性β2刺激薬（SABA）だけを用いる治療を避ける。低用量吸入ステロイドとホルモテロールの配合薬を症状時に使う方法が優先される。国内の承認用法とは区別する。"
+    },
+    {
+      "question_id": "08-567-01",
+      "chapter": 8,
+      "reference_pages": [
+        567
+      ],
+      "title": "気管支拡張症の増悪予防",
+      "category": "治療",
+      "textbook_context": "原本は気道クリーニングと抗菌薬などの治療を記載。",
+      "medical_update": "2025年欧州呼吸器学会指針では、成人気管支拡張症で増悪リスクが高い場合に長期マクロライド療法を推奨する。緑膿菌の慢性感染を伴う高リスク例では吸入抗菌薬も選択肢となる。排痰法や非結核性抗酸菌症の評価も重要である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "European Respiratory Society clinical practice guideline for the management of adult bronchiectasis",
+          "publication_year": "2025",
+          "url": "https://publications.ersnet.org/lookup/doi/10.1183/13993003.01126-2025",
+          "region": "欧州",
+          "locator": "PICO 2・3、長期抗菌薬治療（公開本文抜粋）"
+        }
+      ],
+      "comment": "2025年欧州呼吸器学会指針では、成人気管支拡張症で増悪リスクが高い場合に長期マクロライド療法を推奨する。緑膿菌の慢性感染を伴う高リスク例では吸入抗菌薬も選択肢となる。排痰法や非結核性抗酸菌症の評価も重要である。"
+    },
+    {
+      "question_id": "08-569-03",
+      "chapter": 8,
+      "reference_pages": [
+        569,
+        570
+      ],
+      "title": "過敏性肺炎の線維化による分類",
+      "category": "疾患概念",
+      "textbook_context": "原本は原因抗原と曝露環境別の病型を記載。",
+      "medical_update": "2020年の国際指針では、過敏性肺炎を肺線維化の有無で非線維性と線維性に分ける。原因抗原の曝露歴、胸部高分解能CT、気管支肺胞洗浄液のリンパ球増加などを組み合わせて診断する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "ATS/JRS/ALAT Diagnosis of Hypersensitivity Pneumonitis in Adults",
+          "publication_year": "2020",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7397797/",
+          "region": "国際（日本呼吸器学会参加）",
+          "locator": "分類・診断アルゴリズム"
+        }
+      ],
+      "comment": "2020年の国際指針では、過敏性肺炎を肺線維化の有無で非線維性と線維性に分ける。原因抗原の曝露歴、胸部高分解能CT、気管支肺胞洗浄液のリンパ球増加などを組み合わせて診断する。"
+    },
+    {
+      "question_id": "08-571-01",
+      "chapter": 8,
+      "reference_pages": [
+        570,
+        571
+      ],
+      "title": "ARDSの新しい国際定義",
+      "category": "診断基準",
+      "textbook_context": "原本は呼吸困難、低酸素血症、画像所見などを説明。",
+      "medical_update": "2024年掲載のARDS国際定義では、毎分30 L以上の高流量鼻カニュラ酸素療法中の患者も対象に含める。一定条件でSpO₂/FiO₂比や肺超音波所見も利用できる。従来より非挿管例を捉えやすい。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "A New Global Definition of Acute Respiratory Distress Syndrome",
+          "publication_year": "2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10870872/",
+          "region": "国際",
+          "locator": "Table 2、新国際定義（2023年オンライン公表、2024年誌面掲載）"
+        }
+      ],
+      "comment": "2024年掲載のARDS国際定義では、毎分30 L以上の高流量鼻カニュラ酸素療法中の患者も対象に含める。一定条件でSpO₂/FiO₂比や肺超音波所見も利用できる。従来より非挿管例を捉えやすい。"
+    },
+    {
+      "question_id": "08-571-05",
+      "chapter": 8,
+      "reference_pages": [
+        572
+      ],
+      "title": "自己免疫性肺胞たんぱく症の吸入治療",
+      "category": "新規治療薬",
+      "textbook_context": "原本はGM-CSF自己抗体と肺胞マクロファージの機能異常、治療を説明。",
+      "medical_update": "自己免疫性肺胞たんぱく症には全肺洗浄に加え、GM-CSFの吸入治療が用いられる。日本では2024年にサルグラモスチム吸入剤が承認された。肺胞マクロファージによるサーファクタントの処理を改善する治療である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "ERS guidelines for the diagnosis and management of pulmonary alveolar proteinosis",
+          "publication_year": "2024",
+          "url": "https://publications.ersnet.org/content/erj/64/5/2400725.full",
+          "region": "欧州",
+          "locator": "PICO 3・4、初期治療"
+        },
+        {
+          "name": "PMDA サルグマリン吸入用250μg 電子添文",
+          "publication_year": "2025",
+          "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/620095_2290706G1023_1_02",
+          "region": "日本",
+          "locator": "効能又は効果・承認情報・薬効薬理"
+        }
+      ],
+      "comment": "自己免疫性肺胞たんぱく症には全肺洗浄に加え、GM-CSFの吸入治療が用いられる。日本では2024年にサルグラモスチム吸入剤が承認された。肺胞マクロファージによるサーファクタントの処理を改善する治療である。"
+    },
+    {
+      "question_id": "08-573-02",
+      "chapter": 8,
+      "reference_pages": [
+        573,
+        574
+      ],
+      "title": "進行性肺線維症とネランドミラスト",
+      "category": "疾患概念・新規治療薬",
+      "textbook_context": "原本は間質性肺疾患の原因と線維化の進行を説明。",
+      "medical_update": "進行性肺線維症（PPF）は特発性肺線維症以外の間質性肺疾患にも生じる。日本では2026年7月、特発性肺線維症とPPFに対するPDE4B阻害薬ネランドミラストが発売された。抗線維化・免疫調整作用を持つ。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "ATS/ERS/JRS/ALAT IPF (an Update) and Progressive Pulmonary Fibrosis in Adults",
+          "publication_year": "2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35486072/",
+          "region": "国際",
+          "locator": "PPFの定義"
+        },
+        {
+          "name": "PMDA ジャスケイド錠9mg／18mg 電子添文",
+          "publication_year": "2026",
+          "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/650168_3999071F1021_1_01",
+          "region": "日本",
+          "locator": "販売開始年月、4.効能又は効果、18.1作用機序（2026年7月改訂表示）"
+        }
+      ],
+      "comment": "進行性肺線維症（PPF）は特発性肺線維症以外の間質性肺疾患にも生じる。日本では2026年7月、特発性肺線維症とPPFに対するPDE4B阻害薬ネランドミラストが発売された。抗線維化・免疫調整作用を持つ。"
+    },
+    {
+      "question_id": "08-573-04",
+      "chapter": 8,
+      "reference_pages": [
+        573,
+        574
+      ],
+      "title": "間質性肺炎の新しい国際分類",
+      "category": "疾患分類",
+      "textbook_context": "原本は特発性間質性肺炎と二次性の間質性肺疾患を記載。",
+      "medical_update": "2025年のERS/ATS分類は特発性だけでなく二次性間質性肺炎も統合して扱う。画像・病理パターンを重視し、従来の剥離性間質性肺炎（DIP）は肺胞マクロファージ肺炎（AMP）に名称変更された。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Update of the international multidisciplinary classification of the interstitial pneumonias: an ERS/ATS statement",
+          "publication_year": "2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40774805/",
+          "region": "国際",
+          "locator": "分類改訂の概要"
+        },
+        {
+          "name": "Updated European Respiratory Society-American Thoracic Society (ERS-ATS) Classification of Interstitial Pneumonias: The Radiologic Perspective",
+          "publication_year": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42808894/",
+          "region": "国際",
+          "locator": "改訂分類の画像診断上の解説"
+        }
+      ],
+      "comment": "2025年のERS/ATS分類は特発性だけでなく二次性間質性肺炎も統合して扱う。画像・病理パターンを重視し、従来の剥離性間質性肺炎（DIP）は肺胞マクロファージ肺炎（AMP）に名称変更された。"
+    },
+    {
+      "question_id": "08-573-05",
+      "chapter": 8,
+      "reference_pages": [
+        574
+      ],
+      "title": "新規抗がん薬による薬剤性肺障害",
+      "category": "薬剤有害事象",
+      "textbook_context": "原本はブレオマイシンなどの原因薬と症状・治療を記載。",
+      "medical_update": "抗体薬物複合体のトラスツズマブ デルクステカンでも重篤な間質性肺疾患が起こり得る。投与中の咳嗽や呼吸困難、新たなCT陰影に注意し、肺障害が疑われる場合は投与中止を含む速やかな対応が重要である。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "PMDA エンハーツ点滴静注用100mg 電子添文",
+          "publication_year": "2026",
+          "url": "https://www.pmda.go.jp/PmdaSearch/iyakuDetail/430574_4291452D1029_1_12",
+          "region": "日本",
+          "locator": "用法及び用量に関連する注意、11.1.1重大な副作用"
+        }
+      ],
+      "comment": "抗体薬物複合体のトラスツズマブ デルクステカンでも重篤な間質性肺疾患が起こり得る。投与中の咳嗽や呼吸困難、新たなCT陰影に注意し、肺障害が疑われる場合は投与中止を含む速やかな対応が重要である。"
+    },
+    {
+      "question_id": "08-575-02",
+      "chapter": 8,
+      "reference_pages": [
+        575
+      ],
+      "title": "膿胸の胸腔内併用療法",
+      "category": "治療",
+      "textbook_context": "原本は抗菌薬と胸腔ドレナージによる排膿を記載。",
+      "medical_update": "2023年英国胸部学会指針では、胸腔ドレナージで排液が止まり感染性胸水が残る場合、tPAとDNaseの胸腔内併用を考慮する。線維素とDNAを分解して排液を促す方法で、出血リスクや国内の適用条件に注意する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "British Thoracic Society Guideline for pleural disease",
+          "publication_year": "2023",
+          "url": "https://thorax.bmj.com/content/early/2023/08/08/thorax-2023-220304",
+          "region": "英国",
+          "locator": "Intrapleural therapy for managing pleural infection、条件付き推奨"
+        }
+      ],
+      "comment": "2023年英国胸部学会指針では、胸腔ドレナージで排液が止まり感染性胸水が残る場合、tPAとDNaseの胸腔内併用を考慮する。線維素とDNAを分解して排液を促す方法で、出血リスクや国内の適用条件に注意する。"
+    },
+    {
+      "question_id": "08-577-01",
+      "chapter": 8,
+      "reference_pages": [
+        577
+      ],
+      "title": "原発性自然気胸の保存的管理",
+      "category": "治療",
+      "textbook_context": "原本は自然治癒する場合と胸腔ドレーン、手術を記載。",
+      "medical_update": "2024年の欧州合同指針では、症状が軽く臨床的に安定した成人の原発性自然気胸では、画像上の大きさだけで処置を決めず保存的管理も選択肢となる。緊張性気胸や循環不全を伴う場合とは区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Joint ERS/EACTS/ESTS clinical practice guidelines on adults with spontaneous pneumothorax",
+          "publication_year": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38806203/",
+          "region": "欧州",
+          "locator": "PICO 1、保存的管理の条件付き推奨"
+        }
+      ],
+      "comment": "2024年の欧州合同指針では、症状が軽く臨床的に安定した成人の原発性自然気胸では、画像上の大きさだけで処置を決めず保存的管理も選択肢となる。緊張性気胸や循環不全を伴う場合とは区別する。"
+    },
+    {
+      "question_id": "08-577-05",
+      "chapter": 8,
+      "reference_pages": [
+        578,
+        579
+      ],
+      "title": "急性呼吸不全と非侵襲的呼吸補助",
+      "category": "治療",
+      "textbook_context": "原本はⅠ型・Ⅱ型の分類と酸素療法、人工呼吸を記載。",
+      "medical_update": "2026年米国胸部学会指針では、新規発症の成人急性低酸素性呼吸不全に高流量鼻カニュラ（HFNC）を従来の酸素療法より推奨する。急性高二酸化炭素血症では非侵襲的換気（NIV）が重要で、病態によって使い分ける。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "Noninvasive respiratory support for adult patients with acute respiratory failure: an official American Thoracic Society Clinical Practice Guideline",
+          "publication_year": "2026",
+          "url": "https://academic.oup.com/ajrccm/article/212/9/2135/8721554",
+          "region": "米国",
+          "locator": "PICO 1・2、従来の酸素療法との比較"
+        }
+      ],
+      "comment": "2026年米国胸部学会指針では、新規発症の成人急性低酸素性呼吸不全に高流量鼻カニュラ（HFNC）を従来の酸素療法より推奨する。急性高二酸化炭素血症では非侵襲的換気（NIV）が重要で、病態によって使い分ける。"
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest / MedicalQuiz",
+    "chapter": 8,
+    "stage": "C",
+    "batch": "C01-C07",
+    "version": "V001",
+    "status": "draft_for_review",
+    "source_problem_bank": "MJQuest_C08_B_P473-581_270Q_V010.json",
+    "source_problem_bank_sha256": "908ec6ae1b5e1c6f079aecba46f721f45fb2858c2fd2351e4524f79b64c04849",
+    "source_pages": [
+      473,
+      581
+    ],
+    "source_question_count": 270,
+    "update_count": 69,
+    "checked_on": "2026-12-12",
+    "schema_status": "HQ正式仕様未確認の暫定スキーマ",
+    "notes": [
+      "Bの最終承認（V011）は未実施。ユーザーの指示に従いV010を固定した参照版としてCを先行。",
+      "問題本体の修正は行わない。更新コメントは問題IDで分離管理する。",
+      "最新医学の補足であり、実際の診療は個別判断と国内の承認・適用条件を要する。",
+      "B最終承認V011未実施。ユーザーの指示に従いV010を参照版としてCを先行。",
+      "HQ正式JSON仕様未確認。C01-C02の暫定構造を踏襲。",
+      "全40問の設問・主題を照合し、選定テーマを外部資料で確認。全選択肢の現行医学との網羅的照合は未実施。",
+      "肺血栓塞栓症国内指針p.132の本文は取得できたがページ画像取得は失敗。原本のP505～520は画像で確認。",
+      "PAH新薬・心アミロイドーシス・心筋炎治療・心不全薬の詳細は追加調査候補。心不全薬はC04で扱う。",
+      "B最終承認V011未実施。V010を参照版としてCを先行。問題本体は不変。",
+      "HQ正式JSON仕様未確認。既存C01～C03の暫定スキーマを継承。",
+      "40問の設問・主題を確認し、原本の該当見開きを画像で確認。採用9テーマについて外部根拠を検索・確認。全選択肢の最新医学との網羅的照合は未実施。",
+      "P532の脂質沈着部位は旧知識ではなく原本の不正確な記載として補正。Bの該当問題では内膜・中膜の沈着部位そのものは正答としていない。",
+      "脳梗塞血栓回収とTEVARのコメントは欧米指針の内容を明記。国内の個別適用条件の確認は未実施。",
+      "くも膜下出血は学会指針の公開要約を参照。心不全指針・ESC大動脈指針の一部の本文取得は失敗したため検索取得された関連記述を使用。",
+      "追加調査候補：脳出血急性期降圧、抗凝固薬拮抗、腹部大動脈瘤治療適応、バージャー病・レイノー病。",
+      "B最終承認V011未実施。V010を参照版としてCを先行。問題本体は不変。",
+      "40問の設問・主題および原本P537～552の該当見開きを確認。選定8テーマの外部根拠を確認。全選択肢の網羅的な最新医学照合は未実施。",
+      "Baveno VIIIはPDF本文取得に成功したがページ画像取得失敗。国内のTIPS適用・保険条件は未確認。ERS/ATSは本文検索抜粋を使用し、直接取得失敗。",
+      "日本呼吸器学会2024成人肺炎指針は公式目次と学会公開講演抄録でCQ18・19の結論を確認。指針全文は未確認。",
+      "米国ATS 2025肺炎指針は条件付き推奨として明記。国内指針とは区別する。",
+      "追加調査候補：門脈血栓症・Budd-Chiari症候群、クループ、パルスオキシメーターの測定限界。",
+      "画像資料や基礎解剖・生理の安定した知識には無理に追記しない。HQ正式JSON仕様未確認。",
+      "B最終承認V011未実施。V010を参照版としてCを先行。問題本体は不変。",
+      "40問の設問・主題、原本P553～568の該当見開きを確認し、採用9テーマの外部資料を調査。全選択肢の網羅的最新医学照合は未実施。",
+      "GOLD 2027は2026年11月公表。PDF本文抜粋を確認、ページ画像取得は失敗。JRS 2026第7版は公開目次のみ確認。デュピルマブのPMDA掲載資料p.12–13は画像確認済。",
+      "GINA・ERS・真菌症指針の一部は再アクセス時に取得制限があり、検索結果の公開本文・抄録に基づく。海外推奨の国内承認・保険条件は個別確認していない。",
+      "カンジダの項目は2016年IDSA指針に基づく原本の臨床的補足であり、新規改訂ではない。フルコナゾールのアスペルギルスへの不適切な使用も原本補正。",
+      "追加調査候補：MRSA・緑膿菌の国内耐性動向、誤嚥性肺臓炎、急性細気管支炎、鼻茸を伴う副鼻腔炎、原発性線毛機能不全。",
+      "HQ正式JSON仕様未確認。既存の暫定スキーマを継承。",
+      "C05個別・累積JSONに40問分の状態記録が欠落。今回の累積版ではC05既存コメント有無から復元。旧ファイル・既存51件は変更なし。",
+      "B最終承認V011未実施。V010を参照版としてCを先行。問題本体は不変。",
+      "原本P569～581の見開き画像およびV010の最終30問の設問・全選択肢を通読し、採用9テーマを外部資料で確認。全選択肢の現行医学との網羅的照合は未実施。",
+      "外部資料はHTML本文・公開抄録・検索で取得した関連記述を使用。ERS分類・気胸指針の本文再取得は失敗したため公開抄録・解説に基づく。PMDA電子添文はHTMLで確認。PDF本文の独立したページ画像確認は行っていない。",
+      "tPA/DNaseの国内承認・保険適用、海外指針の国内個別適用条件は未確認。",
+      "追加調査候補：石綿肺・珪肺の疫学、ARDSの薬物療法、膠原病肺の個別治療、胸水検査、術後無気肺。HQ正式JSON仕様未確認。"
+    ],
+    "question_review_status": [
+      {
+        "question_id": "08-473-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-473-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-473-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-473-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-473-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-475-01",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-475-02",
+        "status": "no_update_this_pass",
+        "reason": "U波の発生機序は追加調査対象。現時点で更新コメントを採用しない。"
+      },
+      {
+        "question_id": "08-475-03",
+        "status": "no_update_this_pass",
+        "reason": "U波の発生機序は追加調査対象。現時点で更新コメントを採用しない。"
+      },
+      {
+        "question_id": "08-475-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-475-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-477-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-477-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-477-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-477-04",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-477-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-479-01",
+        "status": "no_update_this_pass",
+        "reason": "リウマチ熱の診断・再発予防は関連2問で補足。皮膚感染との関係は必要時に追加調査。"
+      },
+      {
+        "question_id": "08-479-02",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-479-03",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-479-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-479-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-481-01",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-481-02",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-481-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-481-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-481-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-483-01",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-483-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-483-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-483-04",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-483-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-485-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-485-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-485-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-485-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-485-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-487-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-487-02",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-487-03",
+        "status": "no_update_this_pass",
+        "reason": "Kirklin分類と現在の形態分類の対応は追加調査対象。"
+      },
+      {
+        "question_id": "08-487-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立した更新コメントを採用しない（基本知識、関連問題での補足、または追加調査対象）"
+      },
+      {
+        "question_id": "08-487-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-489-01",
+        "status": "update_created",
+        "reason": "採用：心房中隔欠損症の閉鎖適応"
+      },
+      {
+        "question_id": "08-489-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-489-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-489-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-489-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-491-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-491-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-491-03",
+        "status": "no_update_this_pass",
+        "reason": "経皮的閉鎖は原本にもあるため、重複する一般的補足は見送る。早産児PDAの新しい治療指針は追加調査候補。"
+      },
+      {
+        "question_id": "08-491-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-491-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-493-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-493-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-493-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-493-04",
+        "status": "update_created",
+        "reason": "採用：ファロー四徴症の術後管理"
+      },
+      {
+        "question_id": "08-493-05",
+        "status": "update_created",
+        "reason": "採用：アイゼンメンゲル症候群の薬物療法"
+      },
+      {
+        "question_id": "08-495-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-495-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-495-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-495-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-495-05",
+        "status": "update_created",
+        "reason": "採用：高血圧の診断基準と降圧目標"
+      },
+      {
+        "question_id": "08-497-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-497-02",
+        "status": "update_created",
+        "reason": "採用：原発性アルドステロン症の発見"
+      },
+      {
+        "question_id": "08-497-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-497-04",
+        "status": "update_created",
+        "reason": "採用：腎デナベーションという治療選択肢"
+      },
+      {
+        "question_id": "08-497-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-499-01",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-499-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-499-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-499-04",
+        "status": "update_created",
+        "reason": "採用：腎動脈狭窄の血行再建適応"
+      },
+      {
+        "question_id": "08-499-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-501-01",
+        "status": "no_update_this_pass",
+        "reason": "起立性低血圧の現行診断・薬物適応は追加調査候補。今回は独立コメントなし。"
+      },
+      {
+        "question_id": "08-501-02",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-501-03",
+        "status": "update_created",
+        "reason": "採用：INOCAと冠微小循環障害"
+      },
+      {
+        "question_id": "08-501-04",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-501-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-503-01",
+        "status": "update_created",
+        "reason": "採用：冠動脈狭窄の機能的評価"
+      },
+      {
+        "question_id": "08-503-02",
+        "status": "no_update_this_pass",
+        "reason": "慢性冠疾患のβ遮断薬の長期予後効果は新しい試験もあり、追加調査候補。今回は独立コメントなし。"
+      },
+      {
+        "question_id": "08-503-03",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-503-04",
+        "status": "update_created",
+        "reason": "採用：心筋梗塞の病型分類"
+      },
+      {
+        "question_id": "08-503-05",
+        "status": "no_update_this_pass",
+        "reason": "本ロットでは独立コメントを採用しない。基礎病態・症状・検査所見などを基本解説で学ぶか、同一疾患の関連コメントに集約する。"
+      },
+      {
+        "question_id": "08-505-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-505-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-505-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-505-04",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-505-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-507-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-507-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-507-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-507-04",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-507-05",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-509-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-509-02",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-509-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-509-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-509-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-511-01",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-511-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-511-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-511-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-511-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-513-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-513-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-513-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-513-04",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-513-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-515-01",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-515-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-515-03",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-515-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-515-05",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-517-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-517-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-517-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-517-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-517-05",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-519-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-519-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-519-03",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-519-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-519-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-521-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-521-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-521-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-521-04",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-521-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-523-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-523-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-523-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-523-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-523-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-525-01",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-525-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-525-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-525-04",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-525-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-527-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-527-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-527-03",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-527-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-527-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-529-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-529-02",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-529-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-529-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-529-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-531-01",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-531-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-531-03",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-531-04",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-531-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-533-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-533-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-533-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-533-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-533-05",
+        "status": "update_created",
+        "reason": "根拠を確認した更新コメントを採用"
+      },
+      {
+        "question_id": "08-535-01",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-535-02",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-535-03",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-535-04",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-535-05",
+        "status": "no_update_this_pass",
+        "reason": "基本知識、関連設問での補足、または追加調査候補のため独立コメントを付けない"
+      },
+      {
+        "question_id": "08-537-01",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-537-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-537-03",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-537-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-537-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-539-01",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-539-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-539-03",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-539-04",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-539-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-541-01",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-541-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-541-03",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-541-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-541-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-543-01",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-543-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-543-03",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-543-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-543-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-545-01",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-545-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-545-03",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-545-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-545-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-547-01",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-547-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-547-03",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-547-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-547-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-549-01",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-549-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-549-03",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-549-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-549-05",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-551-01",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-551-02",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-551-03",
+        "status": "update_created",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-551-04",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-551-05",
+        "status": "no_update_this_pass",
+        "reason": "C05の既存コメント有無から欠落した状態記録を復元。医学的再審査ではない。"
+      },
+      {
+        "question_id": "08-553-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-553-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-553-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-553-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-553-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-555-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-555-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-555-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-555-04",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-555-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-557-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-557-02",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-557-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-557-04",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-557-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-559-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-559-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-559-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-559-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-559-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-561-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-561-02",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-561-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-561-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-561-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-563-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-563-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-563-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-563-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-563-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-565-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-565-02",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-565-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-565-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-565-05",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-567-01",
+        "status": "update_created",
+        "reason": "補足コメント作成"
+      },
+      {
+        "question_id": "08-567-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-567-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-567-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-567-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。本ロットでは独立した更新を採用しない（安定した知識、関連項目で補足、または追加調査候補）。"
+      },
+      {
+        "question_id": "08-569-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-569-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-569-03",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-569-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-569-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-571-01",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-571-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-571-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-571-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-571-05",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-573-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-573-02",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-573-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-573-04",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-573-05",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-575-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-575-02",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-575-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-575-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-575-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-577-01",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-577-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-577-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-577-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-577-05",
+        "status": "update_created",
+        "reason": "更新コメントを採用。"
+      },
+      {
+        "question_id": "08-579-01",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-579-02",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-579-03",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-579-04",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      },
+      {
+        "question_id": "08-579-05",
+        "status": "no_update_this_pass",
+        "reason": "主題確認済み。安定した知識、関連コメントで補足、または追加調査候補のため独立コメントは採用しない。"
+      }
+    ]
+  }
+}

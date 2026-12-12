@@ -1,0 +1,2924 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 10,
+  "stage": "C",
+  "status": "pending_HQ_review",
+  "comments": [
+    {
+      "update_id": "C10-MU-001",
+      "question_id": "10-694-03",
+      "chapter": 10,
+      "topic": "卵管妊娠（検査）",
+      "title": "妊娠検査が陽性でも妊娠部位がわからない？",
+      "category": "診断の更新",
+      "reference_pages": [
+        694,
+        695
+      ],
+      "textbook_context": "原本は尿中hCGと経腟超音波、妊娠5週以降の胎嚢の有無を記載。",
+      "comment": "妊娠検査が陽性でも、超音波で妊娠部位がわからないことがある。この場合は血中hCG（妊娠に関係するホルモン）の変化と超音波の再検査で判断する。hCGの値だけでは異所性妊娠を確定できない。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "NICE",
+          "title": "NG126: Diagnosis of viable intrauterine pregnancy and of tubal ectopic pregnancy",
+          "publication_year_or_version": "2019（診断関連改訂、NG126は2026年6月更新）",
+          "url": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-002",
+      "question_id": "10-694-04",
+      "chapter": 10,
+      "topic": "卵管妊娠（治療）",
+      "title": "卵管妊娠でも自然経過を待てる場合がある",
+      "category": "治療の更新",
+      "reference_pages": [
+        695
+      ],
+      "textbook_context": "原本では手術療法と未破裂例のMTX療法を説明。",
+      "comment": "英国の指針では、全身状態が安定し、卵管が破裂しておらず、病変が小さくhCGが低い場合には、手術をせず経過をみる方法も選択肢となる。",
+      "character_count": 65,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "NICE",
+          "title": "NG126: Management of tubal ectopic pregnancy",
+          "publication_year_or_version": "2019（待機療法の改訂）",
+          "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-tubal-ectopic-pregnancy",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "兵庫県立尼崎総合医療センター",
+          "title": "当院で手術をお考えの方へ（婦人科・異所性妊娠）",
+          "publication_year_or_version": "公開年未確認",
+          "url": "https://agmc.hyogo.jp/department/surgery/gynecology/surgery/",
+          "scope": "日本・施設の診療案内",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-022",
+      "question_id": "10-694-04",
+      "chapter": 10,
+      "topic": "卵管妊娠の薬物療法後の管理",
+      "title": "卵管妊娠の薬物療法後はhCGを追跡する",
+      "category": "治療の更新",
+      "reference_pages": [
+        695
+      ],
+      "textbook_context": "原本では手術療法と未破裂例のMTX療法を説明。",
+      "comment": "英国の指針では、メトトレキサート（MTX）で卵管妊娠を治療した後も、血中hCGを測定して経過を確認する。日本での保険適用とは区別して理解する。",
+      "character_count": 71,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "NICE",
+          "title": "NG126: Management of tubal ectopic pregnancy",
+          "publication_year_or_version": "2019（待機療法の改訂）",
+          "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-tubal-ectopic-pregnancy",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "兵庫県立尼崎総合医療センター",
+          "title": "当院で手術をお考えの方へ（婦人科・異所性妊娠）",
+          "publication_year_or_version": "公開年未確認",
+          "url": "https://agmc.hyogo.jp/department/surgery/gynecology/surgery/",
+          "scope": "日本・施設の診療案内",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-003",
+      "question_id": "10-696-03",
+      "chapter": 10,
+      "topic": "胞状奇胎（病理・分類）",
+      "title": "胞状奇胎をタンパク質や遺伝子で見分ける",
+      "category": "診断の更新",
+      "reference_pages": [
+        697
+      ],
+      "textbook_context": "原本は絨毛の嚢胞化の範囲による全・部分胞状奇胎の分類を説明。",
+      "comment": "全胞状奇胎を見分けるため、組織に含まれるp57というタンパク質を調べる検査が役立つ。部分胞状奇胎と通常の流産を区別するには、遺伝子を調べる検査も有用である。",
+      "character_count": 78,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "FIGO Cancer Report",
+          "title": "Diagnosis and management of gestational trophoblastic disease: 2025 update",
+          "publication_year_or_version": "2025",
+          "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/ijgo.70275",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-004",
+      "question_id": "10-696-04",
+      "chapter": 10,
+      "topic": "胞状奇胎（症状）",
+      "title": "胞状奇胎は妊娠初期に発見されるように",
+      "category": "疫学・臨床像",
+      "reference_pages": [
+        697
+      ],
+      "textbook_context": "原本は子宮増大、妊娠悪阻、高血圧症状などの典型像を説明。",
+      "comment": "超音波検査の普及により、胞状奇胎は妊娠初期に発見されることが増えた。そのため、教科書にあるような著しい子宮の増大や妊娠高血圧腎症がみられない例も多い。",
+      "character_count": 75,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "FIGO Cancer Report",
+          "title": "Diagnosis and management of gestational trophoblastic disease: 2025 update（公開全文）",
+          "publication_year_or_version": "2025",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411817/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-005",
+      "question_id": "10-696-05",
+      "chapter": 10,
+      "topic": "胞状奇胎（検査）",
+      "title": "胞状奇胎は超音波だけでは見分けにくい",
+      "category": "診断の更新",
+      "reference_pages": [
+        697,
+        698
+      ],
+      "textbook_context": "原本はhCGと特徴的なエコー像を記載。",
+      "comment": "妊娠初期の胞状奇胎では、教科書にある蜂の巣のような超音波像がみられないことがある。部分胞状奇胎では胎児の一部がみられる場合もあり、確定診断には摘出した組織の病理検査が重要である。",
+      "character_count": 89,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "FIGO Cancer Report",
+          "title": "Diagnosis and management of gestational trophoblastic disease: 2025 update（公開全文）",
+          "publication_year_or_version": "2025",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411817/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-006",
+      "question_id": "10-698-01",
+      "chapter": 10,
+      "topic": "胞状奇胎（経過管理）",
+      "title": "胞状奇胎は治療後もhCGの変化に注意",
+      "category": "診断の更新",
+      "reference_pages": [
+        698
+      ],
+      "textbook_context": "原本は子宮内容除去後のhCG推移による続発性病変の管理を記載。",
+      "comment": "胞状奇胎の治療後は血中hCGを測定する。2025年の国際基準では、3週間以上にわたって4回横ばい、または2週間以上にわたって3回連続で上昇する場合などは、奇胎後絨毛性腫瘍の診断基準に該当する。",
+      "character_count": 96,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "FIGO Cancer Report",
+          "title": "Diagnosis and management of gestational trophoblastic disease: 2025 update（公開全文）",
+          "publication_year_or_version": "2025",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12411817/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-007",
+      "question_id": "10-698-04",
+      "chapter": 10,
+      "topic": "自然流産（切迫・進行）",
+      "title": "切迫流産は安静にすれば防げるのか？",
+      "category": "従来知識の修正",
+      "reference_pages": [
+        699,
+        701
+      ],
+      "textbook_context": "原本p.701は切迫流産に対する安静を基本的治療と記載。",
+      "comment": "以前は切迫流産の治療として安静が重視されていた。しかし、一律に床上安静とすることで流産を防げるという十分な医学的根拠はない。",
+      "character_count": 62,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "Cochrane",
+          "title": "Bed rest during pregnancy for preventing miscarriage",
+          "publication_year_or_version": "2005（既存レビュー）",
+          "url": "https://www.cochrane.org/evidence/CD003576_bed-rest-during-pregnancy-preventing-miscarriage",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "PERİDER / TJOD",
+          "title": "Joint review on threatened abortion and guideline for its treatment",
+          "publication_year_or_version": "2025",
+          "url": "https://tjoddergisi.org/article/10.4274/tjod.galenos.2025.36926",
+          "scope": "トルコ・学会共同指針",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-008",
+      "question_id": "10-698-04",
+      "chapter": 10,
+      "topic": "自然流産（切迫・進行）",
+      "title": "流産経験のある妊婦に黄体ホルモンを使う",
+      "category": "治療の更新",
+      "reference_pages": [
+        699,
+        701
+      ],
+      "textbook_context": "原本は切迫流産の薬物療法を対症療法中心に説明。",
+      "comment": "英国では、過去に流産を経験し、子宮内妊娠が確認された妊娠初期の出血例に、黄体ホルモン（プロゲステロン）の腟用製剤が勧められている。すべての切迫流産が対象ではなく、日本の適応とは区別する。",
+      "character_count": 93,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "NICE",
+          "title": "NG126: Management of miscarriage",
+          "publication_year_or_version": "2021・2023改訂、2026年6月更新",
+          "url": "https://www.nice.org.uk/guidance/ng126/chapter/management-of-miscarriage",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-009",
+      "question_id": "10-698-05",
+      "chapter": 10,
+      "topic": "自然流産（完全・不全）",
+      "title": "流産では自然排出を待つ方法も選択できる",
+      "category": "治療の更新",
+      "reference_pages": [
+        699,
+        701
+      ],
+      "textbook_context": "原本p.701は不可逆流産の確定後に速やかに子宮内容除去を行うと説明。",
+      "comment": "以前は流産が確定すると速やかに子宮内容を取り除くことが重視されていた。現在は不全流産や稽留流産でも、出血や感染の状態に応じ、自然に排出されるのを待つ方法も選べる。",
+      "character_count": 81,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "自然流産に対し待機的管理もしくは外科的治療となっているが、どちらを選択すべきか？",
+          "publication_year_or_version": "産科編2023に基づく解説（ページ発行年未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_12/",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-023",
+      "question_id": "10-698-05",
+      "chapter": 10,
+      "topic": "流産手術の方法",
+      "title": "流産手術には組織を吸引する方法もある",
+      "category": "治療の更新",
+      "reference_pages": [
+        699,
+        701
+      ],
+      "textbook_context": "原本p.701は流産確定後の子宮内容除去を説明。",
+      "comment": "日本では流産手術の方法として、手動式真空吸引法（MVA）も用いられている。子宮内の組織を吸引して取り除く方法である。",
+      "character_count": 58,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "自然流産に対し待機的管理もしくは外科的治療となっているが、どちらを選択すべきか？",
+          "publication_year_or_version": "産科編2023に基づく解説（ページ発行年未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_12/",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-010",
+      "question_id": "10-700-03",
+      "chapter": 10,
+      "topic": "自然流産（診断）",
+      "title": "妊娠初期の心拍未確認だけで流産と診断しない",
+      "category": "診断の更新",
+      "reference_pages": [
+        700,
+        701
+      ],
+      "textbook_context": "原本は妊娠週数による胎児心拍の検出を記載。",
+      "comment": "妊娠初期は心拍が確認できなくても流産とは限らない。英国の指針では、経腟超音波で頭殿長（頭からお尻までの長さ）が7mm未満で心拍がみられない場合、少なくとも7日後に再検査する。",
+      "character_count": 87,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "NICE",
+          "title": "NG126: Diagnosis of viable intrauterine pregnancy and of tubal ectopic pregnancy",
+          "publication_year_or_version": "2019（診断関連改訂、NG126は2026年6月更新）",
+          "url": "https://www.nice.org.uk/guidance/NG126/chapter/diagnosis-of-viable-intrauterine-pregnancy-and-of-tubal-ectopic-pregnancy",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-011",
+      "question_id": "10-700-05",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群（基本概念）",
+      "title": "妊娠高血圧症候群の略称がPIHからHDPへ",
+      "category": "定義の更新",
+      "reference_pages": [
+        701,
+        702
+      ],
+      "textbook_context": "原本は2005年の名称変更と妊娠20週以降の高血圧を中心とする旧定義を掲載。",
+      "comment": "2018年の国内改訂で、妊娠高血圧症候群の英語の略称はPIHからHDPに変わった。妊娠してから高血圧になった人だけでなく、妊娠前から高血圧がある人も含めて扱うようになった。",
+      "character_count": 86,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "国立成育医療研究センター",
+          "title": "妊娠高血圧症候群（Hypertensive Disorders of Pregnancy: HDP）",
+          "publication_year_or_version": "2018年改訂分類の解説（ページ発行年未確認）",
+          "url": "https://www.ncchd.go.jp/hospital/sickness/children/037.html",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "渡辺員支",
+          "title": "妊娠高血圧症候群の新たな定義・臨床分類",
+          "publication_year_or_version": "2018",
+          "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1409209435",
+          "scope": "日本・医学誌",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-012",
+      "question_id": "10-702-01",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群（病型）",
+      "title": "妊娠高血圧腎症の診断基準が変わった",
+      "category": "定義の更新",
+      "reference_pages": [
+        702
+      ],
+      "textbook_context": "原本の妊娠高血圧腎症は高血圧と蛋白尿を要する旧定義。",
+      "comment": "以前は高血圧と蛋白尿が診断に必要だった。2018年の国内改訂では、蛋白尿がなくても、妊娠20週以降の新たな高血圧に母体の臓器や胎盤の機能障害を伴えば診断できるようになった。",
+      "character_count": 86,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "渡辺員支",
+          "title": "妊娠高血圧症候群の新たな定義・臨床分類",
+          "publication_year_or_version": "2018",
+          "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1409209435",
+          "scope": "日本・医学誌",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "国立成育医療研究センター",
+          "title": "妊娠高血圧症候群（Hypertensive Disorders of Pregnancy: HDP）",
+          "publication_year_or_version": "2018年改訂分類の解説（ページ発行年未確認）",
+          "url": "https://www.ncchd.go.jp/hospital/sickness/children/037.html",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-024",
+      "question_id": "10-702-01",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群の早発型",
+      "title": "妊娠高血圧症候群の早発型は34週未満に",
+      "category": "定義の更新",
+      "reference_pages": [
+        702
+      ],
+      "textbook_context": "原本p.702では早発型を32週未満と記載。",
+      "comment": "妊娠高血圧症候群の早発型は、2016年版テキストでは32週未満の発症とされている。2018年の国内改訂では、34週未満の発症を早発型とするように変わった。",
+      "character_count": 77,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "渡辺員支",
+          "title": "妊娠高血圧症候群の新たな定義・臨床分類",
+          "publication_year_or_version": "2018",
+          "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1409209435",
+          "scope": "日本・医学誌",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "国立成育医療研究センター",
+          "title": "妊娠高血圧症候群（Hypertensive Disorders of Pregnancy: HDP）",
+          "publication_year_or_version": "2018年改訂分類の解説（ページ発行年未確認）",
+          "url": "https://www.ncchd.go.jp/hospital/sickness/children/037.html",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-013",
+      "question_id": "10-702-03",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群（検査）",
+      "title": "妊娠高血圧症候群の重症分類から蛋白尿量が外れた",
+      "category": "定義の更新",
+      "reference_pages": [
+        702,
+        703
+      ],
+      "textbook_context": "原本の重症分類は血圧または高度蛋白尿を基準とする。",
+      "comment": "2018年の国内改訂では、蛋白尿の量を妊娠高血圧症候群の重症分類の基準としなくなった。血圧の高さに加え、母体の臓器や胎盤の機能に異常がないかを評価する。",
+      "character_count": 76,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "渡辺員支",
+          "title": "妊娠高血圧症候群の新たな定義・臨床分類",
+          "publication_year_or_version": "2018",
+          "url": "https://webview.isho.jp/journal/detail/abs/10.11477/mf.1409209435",
+          "scope": "日本・医学誌",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-014",
+      "question_id": "10-702-03",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群（検査）",
+      "title": "妊娠高血圧腎症を血液検査で予測する",
+      "category": "検査の進歩",
+      "reference_pages": [
+        703
+      ],
+      "textbook_context": "原本には血算・肝腎機能・凝固系などの検査が掲載される。",
+      "comment": "血液中のsFlt-1とPlGFという、胎盤や血管に関係する物質の比が、妊娠高血圧腎症の短期的な発症予測に役立つ。この検査だけで確定診断することはできない。",
+      "character_count": 77,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "Ohkuchi A, et al.",
+          "title": "Short-term prediction of preeclampsia using the sFlt-1/PlGF ratio: a subanalysis of pregnant Japanese women from the PROGNOSIS Asia study",
+          "publication_year_or_version": "2021",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/33727707/",
+          "scope": "日本人対象の研究",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-015",
+      "question_id": "10-702-05",
+      "chapter": 10,
+      "topic": "子癇",
+      "title": "子癇は妊娠高血圧症候群の合併症に",
+      "category": "分類の更新",
+      "reference_pages": [
+        702,
+        703
+      ],
+      "textbook_context": "原本では子癇を妊娠高血圧症候群の4病型の一つとして掲載。",
+      "comment": "子癇は妊娠に関連してけいれんを起こす病態である。2018年の国内改訂では、子癇は4病型の一つではなく重要な合併症として扱われるようになった。代わりに高血圧合併妊娠が病型に加わった。",
+      "character_count": 90,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "国立成育医療研究センター",
+          "title": "妊娠高血圧症候群（Hypertensive Disorders of Pregnancy: HDP）",
+          "publication_year_or_version": "2018年改訂分類の解説（ページ発行年未確認）",
+          "url": "https://www.ncchd.go.jp/hospital/sickness/children/037.html",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-016",
+      "question_id": "10-704-01",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群（治療）",
+      "title": "妊娠前からの高血圧は早めの治療が有効",
+      "category": "研究による更新",
+      "reference_pages": [
+        704
+      ],
+      "textbook_context": "原本では妊娠高血圧腎症の治療と降圧薬を説明。関連病型について補足。",
+      "comment": "妊娠前から軽度の高血圧がある妊婦を対象とした2022年の米国の研究では、血圧140/90mmHg未満を目標に治療する方が、重症化を待って治療するより妊娠の経過が良好だった。",
+      "character_count": 86,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "Tita ATN, et al.",
+          "title": "Treatment for Mild Chronic Hypertension during Pregnancy (CHAP)",
+          "publication_year_or_version": "2022",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35363951/",
+          "scope": "米国・ランダム化比較試験",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-017",
+      "question_id": "10-704-01",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群（治療）",
+      "title": "妊娠中の体重増加の目安が変わった",
+      "category": "指導基準の更新",
+      "reference_pages": [
+        704
+      ],
+      "textbook_context": "原本はBMI18～24で7～10kgを目安とする旧基準を掲載。",
+      "comment": "日本では2021年に妊娠中の体重増加の目安が変わった。単胎妊娠では、妊娠前のBMIが18.5未満なら12～15kg、18.5以上25未満なら10～13kg、25以上30未満なら7～10kgが目安となる。個々の状態に応じて調整する。",
+      "character_count": 115,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "医薬基盤・健康・栄養研究所（掲載サイト）",
+          "title": "妊娠前からはじめる妊産婦のための食生活指針：適正な体重増加量について",
+          "publication_year_or_version": "2021年指導目安",
+          "url": "https://www.nibn.go.jp/eiken/ninsanpu/weightgain.html",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-018",
+      "question_id": "10-704-02",
+      "chapter": 10,
+      "topic": "妊娠悪阻（臨床像）",
+      "title": "妊娠悪阻の重症度を症状の点数で評価する",
+      "category": "診断の更新",
+      "reference_pages": [
+        704
+      ],
+      "textbook_context": "原本は症状による3段階の病期区分を記載。",
+      "comment": "英国の2024年の指針では、吐き気の持続時間や嘔吐回数などを点数化して妊娠悪阻の重症度を評価する。尿中ケトン体は脱水の指標ではなく、その値だけで重症度を決めない。",
+      "character_count": 81,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "Royal College of Obstetricians and Gynaecologists",
+          "title": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69)",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38311315/",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-019",
+      "question_id": "10-704-02",
+      "chapter": 10,
+      "topic": "妊娠悪阻（臨床像）",
+      "title": "つわりが起こる仕組みが見えてきた",
+      "category": "新しい医学知見",
+      "reference_pages": [
+        704
+      ],
+      "textbook_context": "原本は妊娠初期の悪心・嘔吐と脱水、栄養障害を記載。",
+      "comment": "2024年の研究で、胎児や胎盤が作るGDF15という物質が母体の脳幹に作用し、つわりや妊娠悪阻に関係することが示された。母体がこの物質にどれだけ敏感かも関係し、新しい治療法の研究につながる知見である。",
+      "character_count": 100,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "Fejzo M, et al.",
+          "title": "GDF15 linked to maternal risk of nausea and vomiting during pregnancy",
+          "publication_year_or_version": "2024（オンライン2023年12月）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38092039/",
+          "scope": "国際・原著研究",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-020",
+      "question_id": "10-704-03",
+      "chapter": 10,
+      "topic": "妊娠悪阻（神経合併症）",
+      "title": "妊娠悪阻ではブドウ糖点滴前にビタミンB1を",
+      "category": "治療の補足",
+      "reference_pages": [
+        704
+      ],
+      "textbook_context": "原本は重症妊娠悪阻のWernicke脳症とビタミンB1不足を記載。",
+      "comment": "妊娠悪阻で食事が取れない状態が続くと、ビタミンB1が不足する。英国の2024年の指針では、このような入院患者への補充を勧めている。特にブドウ糖の点滴前の補充は、ウェルニッケ脳症の予防に重要である。",
+      "character_count": 98,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "Royal College of Obstetricians and Gynaecologists",
+          "title": "The Management of Nausea and Vomiting in Pregnancy and Hyperemesis Gravidarum (Green-top Guideline No. 69)",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38311315/",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-021",
+      "question_id": "10-704-05",
+      "chapter": 10,
+      "topic": "多胎妊娠（一卵性双胎）",
+      "title": "双子の絨毛膜は妊娠初期に確認する",
+      "category": "検査の更新",
+      "reference_pages": [
+        705
+      ],
+      "textbook_context": "原本は一卵性双胎の分割時期と膜性分類を説明。",
+      "comment": "2025年の国際指針では、妊娠13週6日より前に超音波で双胎の絨毛膜を調べることを勧めている。絨毛膜が1つか2つかを早く見分け、双胎間輸血症候群などのリスクに応じた妊娠管理を行う。",
+      "character_count": 90,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "ISUOG",
+          "title": "ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy",
+          "publication_year_or_version": "2025",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11788470/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-025",
+      "question_id": "10-706-03",
+      "chapter": 10,
+      "topic": "双胎間輸血症候群",
+      "title": "双子の血液の偏りを早く見つけるには",
+      "category": "検査・管理の更新",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "textbook_context": "原本は双胎間輸血症候群（TTTS）の胎盤内血管吻合と循環障害を記載。",
+      "comment": "一つの胎盤を共有する双子で羊膜腔が別々の場合、2024年の米国指針は妊娠16週から少なくとも2週間ごとの超音波検査を勧めている。羊水量や胎児の膀胱を観察し、双胎間輸血症候群の早期発見につなげる。",
+      "character_count": 97,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM（米国母体胎児医学会）",
+          "title": "Consult Series #72: Twin-twin transfusion syndrome and twin anemia-polycythemia sequence",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39029545/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-026",
+      "question_id": "10-706-03",
+      "chapter": 10,
+      "topic": "双胎間輸血症候群",
+      "title": "おなかの中の双子をレーザーで治療する",
+      "category": "治療の発展",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "textbook_context": "原本はTTTSの病態を説明。治療の具体的な適応を補足する。",
+      "comment": "双胎間輸血症候群では、胎盤内のつながった血管をレーザーで閉じる胎児手術が行われる。2024年の米国指針では妊娠16～26週の一定の重症度の症例に標準治療として推奨され、日本でも専門施設で実施されている。",
+      "character_count": 101,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM（米国母体胎児医学会）",
+          "title": "Consult Series #72: Twin-twin transfusion syndrome and twin anemia-polycythemia sequence",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39029545/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "国立成育医療研究センター",
+          "title": "胎児診療科",
+          "publication_year_or_version": "公開年未確認",
+          "url": "https://www.ncchd.go.jp/hospital/about/section/perinatal/taiji/",
+          "scope": "日本・施設の診療案内",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-027",
+      "question_id": "10-706-03",
+      "chapter": 10,
+      "topic": "双胎間輸血症候群",
+      "title": "双子の一方が貧血でも羊水量が同じことがある",
+      "category": "疾患概念の発展",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "textbook_context": "原本のTTTSの血液移動機序に関連する別の双胎合併症。",
+      "comment": "同じ胎盤を共有する双子では、羊水量の大きな差がなくても、一方が貧血、他方が多血症になることがある。TAPS（双胎貧血多血症）と呼び、胎児の脳の動脈の血流速度を超音波で調べて診断する。",
+      "character_count": 91,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM（米国母体胎児医学会）",
+          "title": "Consult Series #72: Twin-twin transfusion syndrome and twin anemia-polycythemia sequence",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/39029545/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "ISUOG（国際産婦人科超音波学会）",
+          "title": "ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy",
+          "publication_year_or_version": "2025",
+          "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-028",
+      "question_id": "10-706-04",
+      "chapter": 10,
+      "topic": "双胎の一児死亡",
+      "title": "双子の一児が亡くなった後の脳の検査",
+      "category": "検査・管理の更新",
+      "reference_pages": [
+        707
+      ],
+      "textbook_context": "原本は一児死亡後の生存児の循環障害・脳障害を記載。",
+      "comment": "胎盤を共有する双子の一児が亡くなると、もう一児の血流が急変し脳に障害が起こることがある。2025年の国際指針は専門施設での管理を勧め、死亡後4～6週頃に胎児の脳を画像で詳しく評価する。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "ISUOG（国際産婦人科超音波学会）",
+          "title": "ISUOG Practice Guidelines (updated): role of ultrasound in twin pregnancy",
+          "publication_year_or_version": "2025",
+          "url": "https://obgyn.onlinelibrary.wiley.com/doi/10.1002/uog.29166",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "ISUOG",
+          "title": "Single Fetal Demise",
+          "publication_year_or_version": "2026（公開情報）",
+          "url": "https://www.isuog.org/clinical-resources/patient-information-series/patient-information-pregnancy-conditions/multiple-pregnancies/singletwinfetaldemise.html",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-029",
+      "question_id": "10-710-05",
+      "chapter": 10,
+      "topic": "児頭骨盤不均衡の診断と治療",
+      "title": "骨盤の計測はすべての妊婦に必要なのか",
+      "category": "検査の見直し",
+      "reference_pages": [
+        711,
+        712
+      ],
+      "textbook_context": "原本はCPDを疑う際の骨盤計測や内診法を記載。",
+      "comment": "2018年のWHO指針は、健康な妊婦が陣痛で入院した際に骨盤の広さを内診で一律に測ることを勧めていない。児頭骨盤不均衡が疑われる場合の個別の評価と、全員に行う検査は区別する必要がある。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO",
+          "title": "WHO recommendations: intrapartum care for a positive childbirth experience — Evidence and recommendations",
+          "publication_year_or_version": "2018",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK513805/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-030",
+      "question_id": "10-712-03",
+      "chapter": 10,
+      "topic": "羊水過多症の検査・処置",
+      "title": "羊水の量は超音波で数値として評価する",
+      "category": "検査の発展",
+      "reference_pages": [
+        712,
+        713
+      ],
+      "textbook_context": "原本は羊水の実量と超音波でのエコーフリースペースを記載。",
+      "comment": "羊水過多は超音波で羊水の深さを測って判断する。子宮を4区画に分けて深さを合計した値をAFIという。日本産婦人科医会の解説ではAFIが25cm以上を羊水過多とし、米国指針では24cm以上としている。",
+      "character_count": 98,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "35. 羊水過多",
+          "publication_year_or_version": "公開ページ（年未確認）",
+          "url": "https://www.jaog.or.jp/lecture/35-%E7%BE%8A%E6%B0%B4%E9%81%8E%E5%A4%9A/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "SMFM",
+          "title": "Consult Series #46: Evaluation and management of polyhydramnios",
+          "publication_year_or_version": "2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30048635/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-031",
+      "question_id": "10-712-05",
+      "chapter": 10,
+      "topic": "羊水過少症の臨床所見",
+      "title": "羊水が少ないかどうかも数値で判断する",
+      "category": "検査の発展",
+      "reference_pages": [
+        713
+      ],
+      "textbook_context": "原本は羊水量の少なさと超音波所見を記載。",
+      "comment": "羊水過少は、羊水が最も深い部分を超音波で測って評価できる。日本産婦人科医会の解説では、羊水最大深度が2cm未満を羊水過少の目安としている。胎児の状態や破水の有無もあわせて調べる。",
+      "character_count": 89,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "35. 羊水過多",
+          "publication_year_or_version": "公開ページ（年未確認）",
+          "url": "https://www.jaog.or.jp/lecture/35-%E7%BE%8A%E6%B0%B4%E9%81%8E%E5%A4%9A/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-032",
+      "question_id": "10-712-03",
+      "chapter": 10,
+      "topic": "羊水過多症の検査・処置",
+      "title": "羊水を抜く治療はどのようなときに行うか",
+      "category": "治療適応の明確化",
+      "reference_pages": [
+        713
+      ],
+      "textbook_context": "原本は圧迫症状に対する超音波ガイド下羊水穿刺吸引を記載。",
+      "comment": "羊水が多いからといって、全例で羊水を抜くわけではない。2018年の米国指針では、重い羊水過多によって母体に強い苦痛や呼吸困難がある場合に、羊水を減らす処置を検討するよう勧めている。",
+      "character_count": 90,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM",
+          "title": "Consult Series #46: Evaluation and management of polyhydramnios",
+          "publication_year_or_version": "2018",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/30048635/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-033",
+      "question_id": "10-714-02",
+      "chapter": 10,
+      "topic": "前期破水の臨床像",
+      "title": "破水の診断に羊水中のタンパク質を利用する",
+      "category": "検査の発展",
+      "reference_pages": [
+        714
+      ],
+      "textbook_context": "原本は腟内容液の酸性度や胎児細胞による破水診断を記載。",
+      "comment": "早産期の前期破水が疑われ、診察で羊水の流出が確認できないとき、英国の指針では腟の分泌液に含まれる特定のタンパク質を調べる検査を勧めている。結果だけで確定せず、妊娠週数や症状も考慮する。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "RCOG（英国産婦人科学会）",
+          "title": "Green-top Guideline No. 73: Care of Women Presenting with Suspected Preterm Prelabour Rupture of Membranes from 24+0 Weeks of Gestation",
+          "publication_year_or_version": "2019、2024年レビュー",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/care-of-women-presenting-with-suspected-preterm-prelabour-rupture-of-membranes-from-24plus0-weeks-of-gestation-green-top-guideline-no-73/",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "NICE",
+          "title": "NG25: Preterm labour and birth — Recommendations",
+          "publication_year_or_version": "2015、2022年改訂を含む",
+          "url": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-034",
+      "question_id": "10-714-01",
+      "chapter": 10,
+      "topic": "前期破水の定義",
+      "title": "早産期の前期破水では感染予防が重要",
+      "category": "治療の補足",
+      "reference_pages": [
+        714
+      ],
+      "textbook_context": "原本は前期破水に伴う感染リスクと管理を記載。",
+      "comment": "妊娠37週未満の前期破水では、妊娠を継続する場合に抗菌薬を投与することで母体や新生児の感染を減らし、早産までの時間を延ばせることがある。日本では薬の組合せが施設ごとに異なる。",
+      "character_count": 87,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "研修ノートNo116：16. 早産期前期破水(pPROM)時の国内での推奨される抗菌薬のレジメンは?",
+          "publication_year_or_version": "No116（公開年の明記未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_16/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-035",
+      "question_id": "10-714-01",
+      "chapter": 10,
+      "topic": "前期破水の定義",
+      "title": "正期産の前期破水では分娩を促すことも",
+      "category": "治療の補足",
+      "reference_pages": [
+        714
+      ],
+      "textbook_context": "原本は破水後の陣痛・感染と分娩方針を説明。",
+      "comment": "妊娠37週以降に陣痛より先に破水した場合、陣痛が自然に始まるのを待つ方法と分娩を誘発する方法がある。分娩誘発は母体の子宮内感染や分娩後の発熱を減らすことが報告されている。",
+      "character_count": 85,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "研修ノートNo116：25. 様々な頸管熟化法の特徴は?",
+          "publication_year_or_version": "No116（公開年の明記未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_25/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-036",
+      "question_id": "10-714-04",
+      "chapter": 10,
+      "topic": "前置胎盤の分類",
+      "title": "前置胎盤と低置胎盤をどう区別するのか",
+      "category": "分類・診断の更新",
+      "reference_pages": [
+        715
+      ],
+      "textbook_context": "原本は全・部分・辺縁前置胎盤の旧分類を記載。国内の用語と英国分類を混同しない。",
+      "comment": "2026年の英国指針では、妊娠16週を過ぎて胎盤が内子宮口に達するか覆う場合を前置胎盤とし、覆わず胎盤の端が内子宮口から20mm未満の場合を低置胎盤とする。国内の分類と区別して学ぼう。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "RCOG",
+          "title": "Green-top Guideline No. 27a: Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management",
+          "publication_year_or_version": "2026、第5版",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485456/",
+          "scope": "英国・検索結果の本文抜粋を確認（全文再取得不可）",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "RCOG",
+          "title": "Placenta Praevia and Placenta Accreta: Diagnosis and Management (Green-top Guideline No. 27a)",
+          "publication_year_or_version": "2026、第5版",
+          "url": "https://www.rcog.org.uk/guidance/browse-all-guidance/green-top-guidelines/placenta-praevia-and-placenta-accreta-diagnosis-and-management-green-top-guideline-no-27a/",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-037",
+      "question_id": "10-714-05",
+      "chapter": 10,
+      "topic": "前置胎盤のリスク因子",
+      "title": "帝王切開の傷と癒着胎盤には関係がある",
+      "category": "疾患概念の発展",
+      "reference_pages": [
+        715,
+        716
+      ],
+      "textbook_context": "原本は帝王切開や子宮内容除去術の既往を前置胎盤のリスクとして記載。",
+      "comment": "癒着胎盤は胎盤が子宮壁に異常に付着し、分娩後に剝がれにくくなる病態である。2026年の英国指針は帝王切開だけでなく、子宮筋腫の手術など子宮に傷が残る処置の既往にも注意するよう強調している。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "RCOG",
+          "title": "RCOG publishes update to clinical guidance on Placenta Praevia and Placenta Accreta Spectrum",
+          "publication_year_or_version": "2026-06-30",
+          "url": "https://www.rcog.org.uk/news/rcog-publishes-update-to-clinical-guidance-on-placenta-praevia-and-placenta-accreta-spectrum/",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-038",
+      "question_id": "10-716-02",
+      "chapter": 10,
+      "topic": "前置胎盤の診断と分娩方法",
+      "title": "妊娠中期の低い胎盤は再検査で確認する",
+      "category": "検査・管理の更新",
+      "reference_pages": [
+        716
+      ],
+      "textbook_context": "原本は超音波による胎盤と内子宮口の位置関係の評価を記載。",
+      "comment": "妊娠中期に胎盤の位置が低くても、子宮が大きくなるにつれて内子宮口から離れて見える場合がある。2026年の英国指針では妊娠32週頃に超音波で再確認し、分娩時の出血リスクを評価する。",
+      "character_count": 89,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "RCOG",
+          "title": "Green-top Guideline No. 27a: Placenta Praevia and Placenta Accreta Spectrum: Diagnosis and Management",
+          "publication_year_or_version": "2026、第5版",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13485456/",
+          "scope": "英国・検索結果の本文抜粋を確認（全文再取得不可）",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-039",
+      "question_id": "10-716-05",
+      "chapter": 10,
+      "topic": "常位胎盤早期剝離の検査・合併症",
+      "title": "胎盤早期剝離は超音波だけでは否定できない",
+      "category": "検査の補足",
+      "reference_pages": [
+        717
+      ],
+      "textbook_context": "原本は胎盤肥厚像・胎盤後血腫を超音波所見として記載。",
+      "comment": "常位胎盤早期剝離では、発症直後や出血が子宮外に流れた場合には超音波で血腫が見えないことがある。画像に異常がなくても、持続する腹痛や子宮の硬さ、胎児心拍などを総合して判断する。",
+      "character_count": 87,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "28. 胎盤早期剥離",
+          "publication_year_or_version": "公開年未確認",
+          "url": "https://www.jaog.or.jp/lecture/28-%E8%83%8E%E7%9B%A4%E6%A2%97%E5%A1%9E/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-040",
+      "question_id": "10-716-05",
+      "chapter": 10,
+      "topic": "常位胎盤早期剝離の検査・合併症",
+      "title": "産科DICの診断基準が2024年に改訂",
+      "category": "診断基準の更新",
+      "reference_pages": [
+        717
+      ],
+      "textbook_context": "原本はDICの合併、フィブリノゲンなどの凝固検査を記載。",
+      "comment": "胎盤早期剝離などで血液が固まりにくくなる産科DICには、2024年の国内改訂基準がある。原因となる病態と、血液を固めるフィブリノゲン、血栓の分解を示す検査値を点数化して診断する。",
+      "character_count": 89,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本血栓止血学会誌",
+          "title": "産科危機的出血に伴うDICの診断と治療",
+          "publication_year_or_version": "2025（2024年改訂版産科DIC診断基準の解説）",
+          "url": "https://www.jstage.jst.go.jp/article/jjsth/36/5/36_2025_JJTH_36_5_653-657/_html/-char/ja",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-041",
+      "question_id": "10-718-02",
+      "chapter": 10,
+      "topic": "過期妊娠の診断と管理",
+      "title": "過期妊娠になる前から分娩誘発を考える",
+      "category": "管理の更新",
+      "reference_pages": [
+        718
+      ],
+      "textbook_context": "原本は42週以降の過期妊娠の定義と分娩管理を記載。定義自体の変更ではない。",
+      "comment": "過期妊娠の定義は妊娠42週以降だが、それまで待つことを意味しない。WHOの2022年指針は妊娠週数が確実な場合、41週0日以降の分娩誘発を勧めている。妊娠週数と分娩を促す時期は別の知識である。",
+      "character_count": 96,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO",
+          "title": "WHO recommendations on induction of labour, at or beyond term — Executive summary",
+          "publication_year_or_version": "2022",
+          "url": "https://www.ncbi.nlm.nih.gov/sites/books/NBK585284/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-042",
+      "question_id": "10-718-02",
+      "chapter": 10,
+      "topic": "過期妊娠の診断と管理",
+      "title": "分娩誘発に子宮口を軟らかくする薬も",
+      "category": "治療の発展",
+      "reference_pages": [
+        718
+      ],
+      "textbook_context": "原本はプロスタグランジンやオキシトシンによる分娩誘発を記載。",
+      "comment": "分娩誘発の前には子宮口を軟らかくして開きやすくする処置を行うことがある。日本では2020年から、プロスタグランジンの一種であるジノプロストンを腟内に留置する製剤が使用できるようになった。",
+      "character_count": 93,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "研修ノートNo116：25. 様々な頸管熟化法の特徴は?",
+          "publication_year_or_version": "No116（公開年の明記未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_25/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-043",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "topic": "切迫早産の治療",
+      "title": "早産前に赤ちゃんの肺の成熟を促す",
+      "category": "治療の補足",
+      "reference_pages": [
+        719,
+        720
+      ],
+      "textbook_context": "原本は早産の問題点と子宮収縮抑制・頸管縫縮術を記載。",
+      "comment": "早産が迫っている場合、母体に副腎皮質ステロイドを投与し、胎児の肺の成熟を促す治療がある。2022年のWHO指針でも適切な条件下で推奨されている。出生後の呼吸窮迫症候群を減らす目的がある。",
+      "character_count": 93,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO",
+          "title": "WHO recommendations on antenatal corticosteroids for improving preterm birth outcomes",
+          "publication_year_or_version": "2022",
+          "url": "https://www.who.int/publications/i/item/9789240057296",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "NICE",
+          "title": "NG25: Preterm labour and birth — Recommendations",
+          "publication_year_or_version": "2015、2022年改訂を含む",
+          "url": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-044",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "topic": "切迫早産の治療",
+      "title": "切迫早産では薬を長く使えばよいのか",
+      "category": "治療の見直し",
+      "reference_pages": [
+        720
+      ],
+      "textbook_context": "原本は安静と子宮収縮抑制薬（β刺激薬・硫酸マグネシウム）を記載。",
+      "comment": "切迫早産の子宮収縮抑制薬は、胎児の肺の成熟を促す治療や母体搬送に必要な時間を確保する役割がある。日本ではリトドリンが使われてきたが、長期投与の有効性を示す十分な根拠はなく、副作用にも注意する。",
+      "character_count": 96,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "研修ノートNo116：14. 子宮収縮抑制剤に関して、硫酸マグネシウムと塩酸リトドリンの使い分けは?",
+          "publication_year_or_version": "No116（公開年の明記未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_14/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-045",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "topic": "切迫早産の治療",
+      "title": "早産を抑える薬は国によって異なる",
+      "category": "治療の更新",
+      "reference_pages": [
+        720
+      ],
+      "textbook_context": "原本はβ刺激薬・硫酸マグネシウムを記載。",
+      "comment": "WHOは2022年に、一定の条件を満たす切迫早産でニフェジピンを推奨した。血圧を下げる薬として知られるカルシウム拮抗薬だが、子宮筋の収縮も抑える。海外の推奨と日本の承認・運用は区別する。",
+      "character_count": 93,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO",
+          "title": "New recommendations from WHO to help improve the health of preterm infants",
+          "publication_year_or_version": "2022-09-30",
+          "url": "https://www.who.int/news/item/30-09-2022-new-recommendations-from-WHO-to-help-improve-the-health-of-preterm-birth",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "日本産婦人科医会",
+          "title": "研修ノートNo116：14. 子宮収縮抑制剤に関して、硫酸マグネシウムと塩酸リトドリンの使い分けは?",
+          "publication_year_or_version": "No116（公開年の明記未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_14/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-046",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "topic": "切迫早産の治療",
+      "title": "硫酸マグネシウムは胎児の脳も守る",
+      "category": "治療目的の発展",
+      "reference_pages": [
+        720
+      ],
+      "textbook_context": "原本は子宮収縮抑制薬として硫酸マグネシウムを記載。",
+      "comment": "硫酸マグネシウムには子宮収縮を抑える働きだけでなく、早産児の脳を守る目的での使用もある。早い週数で出産が迫っているときに母体へ投与することで、児の脳性麻痺のリスクを減らす効果が示されている。",
+      "character_count": 95,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産婦人科医会",
+          "title": "研修ノートNo116：14. 子宮収縮抑制剤に関して、硫酸マグネシウムと塩酸リトドリンの使い分けは?",
+          "publication_year_or_version": "No116（公開年の明記未確認）",
+          "url": "https://www.jaog.or.jp/note/no116_2_14/",
+          "scope": "日本・研修解説",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "NICE",
+          "title": "NG25: Preterm labour and birth — Recommendations",
+          "publication_year_or_version": "2015、2022年改訂を含む",
+          "url": "https://www.nice.org.uk/guidance/ng25/chapter/recommendations",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-047",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "topic": "切迫早産の治療",
+      "title": "切迫早産で一律の安静は必要なのか",
+      "category": "治療の見直し",
+      "reference_pages": [
+        720
+      ],
+      "textbook_context": "原本は切迫早産の治療に安静を挙げる。",
+      "comment": "切迫早産だからといって、全員を長期間ベッド上で安静にすることに十分な予防効果が示されているわけではない。2020年の米国指針では一律の活動制限を勧めていない。個々の病状に応じた管理が必要である。",
+      "character_count": 97,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM",
+          "title": "Consult Series #50: The role of activity restriction in obstetric management",
+          "publication_year_or_version": "2020",
+          "url": "https://publications.smfm.org/publications/326-society-for-maternal-fetal-medicine-consult-series-50/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-048",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "topic": "切迫早産の治療",
+      "title": "子宮頸管の短さから早産の危険を評価",
+      "category": "予防・治療の発展",
+      "reference_pages": [
+        719,
+        720
+      ],
+      "textbook_context": "原本は頸管無力症と頸管縫縮術を記載。",
+      "comment": "2024年の米国指針は、早産歴のない単胎妊婦で24週未満に子宮頸管長が20mm以下とわかった場合、腟からの黄体ホルモン投与を勧めている。頸管が短いだけで全例に縫縮術を行うわけではない。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM",
+          "title": "Consult Series #70: Management of short cervix in individuals without a history of spontaneous preterm birth",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38754603/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-049",
+      "question_id": "10-720-04",
+      "chapter": 10,
+      "topic": "遷延分娩の原因",
+      "title": "分娩が止まったかは経過を見て判断する",
+      "category": "診断・管理の更新",
+      "reference_pages": [
+        721
+      ],
+      "textbook_context": "原本は分娩に要した時間による遷延分娩の定義と原因を記載。",
+      "comment": "2024年の米国指針は、子宮口が6cm以上開き破水してから、十分な陣痛が4時間続いても開大が進まない場合などを分娩停止の基準としている。単に分娩に要した総時間だけで判断する考え方とは異なる。",
+      "character_count": 95,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "AAFP（米国家庭医学会）",
+          "title": "Labor Management: Guidelines From the American College of Obstetricians and Gynecologists",
+          "publication_year_or_version": "2025（ACOG 2024年指針の解説）",
+          "url": "https://www.aafp.org/afp/2025/0400/practice-guidelines-labor-management",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "ACOG（米国産婦人科学会）",
+          "title": "First and Second Stage Labor Management: ACOG Clinical Practice Guideline No. 8",
+          "publication_year_or_version": "2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38096556/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-050",
+      "question_id": "10-722-03",
+      "chapter": 10,
+      "topic": "会陰裂傷の発生と修復",
+      "title": "会陰切開はすべての産婦に必要なのか",
+      "category": "予防・管理の補足",
+      "reference_pages": [
+        722
+      ],
+      "textbook_context": "原本は会陰裂傷の分類と発生要因・縫合を記載。",
+      "comment": "2018年のWHO指針では、自然な経腟分娩で全員に会陰切開を行うことを勧めていない。会陰を温めたりマッサージしたりする方法も、本人の希望などを踏まえて裂傷予防に用いられる。",
+      "character_count": 86,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO",
+          "title": "WHO recommendations: intrapartum care for a positive childbirth experience",
+          "publication_year_or_version": "2018",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK513802/?report=printable",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "WHO",
+          "title": "Global health agencies issue new recommendations to help end deaths from postpartum haemorrhage",
+          "publication_year_or_version": "2025-10-05",
+          "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+          "scope": "国際・公式発表",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-051",
+      "question_id": "10-724-01",
+      "chapter": 10,
+      "topic": "弛緩出血の症状",
+      "title": "出血の危険を脈拍と血圧の比で知る",
+      "category": "診断・管理の補足",
+      "reference_pages": [
+        724
+      ],
+      "textbook_context": "原本は弛緩出血に伴うショックと臨床所見を記載。",
+      "comment": "心拍数を収縮期血圧で割った値をショックインデックスという。例えば心拍数120、収縮期血圧100なら1.2となる。国内の2022年指針では、出血量に加え、この値も産科出血の危険性を判断する目安に使う。",
+      "character_count": 99,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産科婦人科学会ほか6学会・団体",
+          "title": "産科危機的出血への対応指針 2022",
+          "publication_year_or_version": "2022",
+          "url": "https://anesth.or.jp/files/pdf/guideline_Sanka_kiki_2022.pdf",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-052",
+      "question_id": "10-724-01",
+      "chapter": 10,
+      "topic": "弛緩出血の症状",
+      "title": "分娩後出血は300mLでも早期対応を",
+      "category": "診断基準の更新",
+      "reference_pages": [
+        724
+      ],
+      "textbook_context": "原本は分娩後出血量の目安と弛緩出血の症状を記載。",
+      "comment": "2025年のWHO指針では、分娩後の実測出血量が300mL以上で脈拍や血圧などに異常があれば、早期に治療を始めるよう勧めている。500mL以上になるまで待たずに対応する考え方である。",
+      "character_count": 91,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO・FIGO・ICM",
+          "title": "Consolidated guidelines for the prevention, diagnosis and treatment of postpartum haemorrhage — Diagnosing postpartum haemorrhage",
+          "publication_year_or_version": "2025",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK619233/table/ch3.tab26/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "WHO",
+          "title": "Global health agencies issue new recommendations to help end deaths from postpartum haemorrhage",
+          "publication_year_or_version": "2025-10-05",
+          "url": "https://www.who.int/news/item/05-10-2025-global-health-agencies-issue-new-recommendations-to-help-end-deaths-from-postpartum-haemorrhage",
+          "scope": "国際・公式発表",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-053",
+      "question_id": "10-724-02",
+      "chapter": 10,
+      "topic": "弛緩出血の治療",
+      "title": "血の塊を守る薬で分娩後出血を抑える",
+      "category": "治療の更新",
+      "reference_pages": [
+        724
+      ],
+      "textbook_context": "原本は子宮収縮促進薬、マッサージ、ショック対策を記載。",
+      "comment": "トラネキサム酸は、止血のためにできた血の塊が分解されるのを抑える薬である。2017年の大規模試験では分娩後出血に早く投与することで出血による死亡が減り、国内の2022年指針にも掲載された。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WOMAN Trial Collaborators",
+          "title": "Effect of early tranexamic acid administration on mortality, hysterectomy, and other morbidities in women with post-partum haemorrhage (WOMAN)",
+          "publication_year_or_version": "2017",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/28456509/",
+          "scope": "国際・無作為化比較試験",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "日本産科婦人科学会ほか6学会・団体",
+          "title": "産科危機的出血への対応指針 2022",
+          "publication_year_or_version": "2022",
+          "url": "https://anesth.or.jp/files/pdf/guideline_Sanka_kiki_2022.pdf",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-054",
+      "question_id": "10-724-02",
+      "chapter": 10,
+      "topic": "弛緩出血の治療",
+      "title": "子宮の中で風船を膨らませて止血する",
+      "category": "治療の補足",
+      "reference_pages": [
+        724
+      ],
+      "textbook_context": "原本は弛緩出血に対する子宮収縮促進処置などを記載。",
+      "comment": "子宮収縮を促す治療などで出血が止まらない場合、子宮内に専用の風船を入れて膨らませ、内側から圧迫する止血法がある。子宮腔内バルーンタンポナーデと呼ばれ、国内の2022年指針にも示されている。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本産科婦人科学会ほか6学会・団体",
+          "title": "産科危機的出血への対応指針 2022",
+          "publication_year_or_version": "2022",
+          "url": "https://anesth.or.jp/files/pdf/guideline_Sanka_kiki_2022.pdf",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-055",
+      "question_id": "10-724-05",
+      "chapter": 10,
+      "topic": "産褥熱の定義と症状",
+      "title": "産後の敗血症は発熱がなくても起こる",
+      "category": "疾患概念の補足",
+      "reference_pages": [
+        725,
+        726
+      ],
+      "textbook_context": "原本は産褥熱の発熱による定義と重症化時の症状を記載。",
+      "comment": "産褥熱の定義には発熱が含まれるが、感染によって臓器の働きが障害される敗血症では発熱がないこともある。2023年の米国指針は、産後に感染と臓器障害が疑われる場合、体温だけで判断しないよう勧めている。",
+      "character_count": 98,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM（米国母体胎児医学会）",
+          "title": "Consult Series #67: Maternal sepsis",
+          "publication_year_or_version": "2023（2025年再承認）",
+          "url": "https://publications.smfm.org/publications/507-society-for-maternal-fetal-medicine-consult-series-67/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-056",
+      "question_id": "10-726-01",
+      "chapter": 10,
+      "topic": "産褥熱の治療",
+      "title": "重い産褥感染では菌の結果を待たない",
+      "category": "治療の補足",
+      "reference_pages": [
+        726
+      ],
+      "textbook_context": "原本は初期の広域抗菌薬投与と感受性に応じた変更を記載。",
+      "comment": "産後の敗血症性ショックや敗血症の可能性が高い場合、2023年の米国指針は認識から可能なら1時間以内に広域抗菌薬を投与することを勧めている。原因菌を調べる検査は大切だが、治療開始を遅らせない。",
+      "character_count": 95,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM（米国母体胎児医学会）",
+          "title": "Consult Series #67: Maternal sepsis",
+          "publication_year_or_version": "2023（2025年再承認）",
+          "url": "https://publications.smfm.org/publications/507-society-for-maternal-fetal-medicine-consult-series-67/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-057",
+      "question_id": "10-726-02",
+      "chapter": 10,
+      "topic": "羊水塞栓症の発症",
+      "title": "羊水塞栓症は血管の詰まりだけではない",
+      "category": "病態の補足",
+      "reference_pages": [
+        726
+      ],
+      "textbook_context": "原本は羊水・胎児成分の母体血中流入に関連する病態を記載。",
+      "comment": "羊水塞栓症では、単純に羊水が血管を塞ぐだけでは説明できない急激な呼吸循環障害や凝固異常が起こる。免疫や炎症などの反応が関係すると考えられているが、発症の仕組みはまだ十分に解明されていない。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM",
+          "title": "Clinical Guidelines #9: Amniotic fluid embolism: diagnosis and management",
+          "publication_year_or_version": "2016（補足資料）",
+          "url": "https://publications.smfm.org/publications/581-society-for-maternal-fetal-medicine-clinical-guidelines-9/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "SMFM",
+          "title": "Special Statement: Checklist for initial management of amniotic fluid embolism-Updated 2026",
+          "publication_year_or_version": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42730345/",
+          "scope": "米国・抄録",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-058",
+      "question_id": "10-726-03",
+      "chapter": 10,
+      "topic": "羊水塞栓症の臨床像",
+      "title": "まれな羊水塞栓症にチェックリストを",
+      "category": "救急対応の更新",
+      "reference_pages": [
+        726
+      ],
+      "textbook_context": "原本は臨床診断の項目と重篤な症状を記載。",
+      "comment": "羊水塞栓症はまれなため、現場で経験したことがない医療者も多い。米国母体胎児医学会は2026年に初期対応のチェックリストを改訂した。緊急時にチームが必要な処置を忘れずに行うための工夫である。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "SMFM",
+          "title": "Special Statement: Checklist for initial management of amniotic fluid embolism — Updated 2026",
+          "publication_year_or_version": "2026",
+          "url": "https://publications.smfm.org/publications/636-society-for-maternal-fetal-medicine-special-statement-checklist/",
+          "scope": "米国・公式発表",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "SMFM",
+          "title": "Special Statement: Checklist for initial management of amniotic fluid embolism-Updated 2026",
+          "publication_year_or_version": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42730345/",
+          "scope": "米国・抄録",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-059",
+      "question_id": "10-726-04",
+      "chapter": 10,
+      "topic": "低出生体重児の区分",
+      "title": "小さく生まれた赤ちゃんを肌で温める",
+      "category": "ケアの更新",
+      "reference_pages": [
+        727
+      ],
+      "textbook_context": "原本は低出生体重児の分類と発育・未熟性を記載。",
+      "comment": "カンガルーケアは赤ちゃんと親の肌を直接触れ合わせるケアである。2022年のWHO指針では早産児や低出生体重児に、呼吸や循環の状態を考慮しながら出生後できるだけ早く始めることが勧められている。",
+      "character_count": 95,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "WHO",
+          "title": "WHO recommendations for care of the preterm or low-birth-weight infant — Evidence and recommendations",
+          "publication_year_or_version": "2022",
+          "url": "https://www.ncbi.nlm.nih.gov/books/NBK586699/",
+          "scope": "国際",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-060",
+      "question_id": "10-728-01",
+      "chapter": 10,
+      "topic": "新生児仮死の評価",
+      "title": "新生児蘇生ではまず肺に空気を届ける",
+      "category": "蘇生法の補足",
+      "reference_pages": [
+        728
+      ],
+      "textbook_context": "原本は新生児仮死の評価と蘇生処置を記載。",
+      "comment": "新生児の心拍が遅くなる原因の多くは酸素不足である。2025年の米国蘇生指針でも、呼吸が不十分な児に有効な人工呼吸を行うことが重視される。成人の心停止で胸骨圧迫を重視するのとは理由が異なる。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "AHA・AAP",
+          "title": "Part 5: Neonatal Resuscitation: 2025 Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "publication_year_or_version": "2025",
+          "url": "https://publications.aap.org/pediatrics/article/157/1/e2025074352/205237/Part-5-Neonatal-Resuscitation-2025-American-Heart",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "日本周産期・新生児医学会 新生児蘇生法普及事業",
+          "title": "ガイドライン2025概要",
+          "publication_year_or_version": "2025（公開ページには最終版ではないとの注記あり）",
+          "url": "https://www.ncpr.jp/guideline_update/2025summary.html",
+          "scope": "日本・改訂概要",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-061",
+      "question_id": "10-728-01",
+      "chapter": 10,
+      "topic": "新生児仮死の評価",
+      "title": "へその緒を切るまで少し待つ理由とは",
+      "category": "出生時管理の更新",
+      "reference_pages": [
+        728
+      ],
+      "textbook_context": "原本の新生児仮死・出生直後の呼吸循環評価に関連する補足。",
+      "comment": "2025年の米国指針では、直ちに蘇生を必要としない児は出生後少なくとも60秒間、臍帯をクランプするのを待つことが勧められている。胎盤から児へ血液が移る時間を確保し、出生後の循環への移行を助ける。",
+      "character_count": 97,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "AHA・AAP",
+          "title": "Part 5: Neonatal Resuscitation: 2025 Guidelines for Cardiopulmonary Resuscitation and Emergency Cardiovascular Care",
+          "publication_year_or_version": "2025",
+          "url": "https://publications.aap.org/pediatrics/article/157/1/e2025074352/205237/Part-5-Neonatal-Resuscitation-2025-American-Heart",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-062",
+      "question_id": "10-728-01",
+      "chapter": 10,
+      "topic": "新生児仮死の評価",
+      "title": "低酸素で傷ついた脳を冷やして守る",
+      "category": "治療の補足",
+      "reference_pages": [
+        728
+      ],
+      "textbook_context": "原本は新生児仮死の神経学的予後と蘇生を記載。",
+      "comment": "出生前後の酸素不足で中等度以上の脳障害を起こした在胎36週以上の児には、専門施設で体温を約34℃に下げる低体温療法が行われる。適応のある児の死亡や重い神経発達障害を減らすための治療である。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "日本周産期・新生児医学会 新生児蘇生法普及事業",
+          "title": "NCPR e-ラーニング 脳低体温療法",
+          "publication_year_or_version": "公開年未確認",
+          "url": "https://elearning.ncpr.jp/elearningV3/faces/pages/v4/contents/contents10.xhtml",
+          "scope": "日本・教育資料",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "周産期医学",
+          "title": "低体温療法（56巻9号）",
+          "publication_year_or_version": "2026",
+          "url": "https://webview.isho.jp/journal/detail/abs/10.24479/peri.0000003026",
+          "scope": "日本・公開抄録",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-063",
+      "question_id": "10-728-04",
+      "chapter": 10,
+      "topic": "新生児呼吸窮迫症候群の臨床像",
+      "title": "気管挿管を避けて赤ちゃんの肺を守る",
+      "category": "治療の更新",
+      "reference_pages": [
+        729
+      ],
+      "textbook_context": "原本は新生児呼吸窮迫症候群の人工換気と合併症を記載。",
+      "comment": "2026年公表の欧州指針では、自力で呼吸できる早産児には鼻から一定の圧力で空気を送るCPAPなどを重視する。肺胞がしぼむのを防ぎながら、気管挿管や人工換気による肺の傷害をできるだけ減らす。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "欧州新生児専門家パネル",
+          "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+          "publication_year_or_version": "2026公表（2025年版）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/",
+          "scope": "欧州",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "欧州新生児専門家パネル",
+          "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+          "publication_year_or_version": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+          "scope": "欧州・抄録",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-064",
+      "question_id": "10-728-04",
+      "chapter": 10,
+      "topic": "新生児呼吸窮迫症候群の臨床像",
+      "title": "細い管から肺の薬を届ける新しい方法",
+      "category": "治療の更新",
+      "reference_pages": [
+        729
+      ],
+      "textbook_context": "原本はサーファクタント補充と人工換気を記載。",
+      "comment": "サーファクタントは肺胞を開きやすくする物質である。2026年公表の欧州指針では、自力で呼吸する早産児には細い管で補うLISAという方法が推奨される。通常の気管挿管による人工換気を避けることを目指す。",
+      "character_count": 99,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "欧州新生児専門家パネル",
+          "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+          "publication_year_or_version": "2026公表（2025年版）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13038240/",
+          "scope": "欧州",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "欧州新生児専門家パネル",
+          "title": "European Consensus Guidelines on the Management of Respiratory Distress Syndrome: 2025",
+          "publication_year_or_version": "2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41802129/",
+          "scope": "欧州・抄録",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-065",
+      "question_id": "10-730-01",
+      "chapter": 10,
+      "topic": "新生児溶血性疾患の感作機序",
+      "title": "RhD以外の血液型抗体も胎児に影響する",
+      "category": "疾患概念の補足",
+      "reference_pages": [
+        730
+      ],
+      "textbook_context": "原本はRh不適合による母体感作を中心に記載。",
+      "comment": "胎児の赤血球を壊す母体の抗体は抗D抗体だけではない。英国血液学会の2025年指針では抗K抗体や抗c抗体も重要としている。妊婦の血液型だけでなく、赤血球に対する抗体の検査が大切な理由である。",
+      "character_count": 94,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "British Society for Haematology",
+          "title": "Guideline for the investigation and management of red cell antibodies in pregnancy（公式案内）",
+          "publication_year_or_version": "2025",
+          "url": "https://b-s-h.org.uk/guidelines/guidelines/guideline-for-the-investigation-and-management-of-red-cell-antibodies-in-pregnancy",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "British Society for Haematology（英国血液学会）",
+          "title": "Guideline for the investigation and management of red cell antibodies in pregnancy",
+          "publication_year_or_version": "2025",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/tme.13098",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-066",
+      "question_id": "10-730-02",
+      "chapter": 10,
+      "topic": "新生児溶血性疾患の病型",
+      "title": "胎児の貧血を脳の血流から見つける",
+      "category": "検査の補足",
+      "reference_pages": [
+        731
+      ],
+      "textbook_context": "原本は溶血性貧血と胎児水腫を記載。",
+      "comment": "胎児が貧血になると脳の動脈の血流速度が速くなることがある。2025年の英国指針でも、超音波で中大脳動脈の血流速度を測る方法が用いられる。胎児から直接採血せずに貧血を推定できる検査である。",
+      "character_count": 93,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "British Society for Haematology（英国血液学会）",
+          "title": "Guideline for the investigation and management of red cell antibodies in pregnancy",
+          "publication_year_or_version": "2025",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1111/tme.13098",
+          "scope": "英国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-067",
+      "question_id": "10-730-03",
+      "chapter": 10,
+      "topic": "新生児溶血性疾患の検査・治療",
+      "title": "母体の抗体を胎児に届けない新薬研究",
+      "category": "発展的研究",
+      "reference_pages": [
+        730,
+        731
+      ],
+      "textbook_context": "原本は抗D免疫グロブリンによる感作予防と溶血性疾患の治療を記載。",
+      "comment": "2024年の研究では、母体のIgG抗体が胎盤を通る仕組みを抑える薬ニポカリマブが、重い胎児溶血性疾患で検討された。胎児の貧血を防ぐことを目指す研究であり、この試験だけで標準治療が確立したわけではない。",
+      "character_count": 100,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "UNITY試験研究グループ",
+          "title": "Nipocalimab in Early-Onset Severe Hemolytic Disease of the Fetus and Newborn",
+          "publication_year_or_version": "2024",
+          "url": "https://www.nejm.org/doi/full/10.1056/NEJMoa2314466",
+          "scope": "国際・第II相単群試験",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-068",
+      "question_id": "10-730-04",
+      "chapter": 10,
+      "topic": "核黄疸の病態と症状",
+      "title": "早産児では低めの黄疸値でも脳に注意",
+      "category": "疾患概念の補足",
+      "reference_pages": [
+        732
+      ],
+      "textbook_context": "原本は遊離ビリルビンによる核黄疸の病態と病期を記載。",
+      "comment": "早産児は神経が未熟なため、総ビリルビン値がそれほど高くなくても脳障害を起こすことがある。血液中のアルブミンと結合していないビリルビンが神経に有害であり、早産児では特に注意が必要である。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "小児慢性特定疾病情報センター",
+          "title": "早産児ビリルビン脳症 概要",
+          "publication_year_or_version": "2021年版ページ",
+          "url": "https://www.shouman.jp/disease/details_next_2021/11_25_077/",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "日本小児神経学会・小児慢性特定疾病情報センター",
+          "title": "早産児ビリルビン脳症 診断の手引き",
+          "publication_year_or_version": "2021-11-01",
+          "url": "https://www.shouman.jp/disease/instructions/11_28_082/",
+          "scope": "日本",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-069",
+      "question_id": "10-730-05",
+      "chapter": 10,
+      "topic": "新生児黄疸",
+      "title": "黄疸は皮膚の色だけでなく数値で調べる",
+      "category": "検査・管理の補足",
+      "reference_pages": [
+        732
+      ],
+      "textbook_context": "原本は生理的黄疸の出現時期と概要を記載。",
+      "comment": "2022年の米国指針では在胎35週以上の児に、生後24～48時間またはそれより早い退院前にビリルビンを測るよう勧めている。皮膚に光を当てる検査や採血により、黄疸の程度を客観的に調べる。",
+      "character_count": 92,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "AAP（米国小児科学会）",
+          "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+          "publication_year_or_version": "2022",
+          "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/Clinical-Practice-Guideline-Revision-Management-of",
+          "scope": "米国・検索本文抜粋",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-070",
+      "question_id": "10-730-03",
+      "chapter": 10,
+      "topic": "新生児溶血性疾患の検査・治療",
+      "title": "黄疸の光線療法は出生後の時間で判断",
+      "category": "治療基準の補足",
+      "reference_pages": [
+        731,
+        732
+      ],
+      "textbook_context": "原本は出生体重などを考慮した光線療法を記載。",
+      "comment": "2022年の米国指針では在胎35週以上の児に対し、出生後の経過時間、在胎週数、溶血や感染などの危険因子に応じて光線療法の開始基準を変えている。同じビリルビン値でも児の条件によって判断が異なる。",
+      "character_count": 96,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "AAP（米国小児科学会）",
+          "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation",
+          "publication_year_or_version": "2022",
+          "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188726/Clinical-Practice-Guideline-Revision-Management-of",
+          "scope": "米国・検索本文抜粋",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "update_id": "C10-MU-071",
+      "question_id": "10-730-05",
+      "chapter": 10,
+      "topic": "新生児黄疸",
+      "title": "光線療法が終わっても黄疸の再上昇に注意",
+      "category": "治療後管理の補足",
+      "reference_pages": [
+        731,
+        732
+      ],
+      "textbook_context": "原本は光線療法と新生児黄疸を記載。",
+      "comment": "光線療法でビリルビンが低下しても、治療終了後に再び上昇することがある。2022年の米国指針は、溶血性疾患がある児や生後早く治療を始めた児などでは、再上昇を考えて検査時期を決めるよう勧めている。",
+      "character_count": 96,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "AAP",
+          "title": "Clinical Practice Guideline Revision: Management of Hyperbilirubinemia in the Newborn Infant 35 or More Weeks of Gestation — Follow-up After Phototherapy",
+          "publication_year_or_version": "2022",
+          "url": "https://publications.aap.org/pediatrics/article/150/3/e2022058859/188938",
+          "scope": "米国・検索本文抜粋",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "AAP",
+          "title": "Frequently Asked Questions About the 2022 AAP Guideline on the Management of Hyperbilirubinemia",
+          "publication_year_or_version": "2022年指針の補足",
+          "url": "https://www.aap.org/en/patient-care/hyperbilirubinemia/frequently-asked-questions-about-the-2022-aap-guideline-on-the-management-of-hyperbilirubinemia/",
+          "scope": "米国",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest",
+    "chapter": 10,
+    "stage": "C",
+    "version": "V001",
+    "status": "cumulative_lots1_V003_lot2_V001_lot3_V001_for_review",
+    "base_question_file": "MJQuest_C10_B_p690-732_105_V003.json",
+    "base_sha256": "88a04210b562adef6fa3eeab4dc42f1684b7f9c0c6ecc5217761f7c032f3e7bb",
+    "printed_page_range": [
+      690,
+      732
+    ],
+    "screened_question_count": 105,
+    "comment_count": 71,
+    "linked_question_count": 46,
+    "checked_date": "2026-12-12",
+    "schema_status": "provisional_pending_HQ_schema",
+    "notes": [
+      "第1ロットV003と第2ロットV001の統合。第1ロットのコメントは変更せず、出典・確認日も継承。",
+      "問題本体は変更していない。",
+      "第1ロットV003のコラム形式・JSON項目を踏襲。第2ロットの初版をV001とする。",
+      "国内資料を優先。海外の指針は学生向け本文に明記し、日本の承認・運用に読み替えない。",
+      "2016年以降の改訂に加え、原本にない発展的知識や現在の診療の補足も含む。",
+      "RCOG 2026指針は公式発表と検索結果の本文抜粋を確認。全文の再取得はできなかった。",
+      "国内産科編2026の全文、薬剤の国内添付文書、保険適応の網羅的照合は未実施。",
+      "一部公開ページでは発行年を確定できず、その旨を記録。",
+      "学生向け記事は50～150字、見出し15～25字を目安とした。",
+      "問題本体・先行49記事を変更していない。",
+      "第1ロットV003の学生向け個別タイトル付き形式を踏襲。",
+      "海外指針は国内の承認・診療基準に読み替えない。",
+      "2016年以前から存在する技術も、2016年版原本の補足として扱い、初登場年とは区別。",
+      "日本NCPRの2025概要ページは最終版ではない旨の注記あり。2026年刊行案内を確認したが最終版本文は未照合。蘇生の具体的推奨は米国2025指針と明記。",
+      "SMFM 2026羊水塞栓症指針は公式案内と抄録を確認。全文の再取得はできなかった。",
+      "AAP 2022黄疸指針は検索本文抜粋および公式FAQを確認。全文の再取得はできなかった。",
+      "ニポカリマブは2024年第II相研究の紹介。2026年現在の当該疾患に対する承認・開発状況は網羅確認していない。",
+      "国内産科編2026全文、薬剤添付文書・保険適応の網羅的照合は未実施。",
+      "原本p.722～732の画像とV003の全25問を確認。全資料の逐語照合、未採用問題の変更有無の保証は行っていない。"
+    ],
+    "question_screening": [
+      {
+        "question_id": "10-690-01",
+        "topic": "胎児発育",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-690-02",
+        "topic": "妊娠による母体変化（循環・呼吸）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-690-03",
+        "topic": "妊娠による母体変化（腎・性器・内分泌）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-690-04",
+        "topic": "正常分娩（娩出力）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-690-05",
+        "topic": "正常分娩（三要素）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-692-01",
+        "topic": "正常分娩（分娩時期）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-692-02",
+        "topic": "正常分娩（経過時間）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-692-03",
+        "topic": "異所性妊娠（着床部位）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-692-04",
+        "topic": "卵管妊娠（原因）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-692-05",
+        "topic": "卵管妊娠（経過）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-694-01",
+        "topic": "卵管妊娠（流産・破裂）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-694-02",
+        "topic": "卵管妊娠（症状）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-694-03",
+        "topic": "卵管妊娠（検査）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-001"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-694-04",
+        "topic": "卵管妊娠（治療）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-002",
+          "C10-MU-022"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-694-05",
+        "topic": "卵巣妊娠",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-696-01",
+        "topic": "腹腔妊娠",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-696-02",
+        "topic": "頸管妊娠",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-696-03",
+        "topic": "胞状奇胎（病理・分類）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-003"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-696-04",
+        "topic": "胞状奇胎（症状）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-004"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-696-05",
+        "topic": "胞状奇胎（検査）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-005"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-698-01",
+        "topic": "胞状奇胎（経過管理）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-006"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-698-02",
+        "topic": "自然流産（胎児側要因）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-698-03",
+        "topic": "自然流産（母体側要因）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-698-04",
+        "topic": "自然流産（切迫・進行）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-007",
+          "C10-MU-008"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-698-05",
+        "topic": "自然流産（完全・不全）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-009",
+          "C10-MU-023"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-700-01",
+        "topic": "自然流産（稽留・遷延）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-700-02",
+        "topic": "自然流産（感染）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-700-03",
+        "topic": "自然流産（診断）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-010"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-700-04",
+        "topic": "自然流産（頸管無力症）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-700-05",
+        "topic": "妊娠高血圧症候群（基本概念）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-011"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-702-01",
+        "topic": "妊娠高血圧症候群（病型）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-012",
+          "C10-MU-024"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-702-02",
+        "topic": "妊娠高血圧症候群（病態）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-702-03",
+        "topic": "妊娠高血圧症候群（検査）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-013",
+          "C10-MU-014"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-702-04",
+        "topic": "HELLP症候群",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-702-05",
+        "topic": "子癇",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-015"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-704-01",
+        "topic": "妊娠高血圧症候群（治療）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-016",
+          "C10-MU-017"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-704-02",
+        "topic": "妊娠悪阻（臨床像）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-018",
+          "C10-MU-019"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-704-03",
+        "topic": "妊娠悪阻（神経合併症）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-020"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-704-04",
+        "topic": "多胎妊娠（卵膜）",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。医学的変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-704-05",
+        "topic": "多胎妊娠（一卵性双胎）",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-021"
+        ],
+        "note": "関連する更新を選択した。"
+      },
+      {
+        "question_id": "10-706-01",
+        "topic": "多胎妊娠の膜性分類",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-706-02",
+        "topic": "多胎妊娠の経過",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-706-03",
+        "topic": "双胎間輸血症候群",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-025",
+          "C10-MU-026",
+          "C10-MU-027"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-706-04",
+        "topic": "双胎の一児死亡",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-028"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-706-05",
+        "topic": "胎位・胎勢・胎向",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-708-01",
+        "topic": "骨盤位",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-708-02",
+        "topic": "横位",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-708-03",
+        "topic": "分娩機序の第1回旋",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-708-04",
+        "topic": "分娩機序の第2回旋",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-708-05",
+        "topic": "分娩機序の第3・第4回旋",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-710-01",
+        "topic": "反屈位",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-710-02",
+        "topic": "後方後頭位",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-710-03",
+        "topic": "高在縦定位・低在横定位の鑑別",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-710-04",
+        "topic": "児頭骨盤不均衡の病態",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-710-05",
+        "topic": "児頭骨盤不均衡の診断と治療",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-029"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-712-01",
+        "topic": "羊水過多症の発生機序",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-712-02",
+        "topic": "羊水過多症の臨床像",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-712-03",
+        "topic": "羊水過多症の検査・処置",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-030",
+          "C10-MU-032"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-712-04",
+        "topic": "羊水過少症の原因",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-712-05",
+        "topic": "羊水過少症の臨床所見",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-031"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-714-01",
+        "topic": "前期破水の定義",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-034",
+          "C10-MU-035"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-714-02",
+        "topic": "前期破水の臨床像",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-033"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-714-03",
+        "topic": "前置胎盤の定義",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-714-04",
+        "topic": "前置胎盤の分類",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-036"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-714-05",
+        "topic": "前置胎盤のリスク因子",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-037"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-716-01",
+        "topic": "前置胎盤の出血",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-716-02",
+        "topic": "前置胎盤の診断と分娩方法",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-038"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-716-03",
+        "topic": "常位胎盤早期剝離の病態",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-716-04",
+        "topic": "常位胎盤早期剝離の症状",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-716-05",
+        "topic": "常位胎盤早期剝離の検査・合併症",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-039",
+          "C10-MU-040"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-718-01",
+        "topic": "常位胎盤早期剝離の治療",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-718-02",
+        "topic": "過期妊娠の診断と管理",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-041",
+          "C10-MU-042"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-718-03",
+        "topic": "過期妊娠の影響",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-718-04",
+        "topic": "早産の定義",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-718-05",
+        "topic": "早産の分類・原因",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-720-01",
+        "topic": "切迫早産の治療",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-043",
+          "C10-MU-044",
+          "C10-MU-045",
+          "C10-MU-046",
+          "C10-MU-047",
+          "C10-MU-048"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-720-02",
+        "topic": "微弱陣痛の分類",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-720-03",
+        "topic": "微弱陣痛の原因",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-720-04",
+        "topic": "遷延分娩の原因",
+        "status": "selected",
+        "update_ids": [
+          "C10-MU-049"
+        ],
+        "note": "関連する更新・発展情報を採用。"
+      },
+      {
+        "question_id": "10-720-05",
+        "topic": "遷延分娩の経過",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-722-01",
+        "topic": "遷延分娩の第2期",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-722-02",
+        "topic": "会陰裂傷の深達度",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-722-03",
+        "topic": "会陰裂傷の発生と修復",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-050"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-722-04",
+        "topic": "子宮破裂",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-722-05",
+        "topic": "頸管裂傷",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-724-01",
+        "topic": "弛緩出血の症状",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-051",
+          "C10-MU-052"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-724-02",
+        "topic": "弛緩出血の治療",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-053",
+          "C10-MU-054"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-724-03",
+        "topic": "単胎自然分娩",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-724-04",
+        "topic": "産褥熱の感染経路",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-724-05",
+        "topic": "産褥熱の定義と症状",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-055"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-726-01",
+        "topic": "産褥熱の治療",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-056"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-726-02",
+        "topic": "羊水塞栓症の発症",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-057"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-726-03",
+        "topic": "羊水塞栓症の臨床像",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-058"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-726-04",
+        "topic": "低出生体重児の区分",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-059"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-726-05",
+        "topic": "低出生体重児の発育評価",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-728-01",
+        "topic": "新生児仮死の評価",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-060",
+          "C10-MU-061",
+          "C10-MU-062"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-728-02",
+        "topic": "アプガー・スコアの採点",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-728-03",
+        "topic": "新生児呼吸窮迫症候群の病態",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-728-04",
+        "topic": "新生児呼吸窮迫症候群の臨床像",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-063",
+          "C10-MU-064"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-728-05",
+        "topic": "新生児一過性多呼吸",
+        "status": "not_selected_in_this_lot",
+        "update_ids": [],
+        "note": "今回の優先調査で独立コメントを作成せず。変更がないことを保証するものではない。"
+      },
+      {
+        "question_id": "10-730-01",
+        "topic": "新生児溶血性疾患の感作機序",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-065"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-730-02",
+        "topic": "新生児溶血性疾患の病型",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-066"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-730-03",
+        "topic": "新生児溶血性疾患の検査・治療",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-067",
+          "C10-MU-070"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-730-04",
+        "topic": "核黄疸の病態と症状",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-068"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      },
+      {
+        "question_id": "10-730-05",
+        "topic": "新生児黄疸",
+        "status": "comment_created",
+        "update_ids": [
+          "C10-MU-069",
+          "C10-MU-071"
+        ],
+        "note": "関連する更新・発展的知識を採用。"
+      }
+    ],
+    "display_title": "UPDATE 2026"
+  }
+}

@@ -1,0 +1,15 @@
+{
+  "chapter": 10,
+  "counts": {
+    "A": 105,
+    "B": 105,
+    "C": 71,
+    "D": 68,
+    "E": 105,
+    "F": 105,
+    "G": 49
+  },
+  "source_zip": "MJQuest_C10_A-G_p690-732_105_V001_GitHub.zip",
+  "original_A_included": true,
+  "publication_approved": false
+}

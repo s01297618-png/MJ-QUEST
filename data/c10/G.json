@@ -1,0 +1,1758 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 10,
+  "stage": "G",
+  "status": "pending_HQ_review",
+  "guides": [
+    {
+      "guide_id": "10-G-001",
+      "chapter": 10,
+      "topic": "胎児の発育",
+      "reference_pages": [
+        690
+      ],
+      "related_question_ids": [
+        "10-690-01"
+      ],
+      "body": "赤ちゃんは、最初は目に見えないほど小さな受精卵（じゅせいらん）です。お母さんの子宮（しきゅう）の中で、少しずつ体ができていきます。胎盤（たいばん）から酸素や栄養を受け取り、へそのおを通して全身に届けます。妊娠の初めは体の形を作る時期です。後半になると体重が増え、肺などの働きも育ちます。早く生まれた赤ちゃんは、まだ体の働きが十分でないことがあり、特別な治療や助けが必要になる場合があります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"少しずつ育つ\"><title>少しずつ育つ</title><defs><marker id=\"a-10-G-001\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">少しずつ育つ</text><g transform=\"translate(83 180) scale(0.48)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(248 180) scale(1)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(405 180) scale(1.7)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><path d=\"M120 180 L187 180\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-001)\"/><path d=\"M292 180 L342 180\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-001)\"/><text x=\"83\" y=\"310\" font-size=\"22\" text-anchor=\"middle\">妊娠の初め</text><text x=\"248\" y=\"310\" font-size=\"22\" text-anchor=\"middle\">中ごろ</text><text x=\"405\" y=\"310\" font-size=\"22\" text-anchor=\"middle\">後半</text></g></svg>",
+      "terms": [
+        {
+          "term": "胎児",
+          "reading": "たいじ",
+          "meaning": "生まれる前の赤ちゃん"
+        },
+        {
+          "term": "妊娠週数",
+          "reading": "にんしんしゅうすう",
+          "meaning": "妊娠の経過を週で表したもの"
+        },
+        {
+          "term": "胎盤",
+          "reading": "たいばん",
+          "meaning": "母体と赤ちゃんの間で酸素や栄養などをやり取りする場所"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-002",
+      "chapter": 10,
+      "topic": "妊娠中のお母さんの体",
+      "reference_pages": [
+        690,
+        691
+      ],
+      "related_question_ids": [
+        "10-690-02",
+        "10-690-03"
+      ],
+      "body": "妊娠すると、お母さんの体は自分と赤ちゃんの両方を支えるように変化します。心臓はポンプのように血液を送り出す臓器です。妊娠中は、送り出す血液の量が増えます。肺（はい）から取りこむ酸素の量も増え、じん臓はより多くの血液をろ過します。また、胎盤は妊娠を支えるホルモンを作ります。おなかが大きくなるだけではなく、全身の働きが変わるのです。こうした変化には、病気ではないものもたくさんあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"二人を支える体\"><title>二人を支える体</title><defs><marker id=\"a-10-G-002\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">二人を支える体</text><g transform=\"translate(95 143) scale(0.8)\"><path d=\"M0 40 C-75 -8 -44 -54 0 -24 C44 -54 75 -8 0 40Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(410 143) scale(0.8)\"><path d=\"M0 -45 C-65 -65 -65 44 -12 45 C30 42 23 12 5 10 Q-10 0 10 -15 Q25 -34 0 -45Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(250 225) scale(0.8)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -15) scale(0.8)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><path d=\"M139 170 L198 213\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-002)\"/><path d=\"M360 170 L302 213\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-002)\"/><text x=\"95\" y=\"205\" font-size=\"22\" text-anchor=\"middle\">心ぞう</text><text x=\"410\" y=\"205\" font-size=\"22\" text-anchor=\"middle\">じんぞう</text><text x=\"250\" y=\"357\" font-size=\"22\" text-anchor=\"middle\">赤ちゃんを育てる</text></g></svg>",
+      "terms": [
+        {
+          "term": "母体",
+          "reading": "ぼたい",
+          "meaning": "妊娠している人の体"
+        },
+        {
+          "term": "心拍出量",
+          "reading": "しんはくしゅつりょう",
+          "meaning": "心臓が1分間に送り出す血液の量"
+        },
+        {
+          "term": "糸球体濾過量",
+          "reading": "しきゅうたいろかりょう",
+          "meaning": "じん臓が血液をろ過する量"
+        },
+        {
+          "term": "ホルモン",
+          "reading": "ほるもん",
+          "meaning": "体の働きを調節する物質"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-003",
+      "chapter": 10,
+      "topic": "ふつうのお産のしくみ",
+      "reference_pages": [
+        691,
+        692
+      ],
+      "related_question_ids": [
+        "10-690-04",
+        "10-690-05",
+        "10-692-01",
+        "10-692-02"
+      ],
+      "body": "赤ちゃんが生まれるとき、子宮は何度も縮んで赤ちゃんを下へ押します。これが陣痛（じんつう）です。子宮の出口は少しずつ開きます。赤ちゃんは骨盤（こつばん）という骨の輪と、やわらかい産道を通って外へ出ます。お母さんがおなかに力を入れることも助けになります。赤ちゃんが生まれたあとには、胎盤も外に出ます。お産を考えるときは、押す力、通り道、赤ちゃんの大きさや向きの三つに注目しましょう。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"押す力と通り道\"><title>押す力と通り道</title><defs><marker id=\"a-10-G-003\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">押す力と通り道</text><g transform=\"translate(250 193) scale(1.05)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -8) scale(0.9)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><path d=\"M250 67 L250 109\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-003)\"/><path d=\"M115 155 L165 155\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-003)\"/><path d=\"M385 155 L335 155\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-003)\"/><path d=\"M250 308 L250 350\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-003)\"/><text x=\"104\" y=\"132\" font-size=\"22\" text-anchor=\"middle\">押す力</text><text x=\"403\" y=\"132\" font-size=\"22\" text-anchor=\"middle\">子宮</text><text x=\"372\" y=\"290\" font-size=\"22\" text-anchor=\"middle\">出口</text><path d=\"M335 285 L274 278\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+      "terms": [
+        {
+          "term": "陣痛",
+          "reading": "じんつう",
+          "meaning": "お産などで子宮が縮むこと"
+        },
+        {
+          "term": "産道",
+          "reading": "さんどう",
+          "meaning": "赤ちゃんが生まれるときの通り道"
+        },
+        {
+          "term": "子宮口",
+          "reading": "しきゅうこう",
+          "meaning": "子宮の出口の部分"
+        },
+        {
+          "term": "娩出",
+          "reading": "べんしゅつ",
+          "meaning": "赤ちゃんや胎盤が体の外に出ること"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-004",
+      "chapter": 10,
+      "topic": "異所性妊娠と卵管",
+      "reference_pages": [
+        692,
+        693
+      ],
+      "related_question_ids": [
+        "10-692-03",
+        "10-692-04"
+      ],
+      "body": "卵巣（らんそう）から出た卵子は、卵管（らんかん）という細い管に入ります。そこで精子と出会って受精すると、受精卵はふつう子宮の中まで運ばれます。卵管の内側には小さな毛のようなしくみがあり、移動を助けています。卵管の働きが悪くなるなどして、受精卵が途中で根を張ることがあります。子宮の内側のふつうの場所とは違うところに着床する妊娠を、異所性妊娠といいます。もっとも多いのは卵管妊娠です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"受精卵が進む道\"><title>受精卵が進む道</title><defs><marker id=\"a-10-G-004\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">受精卵が進む道</text><g transform=\"translate(250 215) scale(1.05)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(-1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g><ellipse cx=\"0\" cy=\"-25\" rx=\"10\" ry=\"10\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><path d=\"M391 150 L325 139\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-004)\"/><path d=\"M315 142 L263 182\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-004)\"/><ellipse cx=\"128\" cy=\"128\" rx=\"12\" ry=\"12\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><text x=\"95\" y=\"92\" font-size=\"20\" text-anchor=\"middle\">卵管に着床</text><path d=\"M105 101 L128 115\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"365\" font-size=\"22\" text-anchor=\"middle\">ふつうは子宮の中へ</text></g></svg>",
+      "terms": [
+        {
+          "term": "卵巣",
+          "reading": "らんそう",
+          "meaning": "卵子を育てる臓器"
+        },
+        {
+          "term": "卵管",
+          "reading": "らんかん",
+          "meaning": "卵子や受精卵が通る細い管"
+        },
+        {
+          "term": "着床",
+          "reading": "ちゃくしょう",
+          "meaning": "受精卵が組織に根を張ること"
+        },
+        {
+          "term": "異所性妊娠",
+          "reading": "いしょせいにんしん",
+          "meaning": "子宮腔以外の場所に着床する妊娠"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-005",
+      "chapter": 10,
+      "topic": "卵管妊娠で起こる出血",
+      "reference_pages": [
+        693,
+        694
+      ],
+      "related_question_ids": [
+        "10-692-05",
+        "10-694-01",
+        "10-694-02"
+      ],
+      "body": "子宮は赤ちゃんの成長に合わせて大きくなれる臓器です。しかし、卵管は受精卵を運ぶ細い管で、赤ちゃんを育てる場所ではありません。ここで妊娠が進むと、卵管の壁が傷つくことがあります。妊娠の組織が卵管の先からおなかの中へ出たり、卵管そのものが破れたりします。体の外に出る血が少なくても、おなかの中で多く出血していることがあります。強い腹痛や意識を失うほどの出血につながる場合もあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"細い管が傷つく\"><title>細い管が傷つく</title><defs><marker id=\"a-10-G-005\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">細い管が傷つく</text><g transform=\"translate(125 165) scale(1)\"><path d=\"M-85 -30 Q0 -65 85 -30 L85 30 Q0 -5 -85 30Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-85 -10 Q0 -45 85 -10 M-85 10 Q0 -25 85 10\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"50\" cy=\"-12\" rx=\"15\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><g transform=\"translate(375 165) scale(1)\"><path d=\"M-85 -30 Q0 -65 85 -30 L85 30 Q0 -5 -85 30Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-85 -10 Q0 -45 85 -10 M-85 10 Q0 -25 85 10\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-12\" rx=\"20\" ry=\"18\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-10 -45 L4 -27 L-7 -8 L12 13\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M204 170 L225 213\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-005)\"/><path d=\"M221 229 Q199 257 221 264 Q243 257 221 229Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M379 217 Q357 245 379 252 Q401 245 379 217Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M409 251 Q387 279 409 286 Q431 279 409 251Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"125\" y=\"320\" font-size=\"21\" text-anchor=\"middle\">管の先から出る</text><text x=\"375\" y=\"320\" font-size=\"21\" text-anchor=\"middle\">管の壁が破れる</text></g></svg>",
+      "terms": [
+        {
+          "term": "卵管流産",
+          "reading": "らんかんりゅうざん",
+          "meaning": "妊娠の組織が卵管の先から出ること"
+        },
+        {
+          "term": "卵管破裂",
+          "reading": "らんかんはれつ",
+          "meaning": "卵管の壁が破れること"
+        },
+        {
+          "term": "腹腔内出血",
+          "reading": "ふくくうないしゅっけつ",
+          "meaning": "おなかの中に血がたまること"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-006",
+      "chapter": 10,
+      "topic": "卵管妊娠の検査と治療",
+      "reference_pages": [
+        694,
+        695
+      ],
+      "related_question_ids": [
+        "10-694-03",
+        "10-694-04"
+      ],
+      "body": "妊娠すると、体の中にhCG（エイチシージー）という物質が増えます。妊娠検査ではこの物質を調べます。ただし、妊娠していることが分かっても、受精卵がどこに着床したかは別の問題です。超音波（ちょうおんぱ）検査は、人の耳には聞こえない音を使って体の中を映します。子宮や卵管の近くを見て、妊娠の場所を調べます。卵管妊娠では出血や体の状態に合わせて、手術や薬などの治療を選びます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"妊娠の場所を調べる\"><title>妊娠の場所を調べる</title><defs><marker id=\"a-10-G-006\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">妊娠の場所を調べる</text><g transform=\"translate(125 210) scale(0.72)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(-1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g></g><path d=\"M98 320 L110 263 Q119 250 130 261 L126 321Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M110 258 L77 177 L176 177Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M240 200 L287 200\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-006)\"/><rect x=\"300\" y=\"115\" width=\"165\" height=\"158\" rx=\"10\" fill=\"#dbe8e9\" stroke=\"#293d36\" stroke-width=\"4\"/><g transform=\"translate(382 187) scale(0.42)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(-1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g><ellipse cx=\"-95\" cy=\"-70\" rx=\"13\" ry=\"13\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><text x=\"125\" y=\"365\" font-size=\"22\" text-anchor=\"middle\">音で見る</text><text x=\"382\" y=\"315\" font-size=\"22\" text-anchor=\"middle\">場所を確認</text></g></svg>",
+      "terms": [
+        {
+          "term": "hCG",
+          "reading": "えいちしーじー",
+          "meaning": "妊娠すると増えるホルモン"
+        },
+        {
+          "term": "経腟超音波",
+          "reading": "けいちつちょうおんぱ",
+          "meaning": "腟から器具を入れて子宮などを映す検査"
+        },
+        {
+          "term": "腹腔鏡",
+          "reading": "ふくくうきょう",
+          "meaning": "おなかの中を見る細いカメラ"
+        },
+        {
+          "term": "卵管温存術",
+          "reading": "らんかんおんぞんじゅつ",
+          "meaning": "卵管を残す手術"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-007",
+      "chapter": 10,
+      "topic": "卵巣・腹腔・頸管妊娠",
+      "reference_pages": [
+        692,
+        695,
+        696,
+        697
+      ],
+      "related_question_ids": [
+        "10-694-05",
+        "10-696-01",
+        "10-696-02"
+      ],
+      "body": "赤ちゃんが育つふつうの場所は、子宮の中です。子宮の左右には卵巣と卵管があり、下には頸管（けいかん）という細い出口があります。まれに、受精卵が卵巣や、おなかの中の膜、子宮の出口の近くに根を張ることがあります。卵管妊娠と同じく、これらも異所性妊娠の仲間です。場所によって症状や治療は変わります。特に出血に注意が必要です。まず、どこに着床しているかを絵で確かめてから、病名を覚えましょう。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"着床する場所の違い\"><title>着床する場所の違い</title><defs><marker id=\"a-10-G-007\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">着床する場所の違い</text><g transform=\"translate(250 210) scale(1)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(-1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g><g transform=\"translate(0 0) scale(1)\"><g transform=\"scale(1 1)\"><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"13\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 -78 Q125 -105 149 -60\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"150\" cy=\"-39\" rx=\"20\" ry=\"14\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g></g></g><ellipse cx=\"100\" cy=\"171\" rx=\"10\" ry=\"10\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"250\" cy=\"305\" rx=\"10\" ry=\"10\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"386\" cy=\"260\" rx=\"10\" ry=\"10\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><text x=\"80\" y=\"220\" font-size=\"22\" text-anchor=\"middle\">卵巣</text><path d=\"M80 202 L100 181\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"418\" y=\"297\" font-size=\"22\" text-anchor=\"middle\">おなか</text><path d=\"M414 278 L395 263\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"361\" font-size=\"22\" text-anchor=\"middle\">子宮の出口</text><path d=\"M250 340 L250 316\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+      "terms": [
+        {
+          "term": "卵巣妊娠",
+          "reading": "らんそうにんしん",
+          "meaning": "卵巣に着床した妊娠"
+        },
+        {
+          "term": "腹腔妊娠",
+          "reading": "ふくくうにんしん",
+          "meaning": "おなかの中の腹膜面などに着床した妊娠"
+        },
+        {
+          "term": "頸管妊娠",
+          "reading": "けいかんにんしん",
+          "meaning": "子宮の出口の管に着床した妊娠"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-008",
+      "chapter": 10,
+      "topic": "胞状奇胎のしくみ",
+      "reference_pages": [
+        694,
+        697,
+        698
+      ],
+      "related_question_ids": [
+        "10-696-03",
+        "10-696-04",
+        "10-696-05"
+      ],
+      "body": "赤ちゃんがおなかの中で育つには、胎盤が必要です。胎盤には絨毛（じゅうもう）という小さな枝のような組織があります。これは酸素や栄養を受け渡す場所です。胞状奇胎（ほうじょうきたい）では、受精のしくみの異常により、この組織がぶどうの粒のようにふくらみます。赤ちゃんの組織ができない型と、一部ができる型があります。ふつうの妊娠とは異なり、出血や強いつわりなどが起こることもあります。超音波や血液検査で調べます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"胎盤の組織が変わる\"><title>胎盤の組織が変わる</title><defs><marker id=\"a-10-G-008\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">胎盤の組織が変わる</text><g transform=\"translate(130 205) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(0.7)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(0 -64) scale(0.8)\"><ellipse cx=\"0\" cy=\"0\" rx=\"47\" ry=\"21\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-30 1 L0 0 L25 -10 M0 0 L15 10 M0 0 L0 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></g><g transform=\"translate(370 205) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-35\" cy=\"-44\" rx=\"15\" ry=\"17\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"-55\" rx=\"15\" ry=\"17\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"34\" cy=\"-39\" rx=\"15\" ry=\"17\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"-19\" cy=\"-10\" rx=\"15\" ry=\"17\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"16\" cy=\"-8\" rx=\"15\" ry=\"17\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"23\" rx=\"15\" ry=\"17\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><text x=\"130\" y=\"345\" font-size=\"22\" text-anchor=\"middle\">ふつうの妊娠</text><text x=\"370\" y=\"345\" font-size=\"22\" text-anchor=\"middle\">胞状奇胎</text></g></svg>",
+      "terms": [
+        {
+          "term": "絨毛",
+          "reading": "じゅうもう",
+          "meaning": "胎盤の中の細かな枝のような組織"
+        },
+        {
+          "term": "胞状奇胎",
+          "reading": "ほうじょうきたい",
+          "meaning": "絨毛が異常に育つ病気"
+        },
+        {
+          "term": "全胞状奇胎",
+          "reading": "ぜんほうじょうきたい",
+          "meaning": "通常、胎児の組織ができない型"
+        },
+        {
+          "term": "部分胞状奇胎",
+          "reading": "ぶぶんほうじょうきたい",
+          "meaning": "胎児の組織が一部できることがある型"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-009",
+      "chapter": 10,
+      "topic": "胞状奇胎の治療後の検査",
+      "reference_pages": [
+        698
+      ],
+      "related_question_ids": [
+        "10-698-01"
+      ],
+      "body": "胞状奇胎では、胎盤になる組織が異常に増えます。この組織は、hCGというホルモンを作ります。治療で異常な組織を取り除くと、ふつうは血液などに含まれるhCGの量が少しずつ減っていきます。ところが、異常な組織が体に残って増え続けることがあります。その場合、hCGがなかなか減らなかったり、また増えたりします。見た目で分からない変化を知るために、治療が終わってからもくり返し検査をすることが大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"治療後も数値を見る\"><title>治療後も数値を見る</title><defs><marker id=\"a-10-G-009\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">治療後も数値を見る</text><path d=\"M80 82 L80 315 L449 315\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 100 Q145 228 210 278 Q300 303 432 305\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M90 100 Q155 210 235 214 T430 155\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"264\" y=\"289\" font-size=\"20\" text-anchor=\"middle\">減っていく</text><text x=\"330\" y=\"134\" font-size=\"20\" text-anchor=\"middle\">また増える</text><text x=\"65\" y=\"65\" font-size=\"20\" text-anchor=\"middle\">hCG</text><text x=\"382\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">時間</text></g></svg>",
+      "terms": [
+        {
+          "term": "hCG",
+          "reading": "えいちしーじー",
+          "meaning": "妊娠に関係するホルモン"
+        },
+        {
+          "term": "侵入胞状奇胎",
+          "reading": "しんにゅうほうじょうきたい",
+          "meaning": "異常な絨毛が子宮の筋肉に入りこむ病気"
+        },
+        {
+          "term": "絨毛癌",
+          "reading": "じゅうもうがん",
+          "meaning": "妊娠に関連する組織などからできる悪性の腫瘍"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-010",
+      "chapter": 10,
+      "topic": "自然流産が起こる理由",
+      "reference_pages": [
+        698,
+        699
+      ],
+      "related_question_ids": [
+        "10-698-02",
+        "10-698-03"
+      ],
+      "body": "妊娠が続くには、赤ちゃんの体が順調に作られることと、子宮の中で育つための環境が必要です。受精卵の中には、体を作るための設計図のような染色体（せんしょくたい）があります。その数などに異常があると、育ち続けられないことがあります。また、子宮の形やホルモンの働きなどが関係する場合もあります。妊娠22週より前に妊娠が終わることを流産といいます。とくに早い時期の自然流産は、本人の行動だけでは防げないことが多いのです。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"育つための二つの条件\"><title>育つための二つの条件</title><defs><marker id=\"a-10-G-010\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">育つための二つの条件</text><ellipse cx=\"125\" cy=\"185\" rx=\"81\" ry=\"83\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M78 145 L98 205 M98 145 L78 205\" fill=\"none\" stroke=\"#8cc7e5\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M115 145 L135 205 M135 145 L115 205\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M152 145 L172 205 M172 145 L152 205\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"9\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(375 185) scale(0.92)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -12) scale(0.7)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><ellipse cx=\"55\" cy=\"15\" rx=\"19\" ry=\"25\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><text x=\"125\" y=\"315\" font-size=\"22\" text-anchor=\"middle\">赤ちゃんの設計図</text><text x=\"375\" y=\"315\" font-size=\"22\" text-anchor=\"middle\">育つ場所</text></g></svg>",
+      "terms": [
+        {
+          "term": "自然流産",
+          "reading": "しぜんりゅうざん",
+          "meaning": "自然に妊娠22週未満で妊娠が終わること"
+        },
+        {
+          "term": "染色体",
+          "reading": "せんしょくたい",
+          "meaning": "体を作る情報を持つ細胞の中の構造"
+        },
+        {
+          "term": "子宮筋腫",
+          "reading": "しきゅうきんしゅ",
+          "meaning": "子宮の筋肉にできる良性のこぶ"
+        },
+        {
+          "term": "内分泌",
+          "reading": "ないぶんぴつ",
+          "meaning": "ホルモンを作り血液中に出すしくみ"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-011",
+      "chapter": 10,
+      "topic": "流産のいろいろな状態",
+      "reference_pages": [
+        699,
+        700
+      ],
+      "related_question_ids": [
+        "10-698-04",
+        "10-698-05",
+        "10-700-01"
+      ],
+      "body": "妊娠中に出血したからといって、必ず流産になるわけではありません。子宮の出口が閉じていて妊娠が続く可能性がある状態もあります。一方、出口が開いて妊娠が続けられなくなる場合もあります。流産が起きたあと、妊娠の組織がすべて外に出たか、一部が中に残ったかによっても名前が変わります。赤ちゃんの発育が止まっても、すぐには外へ出ない場合があります。病名は、子宮の出口と中の組織の状態を手がかりに整理しましょう。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"中に残る？ 外に出る？\"><title>中に残る？ 外に出る？</title><defs><marker id=\"a-10-G-011\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">中に残る？ 外に出る？</text><g transform=\"translate(85 175) scale(0.63)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -20) scale(0.65)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><g transform=\"translate(250 175) scale(0.63)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-20\" cy=\"5\" rx=\"24\" ry=\"19\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><g transform=\"translate(415 175) scale(0.63)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M250 253 L250 284\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-011)\"/><ellipse cx=\"250\" cy=\"302\" rx=\"16\" ry=\"12\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><text x=\"85\" y=\"345\" font-size=\"20\" text-anchor=\"middle\">中にある</text><text x=\"250\" y=\"345\" font-size=\"20\" text-anchor=\"middle\">一部残る</text><text x=\"415\" y=\"345\" font-size=\"20\" text-anchor=\"middle\">全部出た</text></g></svg>",
+      "terms": [
+        {
+          "term": "切迫流産",
+          "reading": "せっぱくりゅうざん",
+          "meaning": "流産の危険があるが妊娠継続の可能性がある状態"
+        },
+        {
+          "term": "進行流産",
+          "reading": "しんこうりゅうざん",
+          "meaning": "流産が進み、妊娠を続けられない状態"
+        },
+        {
+          "term": "完全流産",
+          "reading": "かんぜんりゅうざん",
+          "meaning": "妊娠の組織がすべて出た状態"
+        },
+        {
+          "term": "不全流産",
+          "reading": "ふぜんりゅうざん",
+          "meaning": "妊娠の組織が一部残った状態"
+        },
+        {
+          "term": "稽留流産",
+          "reading": "けいりゅうりゅうざん",
+          "meaning": "発育が止まった妊娠の組織が中に残る状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-012",
+      "chapter": 10,
+      "topic": "流産の確認と感染",
+      "reference_pages": [
+        694,
+        699,
+        700,
+        701
+      ],
+      "related_question_ids": [
+        "10-700-02",
+        "10-700-03"
+      ],
+      "body": "妊娠の経過を調べるときは、超音波で子宮の中を見たり、妊娠に関係するホルモンを調べたりします。赤ちゃんの心臓の動きが確認できるか、妊娠の時期に合った成長をしているかなどを見ます。妊娠の初めはまだ小さく、すぐに判断できない場合もあります。流産の前後に細菌が子宮の中に入ると、熱が出たり、うみが出たりすることがあります。感染が全身に広がると危険です。流産の状態と感染の有無を別々に考えることが大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"心臓の動きと感染\"><title>心臓の動きと感染</title><defs><marker id=\"a-10-G-012\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">心臓の動きと感染</text><g transform=\"translate(125 195) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -15) scale(0.7)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><path d=\"M49 285 L83 285 L96 263 L111 304 L125 278 L140 285 L199 285\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(375 195) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-20\" rx=\"25\" ry=\"25\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/></g><ellipse cx=\"364\" cy=\"202\" rx=\"6\" ry=\"6\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"383\" cy=\"184\" rx=\"6\" ry=\"6\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"395\" cy=\"222\" rx=\"6\" ry=\"6\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"373\" cy=\"251\" rx=\"6\" ry=\"6\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"375\" cy=\"280\" rx=\"6\" ry=\"6\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M375 320 L375 288\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-012)\"/><text x=\"125\" y=\"353\" font-size=\"22\" text-anchor=\"middle\">心臓の動き</text><text x=\"375\" y=\"353\" font-size=\"22\" text-anchor=\"middle\">細菌が入る</text></g></svg>",
+      "terms": [
+        {
+          "term": "胎児心拍",
+          "reading": "たいじしんぱく",
+          "meaning": "赤ちゃんの心臓の動き"
+        },
+        {
+          "term": "胎嚢",
+          "reading": "たいのう",
+          "meaning": "妊娠初期に見える赤ちゃんを包む袋"
+        },
+        {
+          "term": "感染流産",
+          "reading": "かんせんりゅうざん",
+          "meaning": "細菌などの感染を伴う流産"
+        },
+        {
+          "term": "敗血症",
+          "reading": "はいけつしょう",
+          "meaning": "感染への体の反応で臓器の働きが悪くなる状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-013",
+      "chapter": 10,
+      "topic": "子宮頸管無力症",
+      "reference_pages": [
+        695,
+        699,
+        700,
+        701
+      ],
+      "related_question_ids": [
+        "10-700-04"
+      ],
+      "body": "子宮の下には、頸管（けいかん）という細い通り道があります。妊娠中はこの部分が閉じていて、赤ちゃんが子宮の中にとどまるのを助けます。お産のときになると、少しずつ開きます。ところが、まだ生まれる時期ではないのに、強い陣痛がないまま出口が開いてしまう場合があります。これが子宮頸管無力症です。流産や早産につながることがあります。状態によっては、出口の近くを糸でしばって支える手術が行われることもあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"出口が早く開く\"><title>出口が早く開く</title><defs><marker id=\"a-10-G-013\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">出口が早く開く</text><g transform=\"translate(125 185) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(0.72)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><g transform=\"translate(375 185) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 0) scale(0.72)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><path d=\"M355 244 L344 283 L406 283 L395 244Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M343 261 Q375 275 407 261\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"125\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">閉じている</text><text x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">糸で支える</text></g></svg>",
+      "terms": [
+        {
+          "term": "子宮頸管",
+          "reading": "しきゅうけいかん",
+          "meaning": "子宮の出口につながる細い管"
+        },
+        {
+          "term": "頸管無力症",
+          "reading": "けいかんむりょくしょう",
+          "meaning": "お産の時期より前に頸管が開いてしまう病気"
+        },
+        {
+          "term": "頸管縫縮術",
+          "reading": "けいかんほうしゅくじゅつ",
+          "meaning": "頸管を糸でしばって支える手術"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-014",
+      "chapter": 10,
+      "topic": "妊娠高血圧症候群",
+      "reference_pages": [
+        701,
+        702,
+        703
+      ],
+      "related_question_ids": [
+        "10-700-05",
+        "10-702-01",
+        "10-702-02",
+        "10-702-03"
+      ],
+      "body": "血圧は、血液が血管の壁を押す力です。水を通すホースが細くなると、水が流れにくくなるように、血管の状態は血圧や血液の流れに関係します。妊娠中に血圧が高くなる病気の仲間を、妊娠高血圧症候群といいます。じん臓や肝臓などの働きが悪くなる型もあります。また、胎盤に十分な血液が届かず、赤ちゃんの発育に影響することもあります。血圧だけでなく、尿や血液の検査、赤ちゃんの成長なども確かめます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"血液が流れにくい\"><title>血液が流れにくい</title><defs><marker id=\"a-10-G-014\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">血液が流れにくい</text><path d=\"M55 112 H445 V189 H55Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 129 H445 V172 H55Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M95 150 L402 150\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-014)\"/><path d=\"M55 232 H445 V309 H55Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M55 248 H160 Q250 278 340 248 H445 V292 H340 Q250 265 160 292 H55Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M95 270 L216 270\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-014)\"/><path d=\"M289 270 L403 270\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-014)\"/><text x=\"250\" y=\"93\" font-size=\"22\" text-anchor=\"middle\">ふつうの血管</text><text x=\"250\" y=\"352\" font-size=\"22\" text-anchor=\"middle\">せまくなった血管</text></g></svg>",
+      "terms": [
+        {
+          "term": "血圧",
+          "reading": "けつあつ",
+          "meaning": "血液が血管の壁を押す力"
+        },
+        {
+          "term": "妊娠高血圧症候群",
+          "reading": "にんしんこうけつあつしょうこうぐん",
+          "meaning": "妊娠と高血圧に関係する病気の集まり"
+        },
+        {
+          "term": "妊娠高血圧腎症",
+          "reading": "にんしんこうけつあつじんしょう",
+          "meaning": "高血圧に尿たんぱくや臓器・胎盤の異常などを伴う病型"
+        },
+        {
+          "term": "蛋白尿",
+          "reading": "たんぱくにょう",
+          "meaning": "尿にたんぱく質が多く出る状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-015",
+      "chapter": 10,
+      "topic": "HELLP症候群",
+      "reference_pages": [
+        702,
+        703,
+        704
+      ],
+      "related_question_ids": [
+        "10-702-04"
+      ],
+      "body": "血液には、酸素を運ぶ赤血球（せっけっきゅう）と、出血を止めるのを助ける血小板があります。また、肝臓（かんぞう）は体の中の物質を処理する臓器です。妊娠高血圧の病気に関連して、赤血球がこわれ、肝臓が傷つき、血小板が減ることがあります。この三つがそろう病気をHELLP（ヘルプ）症候群といいます。みぞおちの痛みなどが出ることもあります。お母さんにも赤ちゃんにも危険な状態なので、早く見つけることが大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"三つの体の変化\"><title>三つの体の変化</title><defs><marker id=\"a-10-G-015\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">三つの体の変化</text><ellipse cx=\"86\" cy=\"180\" rx=\"48\" ry=\"31\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M61 162 L89 181 L70 199 M109 161 L93 181 L116 199\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M191 155 Q240 105 308 145 L296 205 Q257 226 191 195Z\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 153 L239 175 L260 179 L248 201\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"385\" cy=\"155\" rx=\"8\" ry=\"6\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"420\" cy=\"190\" rx=\"8\" ry=\"6\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"385\" cy=\"216\" rx=\"8\" ry=\"6\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><text x=\"86\" y=\"295\" font-size=\"22\" text-anchor=\"middle\">赤血球が</text><text x=\"86\" y=\"323\" font-size=\"22\" text-anchor=\"middle\">こわれる</text><text x=\"250\" y=\"295\" font-size=\"22\" text-anchor=\"middle\">肝ぞうが</text><text x=\"250\" y=\"323\" font-size=\"22\" text-anchor=\"middle\">傷つく</text><text x=\"412\" y=\"295\" font-size=\"22\" text-anchor=\"middle\">血小板が</text><text x=\"412\" y=\"323\" font-size=\"22\" text-anchor=\"middle\">減る</text></g></svg>",
+      "terms": [
+        {
+          "term": "溶血",
+          "reading": "ようけつ",
+          "meaning": "赤血球がこわれること"
+        },
+        {
+          "term": "肝酵素",
+          "reading": "かんこうそ",
+          "meaning": "肝臓の細胞が傷つくと血液中で増えることがある物質"
+        },
+        {
+          "term": "血小板",
+          "reading": "けっしょうばん",
+          "meaning": "出血を止める働きを助ける血液の成分"
+        },
+        {
+          "term": "HELLP症候群",
+          "reading": "へるぷしょうこうぐん",
+          "meaning": "溶血、肝酵素上昇、血小板減少を特徴とする病気"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-016",
+      "chapter": 10,
+      "topic": "子癇と妊娠高血圧の治療",
+      "reference_pages": [
+        702,
+        703,
+        704
+      ],
+      "related_question_ids": [
+        "10-702-05",
+        "10-704-01"
+      ],
+      "body": "妊娠中の高血圧の病気は、血管だけでなく脳などにも影響することがあります。脳は体の動きを調節する司令室のような臓器です。妊娠に関連して、体が自分の意思とは関係なく激しく動くけいれんが起こる病気を子癇（しかん）といいます。お産の前だけでなく、あとにも起こることがあります。血圧を下げる薬と、けいれんを防ぐ薬では目的が違います。お母さんと赤ちゃんの安全を見ながら、出産の時期も判断します。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"薬の目的は違う\"><title>薬の目的は違う</title><defs><marker id=\"a-10-G-016\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">薬の目的は違う</text><g transform=\"translate(120 184) scale(0.95)\"><path d=\"M0 40 C-75 -8 -44 -54 0 -24 C44 -54 75 -8 0 40Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M355 115 C310 85 278 126 295 162 C267 193 309 233 345 217 C374 243 421 213 410 180 C443 133 393 102 355 115Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M350 126 Q330 150 355 171 Q380 187 355 215 M310 146 Q335 140 335 168 M390 141 Q368 152 382 178\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M358 75 L341 108 L365 105 L349 139\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"120\" y=\"280\" font-size=\"22\" text-anchor=\"middle\">血圧を下げる</text><text x=\"365\" y=\"280\" font-size=\"22\" text-anchor=\"middle\">けいれんを防ぐ</text><text x=\"250\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">体を守るための治療</text></g></svg>",
+      "terms": [
+        {
+          "term": "子癇",
+          "reading": "しかん",
+          "meaning": "妊娠高血圧の病気に関連して起こるけいれん発作"
+        },
+        {
+          "term": "降圧薬",
+          "reading": "こうあつやく",
+          "meaning": "血圧を下げる薬"
+        },
+        {
+          "term": "硫酸マグネシウム",
+          "reading": "りゅうさんまぐねしうむ",
+          "meaning": "子癇のけいれんを予防・治療する薬"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-017",
+      "chapter": 10,
+      "topic": "妊娠悪阻と栄養不足",
+      "reference_pages": [
+        701,
+        704
+      ],
+      "related_question_ids": [
+        "10-704-02",
+        "10-704-03"
+      ],
+      "body": "妊娠の初めには、気持ちが悪くなったり、食べ物をもどしたりすることがあります。これがつわりです。症状がとても強く、水分や食事を十分に取れなくなる状態を妊娠悪阻（にんしんおそ）といいます。体の水分が減ると、おしっこの量が減ったり、血圧が下がったりします。長く食べられないと、体に必要なビタミンも足りなくなります。特にビタミンB1が不足すると、脳の働きに異常が起こることがあるため注意が必要です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"水分と栄養が足りない\"><title>水分と栄養が足りない</title><defs><marker id=\"a-10-G-017\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">水分と栄養が足りない</text><path d=\"M68 105 H174 L159 261 Q121 276 83 261Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M84 217 H159 L155 255 Q121 267 88 255Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"2\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M121 156 Q99 184 121 191 Q143 184 121 156Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"193\" font-size=\"30\" text-anchor=\"middle\">＋</text><path d=\"M356 120 C316 92 280 126 298 167 C276 200 317 234 349 218 C378 244 421 211 410 177 C435 136 395 103 356 120Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"355\" y=\"177\" font-size=\"28\" text-anchor=\"middle\">B1</text><text x=\"355\" y=\"208\" font-size=\"20\" text-anchor=\"middle\">不足</text><text x=\"121\" y=\"317\" font-size=\"22\" text-anchor=\"middle\">水分が減る</text><text x=\"355\" y=\"317\" font-size=\"22\" text-anchor=\"middle\">脳にも影響</text></g></svg>",
+      "terms": [
+        {
+          "term": "妊娠悪阻",
+          "reading": "にんしんおそ",
+          "meaning": "つわりが重く、水分や栄養が不足する状態"
+        },
+        {
+          "term": "脱水",
+          "reading": "だっすい",
+          "meaning": "体に必要な水分が足りない状態"
+        },
+        {
+          "term": "ビタミンB1",
+          "reading": "びたみんびーわん",
+          "meaning": "体がエネルギーを使うために必要な栄養素"
+        },
+        {
+          "term": "ウェルニッケ脳症",
+          "reading": "うぇるにっけのうしょう",
+          "meaning": "ビタミンB1不足によって脳の働きが悪くなる病気"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-018",
+      "chapter": 10,
+      "topic": "赤ちゃんを包む膜と双子",
+      "reference_pages": [
+        705
+      ],
+      "related_question_ids": [
+        "10-704-04",
+        "10-704-05"
+      ],
+      "body": "赤ちゃんは子宮の中で、羊水（ようすい）という水に包まれています。その水を包む内側の膜が羊膜（ようまく）です。外側には絨毛膜（じゅうもうまく）があります。双子の場合は、二人が別々の袋にいることも、同じ袋にいることもあります。一つの受精卵から生まれる双子でも、分かれる時期によって膜の数が違います。袋の数や胎盤の共有のしかたによって、妊娠中に注意する病気も変わります。まずは、内側と外側の膜を見分けましょう。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"双子を包む袋\"><title>双子を包む袋</title><defs><marker id=\"a-10-G-018\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">双子を包む袋</text><g transform=\"translate(80 185) scale(0.75)\"><ellipse cx=\"-48\" cy=\"0\" rx=\"46\" ry=\"75\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"6\"/><ellipse cx=\"-48\" cy=\"0\" rx=\"37\" ry=\"64\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\"/><g transform=\"translate(-48 -5) scale(0.55)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><ellipse cx=\"48\" cy=\"0\" rx=\"46\" ry=\"75\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"6\"/><ellipse cx=\"48\" cy=\"0\" rx=\"37\" ry=\"64\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\"/><g transform=\"translate(48 -5) scale(0.55)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><g transform=\"translate(250 185) scale(0.75)\"><ellipse cx=\"0\" cy=\"0\" rx=\"98\" ry=\"82\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"6\"/><ellipse cx=\"-44\" cy=\"0\" rx=\"40\" ry=\"66\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\"/><ellipse cx=\"44\" cy=\"0\" rx=\"40\" ry=\"66\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\"/><g transform=\"translate(-44 -5) scale(0.55)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(44 -5) scale(0.55)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><g transform=\"translate(420 185) scale(0.75)\"><ellipse cx=\"0\" cy=\"0\" rx=\"98\" ry=\"82\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"6\"/><ellipse cx=\"0\" cy=\"0\" rx=\"87\" ry=\"70\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\"/><g transform=\"translate(-43 -5) scale(0.55)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(43 -5) scale(0.55)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><text x=\"80\" y=\"285\" font-size=\"20\" text-anchor=\"middle\">外２・内２</text><text x=\"250\" y=\"285\" font-size=\"20\" text-anchor=\"middle\">外１・内２</text><text x=\"420\" y=\"285\" font-size=\"20\" text-anchor=\"middle\">外１・内１</text><path d=\"M65 343 H100\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"170\" y=\"350\" font-size=\"20\" text-anchor=\"middle\">外：絨毛膜</text><path d=\"M277 343 H312\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"381\" y=\"350\" font-size=\"20\" text-anchor=\"middle\">内：羊膜</text></g></svg>",
+      "terms": [
+        {
+          "term": "羊膜",
+          "reading": "ようまく",
+          "meaning": "羊水と赤ちゃんを包む内側の膜"
+        },
+        {
+          "term": "絨毛膜",
+          "reading": "じゅうもうまく",
+          "meaning": "羊膜の外側にある胎児由来の膜"
+        },
+        {
+          "term": "脱落膜",
+          "reading": "だつらくまく",
+          "meaning": "妊娠中に変化した母体の子宮内膜"
+        },
+        {
+          "term": "一卵性双胎",
+          "reading": "いちらんせいそうたい",
+          "meaning": "一つの受精卵から育つ双子"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-019",
+      "chapter": 10,
+      "topic": "双子の妊娠とお母さんの体",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "related_question_ids": [
+        "10-706-01",
+        "10-706-02"
+      ],
+      "body": "双子には、一つの受精卵から育つ場合と、二つの卵子がそれぞれ受精して育つ場合があります。二つの受精卵から育つ双子では、赤ちゃんを包む内側の膜も外側の膜も、それぞれにあります。二人の赤ちゃんが育つと、子宮は一人の場合より大きくなりやすくなります。大きくなった子宮が血管を押すと、足などから心臓へ血液が戻りにくくなります。足の血管がふくらむこともあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"双子を育てる体\"><title>双子を育てる体</title><defs><marker id=\"a-10-G-019\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">双子を育てる体</text><g transform=\"translate(145 195) scale(1.12)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(-29 -22) scale(0.55)\"><ellipse cx=\"0\" cy=\"0\" rx=\"49\" ry=\"63\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"40\" ry=\"53\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\"/><g transform=\"translate(0 0) scale(0.6)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><g transform=\"translate(29 -22) scale(0.55)\"><ellipse cx=\"0\" cy=\"0\" rx=\"49\" ry=\"63\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"5\"/><ellipse cx=\"0\" cy=\"0\" rx=\"40\" ry=\"53\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\"/><g transform=\"translate(0 0) scale(0.6)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><path d=\"M290 95 Q320 160 310 205 T320 295\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"23\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M310 198 Q368 184 369 240 Q370 275 320 281\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"17\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M315 159 L304 115\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-019)\"/><text x=\"145\" y=\"355\" font-size=\"21\" text-anchor=\"middle\">子宮が大きくなる</text><text x=\"384\" y=\"325\" font-size=\"20\" text-anchor=\"middle\">血管がふくらむ</text></g></svg>",
+      "terms": [
+        {
+          "term": "二卵性双胎",
+          "reading": "にらんせいそうたい",
+          "meaning": "二つの受精卵から育つ双子"
+        },
+        {
+          "term": "二絨毛膜二羊膜",
+          "reading": "にじゅうもうまくにようまく",
+          "meaning": "外側と内側の膜を二人がそれぞれ持つこと"
+        },
+        {
+          "term": "静脈瘤",
+          "reading": "じょうみゃくりゅう",
+          "meaning": "血液が戻る血管がふくらんでこぶのようになる状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-020",
+      "chapter": 10,
+      "topic": "双胎間輸血症候群と胎盤の血管",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "related_question_ids": [
+        "10-706-03",
+        "10-706-04"
+      ],
+      "body": "赤ちゃんは、胎盤（たいばん）を通して酸素や栄養を受け取ります。双子が一つの胎盤を使っていると、二人の血管がつながっていることがあります。血液が一方の赤ちゃんからもう一方へかたよって流れると、一人は血液が少なくなり、もう一人は心臓に負担がかかります。これが双胎間輸血症候群です。一人が亡くなった場合にも、血液が急に移動して、もう一人の脳などに影響が出ることがあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"血液がかたよって流れる\"><title>血液がかたよって流れる</title><defs><marker id=\"a-10-G-020\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">血液がかたよって流れる</text><ellipse cx=\"250\" cy=\"115\" rx=\"158\" ry=\"43\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M120 129 Q180 88 250 115 Q320 142 380 105\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"8\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M185 105 L318 115\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-020)\"/><path d=\"M145 139 Q95 190 128 223 M355 139 Q409 185 372 223\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"7\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(125 245) scale(0.82)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(375 245) scale(1.05)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><text x=\"125\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">血液が少ない</text><text x=\"375\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">心ぞうに負担</text></g></svg>",
+      "terms": [
+        {
+          "term": "胎盤",
+          "reading": "たいばん",
+          "meaning": "酸素や栄養を受けわたす場所"
+        },
+        {
+          "term": "血管吻合",
+          "reading": "けっかんふんごう",
+          "meaning": "血管どうしがつながっていること"
+        },
+        {
+          "term": "双胎間輸血症候群",
+          "reading": "そうたいかんゆけつしょうこうぐん",
+          "meaning": "双子の間で血液の流れがかたよる病気"
+        },
+        {
+          "term": "一絨毛膜双胎",
+          "reading": "いちじゅうもうまくそうたい",
+          "meaning": "外側の膜を共有する双子"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-021",
+      "chapter": 10,
+      "topic": "赤ちゃんの向きと姿勢",
+      "reference_pages": [
+        707,
+        708
+      ],
+      "related_question_ids": [
+        "10-706-05",
+        "10-708-01",
+        "10-708-02"
+      ],
+      "body": "お産では、赤ちゃんが子宮の中でどちらを向いているかが大切です。頭を下に向けていると、頭から産道（さんどう）を通りやすくなります。おしりや足が下を向いている場合は骨盤位（こつばんい）といいます。体が横向きのままでは、ふつうのお産はむずかしくなります。また、頭を胸に近づけて体を丸めると、せまい通り道を進みやすくなります。体全体の向き、背中の向き、体の丸まり方を分けて考えましょう。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"頭・おしり・横向き\"><title>頭・おしり・横向き</title><defs><marker id=\"a-10-G-021\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">頭・おしり・横向き</text><g transform=\"translate(85 193) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -4) scale(0.8)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><text x=\"85\" y=\"335\" font-size=\"22\" text-anchor=\"middle\">頭が下</text><g transform=\"translate(250 193) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -4) scale(0.8)\"><g transform=\"rotate(0)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><text x=\"250\" y=\"335\" font-size=\"22\" text-anchor=\"middle\">おしりが下</text><g transform=\"translate(415 193) scale(0.78)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -4) scale(0.8)\"><g transform=\"rotate(90)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><text x=\"415\" y=\"335\" font-size=\"22\" text-anchor=\"middle\">横向き</text></g></svg>",
+      "terms": [
+        {
+          "term": "胎位",
+          "reading": "たいい",
+          "meaning": "子宮と赤ちゃんの体の長い方向の関係"
+        },
+        {
+          "term": "頭位",
+          "reading": "とうい",
+          "meaning": "頭が子宮の出口に近い縦向きの姿勢"
+        },
+        {
+          "term": "骨盤位",
+          "reading": "こつばんい",
+          "meaning": "おしりや足が出口に近い縦向きの姿勢"
+        },
+        {
+          "term": "胎向",
+          "reading": "たいこう",
+          "meaning": "赤ちゃんの背中などが向く方向"
+        },
+        {
+          "term": "胎勢",
+          "reading": "たいせい",
+          "meaning": "頭や手足を曲げるなどの体の姿勢"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-022",
+      "chapter": 10,
+      "topic": "お産で赤ちゃんが向きを変えるしくみ",
+      "reference_pages": [
+        709
+      ],
+      "related_question_ids": [
+        "10-708-03",
+        "10-708-04",
+        "10-708-05"
+      ],
+      "body": "赤ちゃんが通る骨盤（こつばん）は、入り口と出口で通りやすい向きが違います。赤ちゃんは、せまい道を通るために頭や肩の向きを少しずつ変えます。まず、あごを胸に近づけて頭を小さく見せます。次に頭を回して、後頭部をお母さんのおなか側へ向けます。頭が出口まで来ると、あごを胸から離して頭を出します。そのあと肩が通りやすい向きへ回ります。この一連の動きを回旋（かいせん）といいます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"せまい道に合わせる\"><title>せまい道に合わせる</title><defs><marker id=\"a-10-G-022\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">せまい道に合わせる</text><g transform=\"translate(85 187) scale(0.74)\"><path d=\"M-67 -70 Q-93 -15 -49 49 L-25 78 M67 -70 Q93 -15 49 49 L25 78\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-21\" rx=\"33\" ry=\"43\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-13 8 L12 17\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(250 187) scale(0.74)\"><path d=\"M-67 -70 Q-93 -15 -49 49 L-25 78 M67 -70 Q93 -15 49 49 L25 78\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"4\" rx=\"32\" ry=\"41\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-23 5 H23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(415 187) scale(0.74)\"><path d=\"M-67 -70 Q-93 -15 -49 49 L-25 78 M67 -70 Q93 -15 49 49 L25 78\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"70\" rx=\"35\" ry=\"41\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-11 91 L14 83\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M142 188 L185 188\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-022)\"/><path d=\"M308 188 L350 188\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-022)\"/><text x=\"85\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">頭を丸める</text><text x=\"250\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">向きを変える</text><text x=\"415\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">頭が出る</text></g></svg>",
+      "terms": [
+        {
+          "term": "回旋",
+          "reading": "かいせん",
+          "meaning": "お産の途中で頭や肩の向きが変わること"
+        },
+        {
+          "term": "前屈",
+          "reading": "ぜんくつ",
+          "meaning": "あごを胸に近づける動き"
+        },
+        {
+          "term": "後頭部",
+          "reading": "こうとうぶ",
+          "meaning": "頭の後ろの部分"
+        },
+        {
+          "term": "反屈",
+          "reading": "はんくつ",
+          "meaning": "あごを胸から離す動き"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-023",
+      "chapter": 10,
+      "topic": "赤ちゃんの頭がうまく進まないとき",
+      "reference_pages": [
+        709,
+        710,
+        711
+      ],
+      "related_question_ids": [
+        "10-710-01",
+        "10-710-02",
+        "10-710-03"
+      ],
+      "body": "お産のとき、赤ちゃんは頭を丸めたり回したりして、骨盤の中を通ります。あごが胸から離れると、額や顔が先に出る向きになることがあります。また、頭の後ろがふつうと反対側へ向く場合や、頭が十分に回らないまま止まる場合もあります。骨盤の入り口で止まるのか、出口に近いところで止まるのかでも名前が違います。赤ちゃんの頭の向きと、どこまで下りてきたかを合わせて見ることが大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"どこで止まる？\"><title>どこで止まる？</title><defs><marker id=\"a-10-G-023\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">どこで止まる？</text><g transform=\"translate(125 193) scale(0.9)\"><path d=\"M-67 -70 Q-93 -15 -49 49 L-25 78 M67 -70 Q93 -15 49 49 L25 78\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-43\" rx=\"34\" ry=\"44\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M0 -79 V-7\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(375 193) scale(0.9)\"><path d=\"M-67 -70 Q-93 -15 -49 49 L-25 78 M67 -70 Q93 -15 49 49 L25 78\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"19\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"36\" rx=\"42\" ry=\"30\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-32 36 H32\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"125\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">入り口で止まる</text><text x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">下の方で止まる</text></g></svg>",
+      "terms": [
+        {
+          "term": "反屈位",
+          "reading": "はんくつい",
+          "meaning": "赤ちゃんのあごが胸から離れた姿勢"
+        },
+        {
+          "term": "後方後頭位",
+          "reading": "こうほうこうとうい",
+          "meaning": "後頭部が母体の後ろ側を向いた状態"
+        },
+        {
+          "term": "高在縦定位",
+          "reading": "こうざいじゅうていい",
+          "meaning": "頭の向きが骨盤入口の前後方向に合ったまま高い位置で止まる状態"
+        },
+        {
+          "term": "低在横定位",
+          "reading": "ていざいおうていい",
+          "meaning": "頭が横向きのまま骨盤の低い位置で止まる状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-024",
+      "chapter": 10,
+      "topic": "児頭骨盤不均衡",
+      "reference_pages": [
+        711,
+        712
+      ],
+      "related_question_ids": [
+        "10-710-04",
+        "10-710-05"
+      ],
+      "body": "赤ちゃんが生まれるには、頭が骨盤という骨の輪を通る必要があります。大きな荷物がせまいドアを通れないことがあるように、赤ちゃんの頭と骨盤の広さのつり合いが悪いと、お産が進みにくくなります。頭が大きい場合もあれば、骨盤がせまい場合もあります。ただし、大きさだけで決まるわけではありません。頭の向きや形の変化、お産の進み方も見て判断します。通ることがむずかしいときは帝王切開を選ぶことがあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"頭と骨の輪の大きさ\"><title>頭と骨の輪の大きさ</title><defs><marker id=\"a-10-G-024\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">頭と骨の輪の大きさ</text><ellipse cx=\"125\" cy=\"190\" rx=\"83\" ry=\"94\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"18\"/><ellipse cx=\"125\" cy=\"190\" rx=\"45\" ry=\"56\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"375\" cy=\"190\" rx=\"62\" ry=\"80\" fill=\"none\" stroke=\"#e6bd62\" stroke-width=\"18\"/><ellipse cx=\"375\" cy=\"190\" rx=\"72\" ry=\"65\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><text x=\"125\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">通りやすい</text><text x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">通りにくい</text></g></svg>",
+      "terms": [
+        {
+          "term": "児頭",
+          "reading": "じとう",
+          "meaning": "赤ちゃんの頭"
+        },
+        {
+          "term": "骨盤",
+          "reading": "こつばん",
+          "meaning": "腰のあたりにある骨の輪"
+        },
+        {
+          "term": "児頭骨盤不均衡",
+          "reading": "じとうこつばんふきんこう",
+          "meaning": "頭と骨盤の広さのつり合いが悪く通りにくい状態"
+        },
+        {
+          "term": "帝王切開",
+          "reading": "ていおうせっかい",
+          "meaning": "おなかと子宮を切開して赤ちゃんを取り出す手術"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-025",
+      "chapter": 10,
+      "topic": "羊水過多症",
+      "reference_pages": [
+        712,
+        713
+      ],
+      "related_question_ids": [
+        "10-712-01",
+        "10-712-02",
+        "10-712-03"
+      ],
+      "body": "赤ちゃんは、子宮の中で羊水（ようすい）という水に包まれています。妊娠の中ごろからは、赤ちゃんのおしっこが羊水の主なもとになります。赤ちゃんは羊水を飲みこむので、水は入れかわっています。おしっこが増えすぎたり、飲みこむ働きが弱かったりすると、水が多くなることがあります。水が増えすぎると子宮が大きくなり、お母さんが息苦しくなる場合があります。超音波検査で水の量を調べます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"水が多くなりすぎる\"><title>水が多くなりすぎる</title><defs><marker id=\"a-10-G-025\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">水が多くなりすぎる</text><g transform=\"translate(125 196) scale(0.87)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48 -57 Q0 -74 48 -57 Q61 -22 36 22 Q20 44 0 53 Q-20 44 -36 22 Q-61 -22 -48 -57Z\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -5) scale(0.75)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><g transform=\"translate(375 190) scale(1.1)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-59 -66 Q0 -83 59 -66 Q74 -24 42 29 Q20 53 0 61 Q-20 53 -42 29 Q-74 -24 -59 -66Z\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -6) scale(0.65)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><text x=\"125\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">ふつうの量</text><text x=\"375\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">水が多い</text></g></svg>",
+      "terms": [
+        {
+          "term": "羊水",
+          "reading": "ようすい",
+          "meaning": "子宮の中で赤ちゃんを包む水"
+        },
+        {
+          "term": "羊水過多症",
+          "reading": "ようすいかたしょう",
+          "meaning": "羊水が多すぎる状態"
+        },
+        {
+          "term": "超音波検査",
+          "reading": "ちょうおんぱけんさ",
+          "meaning": "耳に聞こえない音で体の中を見る検査"
+        },
+        {
+          "term": "羊水穿刺",
+          "reading": "ようすいせんし",
+          "meaning": "針を使って羊水を取る処置"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-026",
+      "chapter": 10,
+      "topic": "羊水過少症",
+      "reference_pages": [
+        712,
+        713
+      ],
+      "related_question_ids": [
+        "10-712-04",
+        "10-712-05"
+      ],
+      "body": "羊水は、赤ちゃんを外からの力から守り、体を動かすための場所にもなります。赤ちゃんのおしっこは羊水の主なもとです。じん臓やおしっこの通り道に問題があると、羊水が作られにくくなることがあります。破水して外へ水が出たり、胎盤から十分な血液が届かなかったりして減る場合もあります。水が少ないと、赤ちゃんの体やへそのおが押されやすくなります。超音波で羊水の量や赤ちゃんの様子を調べます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"水が少ないとせまくなる\"><title>水が少ないとせまくなる</title><defs><marker id=\"a-10-G-026\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">水が少ないとせまくなる</text><g transform=\"translate(125 190) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48 -57 Q0 -74 48 -57 Q61 -22 36 22 Q20 44 0 53 Q-20 44 -36 22 Q-61 -22 -48 -57Z\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -5) scale(0.75)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><g transform=\"translate(375 190) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"0\" rx=\"34\" ry=\"43\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\"/><g transform=\"translate(0 0) scale(0.83)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><text x=\"125\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">ゆとりがある</text><text x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">水が少ない</text></g></svg>",
+      "terms": [
+        {
+          "term": "羊水過少症",
+          "reading": "ようすいかしょうしょう",
+          "meaning": "羊水が少なすぎる状態"
+        },
+        {
+          "term": "排尿",
+          "reading": "はいにょう",
+          "meaning": "おしっこを出すこと"
+        },
+        {
+          "term": "臍帯",
+          "reading": "さいたい",
+          "meaning": "赤ちゃんと胎盤をつなぐへそのお"
+        },
+        {
+          "term": "胎盤機能",
+          "reading": "たいばんきのう",
+          "meaning": "酸素や栄養を赤ちゃんに届けるなどの胎盤の働き"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-027",
+      "chapter": 10,
+      "topic": "前期破水",
+      "reference_pages": [
+        714,
+        721
+      ],
+      "related_question_ids": [
+        "10-714-01",
+        "10-714-02"
+      ],
+      "body": "子宮の中では、赤ちゃんと羊水がうすい膜で包まれています。水の入った袋のようなものです。この膜が破れ、水が外へ流れ出ることを破水（はすい）といいます。お産の陣痛が始まる前に破水した場合を前期破水といいます。生まれる時期より早い妊娠37週未満でも起こります。水が出ると、外から細菌が入りやすくなるため、感染にも注意が必要です。流れ出た液が羊水かどうかは検査で確かめます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"水を包む膜が破れる\"><title>水を包む膜が破れる</title><defs><marker id=\"a-10-G-027\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">水を包む膜が破れる</text><g transform=\"translate(125 185) scale(0.85)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-48 -57 Q0 -74 48 -57 Q61 -22 36 22 Q20 44 0 53 Q-20 44 -36 22 Q-61 -22 -48 -57Z\" fill=\"#dceef5\" stroke=\"#427c9c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -5) scale(0.75)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><g transform=\"translate(375 185) scale(0.85)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-8 55 Q-63 45 -58 -25 Q-46 -79 0 -77 Q63 -77 58 -10 Q54 35 15 55\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -3) scale(0.8)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><path d=\"M375 230 V282\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M375 278 Q353 306 375 313 Q397 306 375 278Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M400 294 Q378 322 400 329 Q422 322 400 294Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"125\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">膜に包まれる</text><text x=\"375\" y=\"350\" font-size=\"22\" text-anchor=\"middle\">水が出る</text></g></svg>",
+      "terms": [
+        {
+          "term": "卵膜",
+          "reading": "らんまく",
+          "meaning": "赤ちゃんと羊水を包む膜"
+        },
+        {
+          "term": "破水",
+          "reading": "はすい",
+          "meaning": "卵膜が破れて羊水が流れ出ること"
+        },
+        {
+          "term": "前期破水",
+          "reading": "ぜんきはすい",
+          "meaning": "お産の陣痛が始まる前の破水"
+        },
+        {
+          "term": "早産期前期破水",
+          "reading": "そうざんきぜんきはすい",
+          "meaning": "妊娠37週未満で起こる前期破水"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-028",
+      "chapter": 10,
+      "topic": "前置胎盤と胎盤の位置",
+      "reference_pages": [
+        715,
+        716
+      ],
+      "related_question_ids": [
+        "10-714-03",
+        "10-714-04",
+        "10-714-05"
+      ],
+      "body": "胎盤は、子宮の内側について、赤ちゃんに酸素や栄養を届ける場所です。ふつうは子宮の出口をふさがないところについています。胎盤が子宮の下の方につき、出口にかかることを前置胎盤といいます。出口をどのくらいおおっているかによって、呼び方が変わります。出口に近いだけで、おおっていないものもあります。以前に帝王切開を受けた人などで起こりやすいことが知られています。まずは胎盤と出口の位置を比べてみましょう。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"出口と胎盤の位置\"><title>出口と胎盤の位置</title><defs><marker id=\"a-10-G-028\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">出口と胎盤の位置</text><g transform=\"translate(125 193) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -62) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"47\" ry=\"21\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-30 1 L0 0 L25 -10 M0 0 L15 10 M0 0 L0 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(0 -5) scale(0.8)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g></g><g transform=\"translate(375 193) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -18) scale(0.8)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><ellipse cx=\"0\" cy=\"61\" rx=\"42\" ry=\"16\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/></g><text x=\"125\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">出口をふさがない</text><text x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">出口にかかる</text></g></svg>",
+      "terms": [
+        {
+          "term": "胎盤",
+          "reading": "たいばん",
+          "meaning": "赤ちゃんに酸素や栄養を届ける場所"
+        },
+        {
+          "term": "内子宮口",
+          "reading": "ないしきゅうこう",
+          "meaning": "子宮の中から頸管につながる入り口"
+        },
+        {
+          "term": "前置胎盤",
+          "reading": "ぜんちたいばん",
+          "meaning": "胎盤が子宮の出口にかかる状態"
+        },
+        {
+          "term": "低置胎盤",
+          "reading": "ていちたいばん",
+          "meaning": "胎盤が出口の近くにあるが出口をおおわない状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-029",
+      "chapter": 10,
+      "topic": "前置胎盤の出血とお産",
+      "reference_pages": [
+        715,
+        716,
+        717
+      ],
+      "related_question_ids": [
+        "10-716-01",
+        "10-716-02"
+      ],
+      "body": "お産が近づくと、子宮の下の方が広がり、出口も開いていきます。出口に胎盤がついていると、子宮の形が変わるときに胎盤の一部がはがれ、血が出ることがあります。痛みがないまま出血するのが特徴ですが、必ずそうなるわけではありません。胎盤が出口をふさいでいると、赤ちゃんが通るときに大きな出血を起こす危険があります。超音波で胎盤の位置を調べ、出口をおおう場合は帝王切開でのお産を考えます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"出口の近くから出血\"><title>出口の近くから出血</title><defs><marker id=\"a-10-G-029\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">出口の近くから出血</text><g transform=\"translate(250 187) scale(1.15)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -12) scale(0.9)\"><g transform=\"rotate(180)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><ellipse cx=\"0\" cy=\"59\" rx=\"46\" ry=\"18\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/></g><path d=\"M250 257 L250 315\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M250 322 Q228 350 250 357 Q272 350 250 322Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M285 316 Q263 344 285 351 Q307 344 285 316Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"94\" y=\"256\" font-size=\"22\" text-anchor=\"middle\">胎盤</text><path d=\"M129 250 L199 250\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"392\" y=\"309\" font-size=\"22\" text-anchor=\"middle\">血が出る</text><path d=\"M348 304 L267 304\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+      "terms": [
+        {
+          "term": "無痛性出血",
+          "reading": "むつうせいしゅっけつ",
+          "meaning": "痛みを伴わない出血"
+        },
+        {
+          "term": "経腟超音波",
+          "reading": "けいちつちょうおんぱ",
+          "meaning": "腟から器具を入れて体の中を見る検査"
+        },
+        {
+          "term": "全前置胎盤",
+          "reading": "ぜんぜんちたいばん",
+          "meaning": "胎盤が出口全体をおおう状態"
+        },
+        {
+          "term": "帝王切開",
+          "reading": "ていおうせっかい",
+          "meaning": "おなかと子宮を切開して赤ちゃんを取り出す手術"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-030",
+      "chapter": 10,
+      "topic": "常位胎盤早期剝離",
+      "reference_pages": [
+        715,
+        716,
+        717
+      ],
+      "related_question_ids": [
+        "10-716-03",
+        "10-716-04"
+      ],
+      "body": "胎盤は、赤ちゃんが生まれるまで子宮の壁についている必要があります。ふつうは赤ちゃんが生まれてから胎盤がはがれます。ところが、まだ赤ちゃんが中にいるのに、胎盤が先にはがれることがあります。これを常位胎盤早期剝離といいます。はがれたところから血が出て、子宮の壁と胎盤の間にたまる場合があります。外に出る血が少なくても危険です。赤ちゃんに届く酸素も少なくなり、お母さんのおなかが痛くなることがあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"胎盤が先にはがれる\"><title>胎盤が先にはがれる</title><defs><marker id=\"a-10-G-030\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">胎盤が先にはがれる</text><g transform=\"translate(125 193) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><g transform=\"translate(0 -65) scale(0.9)\"><ellipse cx=\"0\" cy=\"0\" rx=\"47\" ry=\"21\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-30 1 L0 0 L25 -10 M0 0 L15 10 M0 0 L0 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(0 5) scale(0.8)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><g transform=\"translate(375 193) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"0\" cy=\"-62\" rx=\"42\" ry=\"18\" fill=\"#aa4148\" stroke=\"#293d36\" stroke-width=\"3\"/><g transform=\"translate(0 -40) scale(0.84)\"><ellipse cx=\"0\" cy=\"0\" rx=\"47\" ry=\"21\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M-30 1 L0 0 L25 -10 M0 0 L15 10 M0 0 L0 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><g transform=\"translate(0 13) scale(0.75)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g></g><text x=\"125\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">壁についている</text><text x=\"375\" y=\"340\" font-size=\"22\" text-anchor=\"middle\">間に血がたまる</text></g></svg>",
+      "terms": [
+        {
+          "term": "常位胎盤早期剝離",
+          "reading": "じょういたいばんそうきはくり",
+          "meaning": "ふつうの位置の胎盤が赤ちゃんの出生前にはがれる病気"
+        },
+        {
+          "term": "胎盤後血腫",
+          "reading": "たいばんこうけっしゅ",
+          "meaning": "胎盤と子宮の壁の間に血がたまったもの"
+        },
+        {
+          "term": "胎児機能不全",
+          "reading": "たいじきのうふぜん",
+          "meaning": "赤ちゃんの酸素不足などが心配される状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-031",
+      "chapter": 10,
+      "topic": "胎盤早期剝離で起こる危険と治療",
+      "reference_pages": [
+        716,
+        717,
+        718
+      ],
+      "related_question_ids": [
+        "10-716-05",
+        "10-718-01"
+      ],
+      "body": "血液には、傷ができたときに血を固めて出血を止めるしくみがあります。胎盤が早くはがれると、このしくみが体の中で強く働きすぎることがあります。血を固めるための材料が使われすぎると、かえって出血が止まりにくくなります。これをDICといいます。また、胎盤がはがれると、赤ちゃんに酸素が届きにくくなります。血液の検査や赤ちゃんの心臓の動きを調べ、お母さんの体を守りながら、早くお産を終えることを考えます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"血を止める材料が減る\"><title>血を止める材料が減る</title><defs><marker id=\"a-10-G-031\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">血を止める材料が減る</text><path d=\"M45 125 H455 V205 H45Z\" fill=\"#e49a90\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M45 141 H455 V189 H45Z\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"73\" cy=\"165\" rx=\"9\" ry=\"6\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"103\" cy=\"165\" rx=\"9\" ry=\"6\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"135\" cy=\"165\" rx=\"9\" ry=\"6\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"164\" cy=\"165\" rx=\"9\" ry=\"6\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"333\" cy=\"165\" rx=\"9\" ry=\"6\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><ellipse cx=\"395\" cy=\"165\" rx=\"9\" ry=\"6\" fill=\"#e6bd62\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M218 142 L236 185 L249 142 L262 185 L277 142 M215 178 L280 151\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M150 238 L215 238\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-031)\"/><path d=\"M284 238 L350 238\" stroke=\"#293d36\" stroke-width=\"4\" fill=\"none\" marker-end=\"url(#a-10-G-031)\"/><text x=\"250\" y=\"105\" font-size=\"22\" text-anchor=\"middle\">血管の中で血が固まる</text><text x=\"250\" y=\"303\" font-size=\"24\" text-anchor=\"middle\">材料を使いすぎる</text><text x=\"250\" y=\"345\" font-size=\"22\" text-anchor=\"middle\">出血が止まりにくい</text></g></svg>",
+      "terms": [
+        {
+          "term": "DIC",
+          "reading": "でぃーあいしー",
+          "meaning": "血を固めるしくみが働きすぎ、出血などを起こす状態"
+        },
+        {
+          "term": "凝固因子",
+          "reading": "ぎょうこいんし",
+          "meaning": "血を固めるのに必要な血液中の物質"
+        },
+        {
+          "term": "フィブリノゲン",
+          "reading": "ふぃぶりのげん",
+          "meaning": "血を固める材料になるたんぱく質"
+        },
+        {
+          "term": "胎児心拍",
+          "reading": "たいじしんぱく",
+          "meaning": "赤ちゃんの心臓の動き"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-032",
+      "chapter": 10,
+      "topic": "過期妊娠",
+      "reference_pages": [
+        711,
+        718,
+        720
+      ],
+      "related_question_ids": [
+        "10-718-02",
+        "10-718-03"
+      ],
+      "body": "お産の予定日は、妊娠40週ごろを目安に決められています。予定日を少し過ぎても、すぐに病気というわけではありません。妊娠42週に入っても妊娠が続いている状態を過期妊娠といいます。長く妊娠が続くと、胎盤の働きが弱くなり、赤ちゃんに十分な酸素や栄養が届かなくなる場合があります。羊水が減ることもあります。赤ちゃんの心臓の動きや羊水の量などを確かめながら、お産の時期や方法を考えます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"予定日を過ぎたら\"><title>予定日を過ぎたら</title><defs><marker id=\"a-10-G-032\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">予定日を過ぎたら</text><path d=\"M55 280 H445\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M75 280 H323\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M323 280 H445\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M75 267 V293\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"75\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">37週</text><path d=\"M223 267 V293\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"223\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">40週</text><path d=\"M323 267 V293\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"323\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">42週</text><g transform=\"translate(223 149) scale(0.95)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(390 145) scale(0.8)\"><rect x=\"-65\" y=\"-47\" width=\"130\" height=\"90\" rx=\"9\" fill=\"#fffdf7\" stroke=\"#293d36\" stroke-width=\"4\"/><path d=\"M-49 0 H-20 L-9 -24 L5 23 L17 -7 L27 0 H49\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"223\" y=\"237\" font-size=\"22\" text-anchor=\"middle\">予定日</text><text x=\"390\" y=\"355\" font-size=\"22\" text-anchor=\"middle\">過期妊娠</text></g></svg>",
+      "terms": [
+        {
+          "term": "分娩予定日",
+          "reading": "ぶんべんよていび",
+          "meaning": "赤ちゃんが生まれる時期の目安の日"
+        },
+        {
+          "term": "過期妊娠",
+          "reading": "かきにんしん",
+          "meaning": "妊娠42週以降も妊娠が続くこと"
+        },
+        {
+          "term": "胎児心拍モニター",
+          "reading": "たいじしんぱくもにたー",
+          "meaning": "赤ちゃんの心臓の動きを続けて調べる機器"
+        },
+        {
+          "term": "分娩誘発",
+          "reading": "ぶんべんゆうはつ",
+          "meaning": "薬などでお産の陣痛を起こすこと"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-033",
+      "chapter": 10,
+      "topic": "早産と切迫早産",
+      "reference_pages": [
+        718,
+        719,
+        720
+      ],
+      "related_question_ids": [
+        "10-718-04",
+        "10-718-05",
+        "10-720-01"
+      ],
+      "body": "赤ちゃんは、おなかの中で肺などの働きを少しずつ育てています。妊娠22週から37週になる前に生まれることを早産といいます。まだ生まれる時期ではないのに、子宮が何度も縮んだり、出口が開き始めたりする状態を切迫早産といいます。子宮の縮みをおさえる薬や、出口を糸で支える手術が必要な場合もあります。ただし、感染などで妊娠を続ける方が危険なこともあります。その場合は早く生まれるようにすることがあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"生まれる時期が早い\"><title>生まれる時期が早い</title><defs><marker id=\"a-10-G-033\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">生まれる時期が早い</text><path d=\"M55 280 H445\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 280 H310\" fill=\"none\" stroke=\"#e49a90\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M310 280 H430\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"12\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M70 267 V293\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"70\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">22週</text><path d=\"M310 267 V293\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"310\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">37週</text><path d=\"M430 267 V293\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"430\" y=\"320\" font-size=\"20\" text-anchor=\"middle\">42週</text><g transform=\"translate(165 155) scale(0.85)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><g transform=\"translate(373 153) scale(1.3)\"><ellipse cx=\"0\" cy=\"-25\" rx=\"23\" ry=\"22\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"3\"/><path d=\"M9 -4 Q43 7 28 38 Q9 57 -23 34 Q-35 20 -9 6Z\" fill=\"#8cc7e5\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M8 5 Q-20 10 -5 23 M20 31 Q-2 41 -13 23\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><ellipse cx=\"-7\" cy=\"-25\" rx=\"2\" ry=\"2\" fill=\"#293d36\" stroke=\"#293d36\" stroke-width=\"1\"/></g><text x=\"170\" y=\"355\" font-size=\"22\" text-anchor=\"middle\">早産</text><text x=\"375\" y=\"355\" font-size=\"22\" text-anchor=\"middle\">正期産</text></g></svg>",
+      "terms": [
+        {
+          "term": "早産",
+          "reading": "そうざん",
+          "meaning": "妊娠22週0日から36週6日までの出産"
+        },
+        {
+          "term": "切迫早産",
+          "reading": "せっぱくそうざん",
+          "meaning": "早産になりかけている状態"
+        },
+        {
+          "term": "頸管縫縮術",
+          "reading": "けいかんほうしゅくじゅつ",
+          "meaning": "子宮の出口の近くを糸で支える手術"
+        },
+        {
+          "term": "子宮収縮抑制薬",
+          "reading": "しきゅうしゅうしゅくよくせいやく",
+          "meaning": "子宮が縮む働きをおさえる薬"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-034",
+      "chapter": 10,
+      "topic": "微弱陣痛",
+      "reference_pages": [
+        720,
+        721
+      ],
+      "related_question_ids": [
+        "10-720-02",
+        "10-720-03"
+      ],
+      "body": "お産のときには、子宮の筋肉が何度も縮んで、赤ちゃんを出口の方へ押します。縮む力が弱かったり、縮む時間が短かったり、間が長すぎたりすると、お産が進みにくくなります。これを微弱陣痛（びじゃくじんつう）といいます。最初から弱い場合と、途中で弱くなる場合があります。双子や羊水が多い妊娠では、子宮の筋肉がのびすぎて、うまく縮めないこともあります。陣痛の強さだけでなく、お産の進み方も調べます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"押す力の変化\"><title>押す力の変化</title><defs><marker id=\"a-10-G-034\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">押す力の変化</text><text x=\"250\" y=\"90\" font-size=\"22\" text-anchor=\"middle\">最初から弱い</text><path d=\"M65 180 C80.725 180 85.35 154 111.25 154 S141.77499999999998 180 157.5 180 C173.225 180 177.85 154 203.75 154 S234.27499999999998 180 250.0 180 C265.725 180 270.35 154 296.25 154 S326.775 180 342.5 180 C358.225 180 362.85 154 388.75 154 S419.275 180 435.0 180\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"250\" y=\"235\" font-size=\"22\" text-anchor=\"middle\">途中から弱くなる</text><path d=\"M65 345 C80.725 345 85.35 278 111.25 278 S141.77499999999998 345 157.5 345 C173.225 345 177.85 284 203.75 284 S234.27499999999998 345 250.0 345 C265.725 345 270.35 320 296.25 320 S326.775 345 342.5 345 C358.225 345 362.85 327 388.75 327 S419.275 345 435.0 345\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"5\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g></svg>",
+      "terms": [
+        {
+          "term": "陣痛",
+          "reading": "じんつう",
+          "meaning": "子宮の筋肉がくり返し縮むこと"
+        },
+        {
+          "term": "微弱陣痛",
+          "reading": "びじゃくじんつう",
+          "meaning": "赤ちゃんを押し出す子宮の縮みが弱い状態"
+        },
+        {
+          "term": "原発性微弱陣痛",
+          "reading": "げんぱつせいびじゃくじんつう",
+          "meaning": "最初から陣痛が弱い状態"
+        },
+        {
+          "term": "続発性微弱陣痛",
+          "reading": "ぞくはつせいびじゃくじんつう",
+          "meaning": "途中から陣痛が弱くなる状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-035",
+      "chapter": 10,
+      "topic": "遷延分娩と長引くお産",
+      "reference_pages": [
+        709,
+        711,
+        720,
+        721
+      ],
+      "related_question_ids": [
+        "10-720-04",
+        "10-720-05"
+      ],
+      "body": "お産では、赤ちゃんを押す力、赤ちゃんが通る道、赤ちゃんの大きさや向きが大切です。どれかに問題があると、お産が長引くことがあります。これを遷延分娩（せんえんぶんべん）といいます。子宮の出口がなかなか開かなかったり、赤ちゃんが下へ進まなかったりします。破水してから長い時間がたつと、細菌が入る危険も高まります。お母さんの疲れや赤ちゃんの酸素不足にも注意しながら、お産の進み方を見ていきます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"お産の進み方をみる\"><title>お産の進み方をみる</title><defs><marker id=\"a-10-G-035\" viewBox=\"0 0 10 10\" refX=\"9\" refY=\"5\" markerWidth=\"7\" markerHeight=\"7\" orient=\"auto\"><path d=\"M0 0L10 5L0 10Z\" fill=\"#293d36\"/></marker></defs><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#f6f8f3\"/><g fill=\"#293d36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"37\" font-size=\"24\" text-anchor=\"middle\">お産の進み方をみる</text><path d=\"M76 78 V315 H445\" fill=\"none\" stroke=\"#293d36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M85 301 Q153 290 206 235 T329 104\" fill=\"none\" stroke=\"#427c9c\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M85 301 Q160 293 245 269 T430 212\" fill=\"none\" stroke=\"#aa4148\" stroke-width=\"6\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><text x=\"47\" y=\"66\" font-size=\"20\" text-anchor=\"middle\">開き</text><text x=\"407\" y=\"351\" font-size=\"20\" text-anchor=\"middle\">時間</text><text x=\"330\" y=\"88\" font-size=\"22\" text-anchor=\"middle\">順調</text><text x=\"373\" y=\"191\" font-size=\"22\" text-anchor=\"middle\">長引く</text></g></svg>",
+      "terms": [
+        {
+          "term": "遷延分娩",
+          "reading": "せんえんぶんべん",
+          "meaning": "お産が長引いている状態"
+        },
+        {
+          "term": "娩出力",
+          "reading": "べんしゅつりょく",
+          "meaning": "赤ちゃんを外へ押し出す力"
+        },
+        {
+          "term": "分娩第1期",
+          "reading": "ぶんべんだいいっき",
+          "meaning": "陣痛開始から子宮口が全部開くまでの時期"
+        },
+        {
+          "term": "早期破水",
+          "reading": "そうきはすい",
+          "meaning": "お産の陣痛開始後、子宮口が全部開く前に起こる破水"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-036",
+      "chapter": 10,
+      "topic": "遷延分娩の第2期と赤ちゃんの見守り",
+      "reference_pages": [
+        722
+      ],
+      "related_question_ids": [
+        "10-722-01"
+      ],
+      "body": "お産がかなり進んだあとも赤ちゃんが出てこないときは、赤ちゃんが元気かどうかをしっかり見ます。とくに大切なのは、赤ちゃんの心臓の音です。苦しくなると心拍の出かたが変わることがあります。頭が下がってこない、向きがうまく変わらない、お母さんがとても疲れている、ということも手がかりになります。赤ちゃんが危ないときは、吸引分娩や帝王切開で早く出すことがあります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"赤ちゃんを守る見方\"><title>赤ちゃんを守る見方</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">赤ちゃんを守る見方</text><rect x=\"40\" y=\"80\" width=\"180\" height=\"260\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"130\" y=\"120\" font-size=\"20\" text-anchor=\"middle\">赤ちゃんを見る</text><text x=\"130\" y=\"160\" font-size=\"18\" text-anchor=\"middle\">心臓の音</text><text x=\"130\" y=\"195\" font-size=\"18\" text-anchor=\"middle\">頭の下がり方</text><text x=\"130\" y=\"230\" font-size=\"18\" text-anchor=\"middle\">向きの変化</text><text x=\"130\" y=\"265\" font-size=\"18\" text-anchor=\"middle\">元気さ</text><g transform=\"translate(330 185) scale(1.05)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M265 265 q20 25 45 0 q20 -25 45 0\" fill=\"none\" stroke=\"#D45B63\" stroke-width=\"5\"/><text x=\"332\" y=\"330\" font-size=\"20\" text-anchor=\"middle\">苦しそうなら早く出す</text></g></svg>",
+      "terms": [
+        {
+          "term": "遷延分娩",
+          "reading": "せんえんぶんべん",
+          "meaning": "お産が長びくこと"
+        },
+        {
+          "term": "胎児心拍",
+          "reading": "たいじしんぱく",
+          "meaning": "おなかの中の赤ちゃんの心臓の音"
+        },
+        {
+          "term": "吸引分娩",
+          "reading": "きゅういんぶんべん",
+          "meaning": "器具で頭を助けて赤ちゃんを出す方法"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-037",
+      "chapter": 10,
+      "topic": "会陰裂傷の深さと治療",
+      "reference_pages": [
+        722
+      ],
+      "related_question_ids": [
+        "10-722-02",
+        "10-722-03"
+      ],
+      "body": "会陰は、赤ちゃんが出る出口のまわりの部分です。ここはお産のときに大きく広がりますが、強く引きのばされるとさけることがあります。浅い傷なら皮ふや粘膜だけですが、深くなると筋肉、さらにおしりのしまりを作る筋肉や腸の近くまで広がります。深い裂傷ほど、ていねいな縫い合わせと、その後の痛みや排便の管理が大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"会陰裂傷の深さ\"><title>会陰裂傷の深さ</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">会陰裂傷の深さ</text><rect x=\"25\" y=\"85\" width=\"105\" height=\"245\" rx=\"16\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><rect x=\"145\" y=\"85\" width=\"105\" height=\"245\" rx=\"16\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><rect x=\"265\" y=\"85\" width=\"105\" height=\"245\" rx=\"16\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><rect x=\"385\" y=\"85\" width=\"90\" height=\"245\" rx=\"16\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"77\" y=\"118\" font-size=\"20\" text-anchor=\"middle\">Ⅰ度</text><ellipse cx=\"77\" cy=\"200\" rx=\"24\" ry=\"70\" fill=\"#F7D6CF\" stroke=\"#293D36\" stroke-width=\"3\"/><line x1=\"77\" y1=\"238\" x2=\"77\" y2=\"250\" stroke=\"#8BC17C\" stroke-width=\"8\"/><text x=\"197\" y=\"118\" font-size=\"20\" text-anchor=\"middle\">Ⅱ度</text><ellipse cx=\"197\" cy=\"200\" rx=\"24\" ry=\"70\" fill=\"#F7D6CF\" stroke=\"#293D36\" stroke-width=\"3\"/><line x1=\"197\" y1=\"238\" x2=\"197\" y2=\"262\" stroke=\"#E6BD62\" stroke-width=\"8\"/><text x=\"317\" y=\"118\" font-size=\"20\" text-anchor=\"middle\">Ⅲ度</text><ellipse cx=\"317\" cy=\"200\" rx=\"24\" ry=\"70\" fill=\"#F7D6CF\" stroke=\"#293D36\" stroke-width=\"3\"/><line x1=\"317\" y1=\"238\" x2=\"317\" y2=\"276\" stroke=\"#F2B166\" stroke-width=\"8\"/><text x=\"430\" y=\"118\" font-size=\"20\" text-anchor=\"middle\">Ⅳ度</text><ellipse cx=\"430\" cy=\"200\" rx=\"24\" ry=\"70\" fill=\"#F7D6CF\" stroke=\"#293D36\" stroke-width=\"3\"/><line x1=\"430\" y1=\"238\" x2=\"430\" y2=\"290\" stroke=\"#D45B63\" stroke-width=\"8\"/><text x=\"250\" y=\"360\" font-size=\"20\" text-anchor=\"middle\">深いほど傷が広い</text></g></svg>",
+      "terms": [
+        {
+          "term": "会陰",
+          "reading": "えいん",
+          "meaning": "赤ちゃんが出る出口のまわり"
+        },
+        {
+          "term": "会陰裂傷",
+          "reading": "えいんれっしょう",
+          "meaning": "お産のときに出口のまわりがさけること"
+        },
+        {
+          "term": "括約筋",
+          "reading": "かつやくきん",
+          "meaning": "しめる働きをする筋肉"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-038",
+      "chapter": 10,
+      "topic": "子宮破裂",
+      "reference_pages": [
+        723
+      ],
+      "related_question_ids": [
+        "10-722-04"
+      ],
+      "body": "子宮は、赤ちゃんを育てるための大きな袋のような臓器です。その壁がさけてしまうのが子宮破裂です。前の帝王切開のきずあとなどが弱い場所になることがあります。起こると急な強い腹痛、出血、赤ちゃんの心臓の音の異常が出ます。お母さんも赤ちゃんも危険なので、急いでおなかを開いて手術することが必要になります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"子宮のかべがさける\"><title>子宮のかべがさける</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">子宮のかべがさける</text><g transform=\"translate(150 210) scale(0.9)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#FFFDF7\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"122\" rx=\"34\" ry=\"12\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"3\"/></g><path d=\"M125 190 L175 245\" stroke=\"#D45B63\" stroke-width=\"10\"/><rect x=\"275\" y=\"90\" width=\"170\" height=\"210\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"360\" y=\"130\" font-size=\"20\" text-anchor=\"middle\">急に起こること</text><text x=\"360\" y=\"170\" font-size=\"18\" text-anchor=\"middle\">強い腹痛</text><text x=\"360\" y=\"205\" font-size=\"18\" text-anchor=\"middle\">出血</text><text x=\"360\" y=\"240\" font-size=\"18\" text-anchor=\"middle\">赤ちゃんが苦しい</text><text x=\"360\" y=\"285\" font-size=\"18\" text-anchor=\"middle\">急いで手術</text></g></svg>",
+      "terms": [
+        {
+          "term": "子宮破裂",
+          "reading": "しきゅうはれつ",
+          "meaning": "子宮の壁がさけること"
+        },
+        {
+          "term": "帝王切開瘢痕",
+          "reading": "ていおうせっかいはんこん",
+          "meaning": "前の帝王切開のきずあと"
+        },
+        {
+          "term": "緊急手術",
+          "reading": "きんきゅうしゅじゅつ",
+          "meaning": "急いで行う手術"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-039",
+      "chapter": 10,
+      "topic": "産後の大出血の原因",
+      "reference_pages": [
+        723,
+        724
+      ],
+      "related_question_ids": [
+        "10-722-05",
+        "10-724-01",
+        "10-724-02"
+      ],
+      "body": "お産のあとに血がたくさん出るときは、どこから出ているかを考えます。子宮がふにゃっとゆるんで血が止まりにくいのが弛緩出血です。反対に、子宮はかたくなっているのに出口や子宮のくびがさけて血が出ることもあります。原因によって治療は変わります。子宮をもんだり薬で縮めたりするのか、さけた場所を見つけて縫うのかを見分けることが大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"血が止まらない理由\"><title>血が止まらない理由</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">血が止まらない理由</text><rect x=\"35\" y=\"95\" width=\"180\" height=\"230\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(125 200) scale(0.55)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#FFFDF7\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"122\" rx=\"34\" ry=\"12\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"3\"/></g><text x=\"125\" y=\"120\" font-size=\"20\" text-anchor=\"middle\">子宮がゆるい</text><text x=\"125\" y=\"315\" font-size=\"18\" text-anchor=\"middle\">弛緩出血</text><rect x=\"285\" y=\"95\" width=\"180\" height=\"230\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(375 200) scale(0.55)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#FFFDF7\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"122\" rx=\"34\" ry=\"12\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"3\"/></g><path d=\"M375 235 L375 285\" stroke=\"#D45B63\" stroke-width=\"8\"/><text x=\"375\" y=\"120\" font-size=\"20\" text-anchor=\"middle\">出口がさける</text><text x=\"375\" y=\"315\" font-size=\"18\" text-anchor=\"middle\">頸管裂傷など</text></g></svg>",
+      "terms": [
+        {
+          "term": "弛緩出血",
+          "reading": "しかんしゅっけつ",
+          "meaning": "子宮がゆるんで血が止まりにくいこと"
+        },
+        {
+          "term": "頸管裂傷",
+          "reading": "けいかんれっしょう",
+          "meaning": "子宮の入り口の近くがさけること"
+        },
+        {
+          "term": "子宮収縮薬",
+          "reading": "しきゅうしゅうしゅくやく",
+          "meaning": "子宮を縮める薬"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-040",
+      "chapter": 10,
+      "topic": "お産の4つの時期",
+      "reference_pages": [
+        724
+      ],
+      "related_question_ids": [
+        "10-724-03"
+      ],
+      "body": "お産は大きく四つの時期に分かれます。はじめは子宮の出口が開いていく時期です。次に赤ちゃんが出てきます。そのあと胎盤が出てきて、最後は出血や子宮のもどり方をしばらく見守ります。お産が終わったように見えても、すぐの時間は出血や血圧の変化が起こることがあります。だから赤ちゃんが生まれたあとも大切な観察が続きます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"お産の流れ\"><title>お産の流れ</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">お産の流れ</text><circle cx=\"80\" cy=\"190\" r=\"46\" fill=\"white\" stroke=\"#8BC17C\" stroke-width=\"8\"/><text x=\"80\" y=\"178\" font-size=\"26\" text-anchor=\"middle\">1</text><text x=\"80\" y=\"220\" font-size=\"17\" text-anchor=\"middle\">出口が開く</text><circle cx=\"190\" cy=\"190\" r=\"46\" fill=\"white\" stroke=\"#F2B166\" stroke-width=\"8\"/><text x=\"190\" y=\"178\" font-size=\"26\" text-anchor=\"middle\">2</text><text x=\"190\" y=\"220\" font-size=\"17\" text-anchor=\"middle\">赤ちゃんが出る</text><circle cx=\"300\" cy=\"190\" r=\"46\" fill=\"white\" stroke=\"#8CC7E5\" stroke-width=\"8\"/><text x=\"300\" y=\"178\" font-size=\"26\" text-anchor=\"middle\">3</text><text x=\"300\" y=\"220\" font-size=\"17\" text-anchor=\"middle\">胎盤が出る</text><circle cx=\"410\" cy=\"190\" r=\"46\" fill=\"white\" stroke=\"#8F79C9\" stroke-width=\"8\"/><text x=\"410\" y=\"178\" font-size=\"26\" text-anchor=\"middle\">4</text><text x=\"410\" y=\"220\" font-size=\"17\" text-anchor=\"middle\">からだを見守る</text><line x1=\"126\" y1=\"190\" x2=\"144\" y2=\"190\" stroke=\"#293D36\" stroke-width=\"4\"/><line x1=\"236\" y1=\"190\" x2=\"254\" y2=\"190\" stroke=\"#293D36\" stroke-width=\"4\"/><line x1=\"346\" y1=\"190\" x2=\"364\" y2=\"190\" stroke=\"#293D36\" stroke-width=\"4\"/></g></svg>",
+      "terms": [
+        {
+          "term": "第1期",
+          "reading": "だいいっき",
+          "meaning": "子宮の出口が開いていく時期"
+        },
+        {
+          "term": "第2期",
+          "reading": "だいにき",
+          "meaning": "赤ちゃんが出てくる時期"
+        },
+        {
+          "term": "後産期",
+          "reading": "こうさんき",
+          "meaning": "胎盤が出る時期"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-041",
+      "chapter": 10,
+      "topic": "産褥熱",
+      "reference_pages": [
+        725,
+        726
+      ],
+      "related_question_ids": [
+        "10-724-04",
+        "10-724-05",
+        "10-726-01"
+      ],
+      "body": "産褥は、赤ちゃんを産んだあとの回復の時期です。このとき子宮の中や、会陰の傷などにばい菌が入って炎症を起こすことがあります。これが産褥熱です。高い熱、下腹部の痛み、においの強い悪露などが手がかりです。胎盤がはがれた面は大きな傷に近いので、清潔と早めの治療が大切です。治療では抗菌薬を使い、たまった膿などがあれば出します。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"産後の感染\"><title>産後の感染</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">産後の感染</text><g transform=\"translate(135 205) scale(0.72)\"><path d=\"M-82 -85 Q0 -115 82 -85 Q106 -38 66 34 Q40 73 17 78 L17 113 L-17 113 L-17 78 Q-40 73 -66 34 Q-106 -38 -82 -85Z\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M-64 -70 Q0 -90 64 -70 Q80 -30 45 30 Q20 54 0 65 Q-20 54 -45 30 Q-80 -30 -64 -70Z\" fill=\"#FFFDF7\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M0 65 L0 112\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\"/><ellipse cx=\"0\" cy=\"122\" rx=\"34\" ry=\"12\" fill=\"#E49A90\" stroke=\"#293D36\" stroke-width=\"3\"/></g><path d=\"M118 156 q16 -18 32 0\" fill=\"none\" stroke=\"#D45B63\" stroke-width=\"6\"/><path d=\"M320 120 q18 -22 36 0 q18 22 36 0\" fill=\"none\" stroke=\"#D45B63\" stroke-width=\"6\"/><rect x=\"260\" y=\"95\" width=\"190\" height=\"220\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"355\" y=\"132\" font-size=\"20\" text-anchor=\"middle\">こんな時に考える</text><text x=\"355\" y=\"170\" font-size=\"18\" text-anchor=\"middle\">熱が高い</text><text x=\"355\" y=\"205\" font-size=\"18\" text-anchor=\"middle\">おなかが痛い</text><text x=\"355\" y=\"240\" font-size=\"18\" text-anchor=\"middle\">悪露がくさい</text><text x=\"355\" y=\"285\" font-size=\"18\" text-anchor=\"middle\">抗菌薬で治療</text></g></svg>",
+      "terms": [
+        {
+          "term": "産褥",
+          "reading": "さんじょく",
+          "meaning": "赤ちゃんを産んだあとの回復の時期"
+        },
+        {
+          "term": "産褥熱",
+          "reading": "さんじょくねつ",
+          "meaning": "産後の感染による発熱"
+        },
+        {
+          "term": "悪露",
+          "reading": "おろ",
+          "meaning": "産後に子宮から出る血や分泌物"
+        },
+        {
+          "term": "抗菌薬",
+          "reading": "こうきんやく",
+          "meaning": "ばい菌をおさえる薬"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-042",
+      "chapter": 10,
+      "topic": "羊水塞栓症",
+      "reference_pages": [
+        726
+      ],
+      "related_question_ids": [
+        "10-726-02",
+        "10-726-03"
+      ],
+      "body": "羊水は、赤ちゃんを包んでいる水です。まれに、お産の前後にこの羊水の成分が急にお母さんの血の流れに入り、体が強く反応することがあります。これが羊水塞栓症です。息がしにくい、血圧が下がる、意識が悪くなる、血が止まりにくい、などの急な変化が出ます。とても重い病気なので、呼吸と血のめぐりを急いで助けながら治療します。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"急な全身の変化\"><title>急な全身の変化</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">急な全身の変化</text><ellipse cx=\"125\" cy=\"195\" rx=\"66\" ry=\"86\" fill=\"#FFFDF7\" stroke=\"#8CC7E5\" stroke-width=\"8\"/><g transform=\"translate(125 210) scale(0.9)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M195 196 L262 196\" stroke=\"#293D36\" stroke-width=\"4\"/><polygon points=\"262,196 248,188 248,204\" fill=\"#293D36\"/><rect x=\"285\" y=\"95\" width=\"165\" height=\"230\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"368\" y=\"135\" font-size=\"19\" text-anchor=\"middle\">急に起こる</text><text x=\"368\" y=\"175\" font-size=\"18\" text-anchor=\"middle\">息が苦しい</text><text x=\"368\" y=\"210\" font-size=\"18\" text-anchor=\"middle\">血圧が下がる</text><text x=\"368\" y=\"245\" font-size=\"18\" text-anchor=\"middle\">出血しやすい</text><text x=\"368\" y=\"285\" font-size=\"18\" text-anchor=\"middle\">急いで全身管理</text></g></svg>",
+      "terms": [
+        {
+          "term": "羊水",
+          "reading": "ようすい",
+          "meaning": "赤ちゃんを包む水"
+        },
+        {
+          "term": "塞栓",
+          "reading": "そくせん",
+          "meaning": "流れの中につまること"
+        },
+        {
+          "term": "血圧",
+          "reading": "けつあつ",
+          "meaning": "血液が流れる強さ"
+        },
+        {
+          "term": "DIC",
+          "reading": "でぃーあいしー",
+          "meaning": "血が止まりにくくなる重い状態"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-043",
+      "chapter": 10,
+      "topic": "低出生体重児と発育評価",
+      "reference_pages": [
+        727
+      ],
+      "related_question_ids": [
+        "10-726-04",
+        "10-726-05"
+      ],
+      "body": "生まれた赤ちゃんは、体重だけでなく、何週で生まれたかも大切です。小さく生まれた赤ちゃんでも、早く生まれたために小さい場合と、おなかの中で育ちにくかった場合があります。そこで、体重と在胎週数を合わせて見ます。2500グラム未満を低出生体重児と呼び、さらに小さい赤ちゃんでは呼吸や体温、栄養の助けが必要になりやすくなります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"小さく生まれた赤ちゃん\"><title>小さく生まれた赤ちゃん</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">小さく生まれた赤ちゃん</text><rect x=\"45\" y=\"100\" width=\"120\" height=\"210\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(105 205) scale(0.65)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"105\" y=\"295\" font-size=\"18\" text-anchor=\"middle\">2500g未満</text><rect x=\"190\" y=\"100\" width=\"120\" height=\"210\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(250 215) scale(0.55)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"250\" y=\"295\" font-size=\"18\" text-anchor=\"middle\">1500g未満</text><rect x=\"335\" y=\"100\" width=\"120\" height=\"210\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(395 225) scale(0.45)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"395\" y=\"295\" font-size=\"18\" text-anchor=\"middle\">1000g未満</text></g></svg>",
+      "terms": [
+        {
+          "term": "低出生体重児",
+          "reading": "ていしゅっしょうたいじゅうじ",
+          "meaning": "2500グラム未満で生まれた赤ちゃん"
+        },
+        {
+          "term": "在胎週数",
+          "reading": "ざいたいしゅうすう",
+          "meaning": "おなかの中にいた週数"
+        },
+        {
+          "term": "SGA",
+          "reading": "えすじーえー",
+          "meaning": "週数にくらべて小さめの赤ちゃん"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-044",
+      "chapter": 10,
+      "topic": "新生児仮死とアプガー・スコア",
+      "reference_pages": [
+        728
+      ],
+      "related_question_ids": [
+        "10-728-01",
+        "10-728-02"
+      ],
+      "body": "生まれたばかりの赤ちゃんが元気かどうかは、すぐに見分ける必要があります。そのために使うのがアプガー・スコアです。心臓の音、呼吸、手足の動き、刺激への反応、皮ふの色の五つを見て点をつけます。合計が高いほど元気と考えます。点が低いときは、息を助けるなどの処置を急いで行います。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"生まれてすぐの元気さ\"><title>生まれてすぐの元気さ</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">生まれてすぐの元気さ</text><g transform=\"translate(130 210) scale(1.0)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><rect x=\"270\" y=\"90\" width=\"180\" height=\"240\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"360\" y=\"125\" font-size=\"20\" text-anchor=\"middle\">5つを見る</text><text x=\"360\" y=\"160\" font-size=\"17\" text-anchor=\"middle\">心臓の音</text><text x=\"360\" y=\"190\" font-size=\"17\" text-anchor=\"middle\">呼吸</text><text x=\"360\" y=\"220\" font-size=\"17\" text-anchor=\"middle\">手足の動き</text><text x=\"360\" y=\"250\" font-size=\"17\" text-anchor=\"middle\">反応</text><text x=\"360\" y=\"280\" font-size=\"17\" text-anchor=\"middle\">皮ふの色</text></g></svg>",
+      "terms": [
+        {
+          "term": "新生児仮死",
+          "reading": "しんせいじかし",
+          "meaning": "生まれた赤ちゃんの元気が弱い状態"
+        },
+        {
+          "term": "アプガー・スコア",
+          "reading": "あぷがー・すこあ",
+          "meaning": "赤ちゃんの元気さを点でみる方法"
+        },
+        {
+          "term": "蘇生",
+          "reading": "そせい",
+          "meaning": "弱っている呼吸や心拍を助けること"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-045",
+      "chapter": 10,
+      "topic": "新生児呼吸窮迫症候群",
+      "reference_pages": [
+        729
+      ],
+      "related_question_ids": [
+        "10-728-03",
+        "10-728-04"
+      ],
+      "body": "肺は小さなふくろがたくさん集まってできています。このふくろがつぶれないようにするのが、サーファクタントというものです。早く生まれた赤ちゃんでは、これが少なくて肺がうまく広がらないことがあります。これが新生児呼吸窮迫症候群です。息が速い、うなるような呼吸、胸がへこむ呼吸などが見られます。呼吸を助け、必要ならサーファクタントを補います。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"赤ちゃんの肺が広がりにくい\"><title>赤ちゃんの肺が広がりにくい</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">赤ちゃんの肺が広がりにくい</text><path d=\"M110 225 C80 175 80 110 125 95 C170 110 170 175 140 225\" fill=\"#F7D7CF\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M210 225 C180 175 180 110 225 95 C270 110 270 175 240 225\" fill=\"#F7D7CF\" stroke=\"#293D36\" stroke-width=\"4\"/><rect x=\"155\" y=\"95\" width=\"20\" height=\"135\" fill=\"#F7D7CF\" stroke=\"#293D36\" stroke-width=\"4\"/><text x=\"175\" y=\"275\" font-size=\"19\" text-anchor=\"middle\">肺が広がりにくい</text><rect x=\"315\" y=\"95\" width=\"135\" height=\"210\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"382\" y=\"135\" font-size=\"19\" text-anchor=\"middle\">みられること</text><text x=\"382\" y=\"175\" font-size=\"17\" text-anchor=\"middle\">息が速い</text><text x=\"382\" y=\"210\" font-size=\"17\" text-anchor=\"middle\">うなる呼吸</text><text x=\"382\" y=\"245\" font-size=\"17\" text-anchor=\"middle\">胸がへこむ</text></g></svg>",
+      "terms": [
+        {
+          "term": "肺",
+          "reading": "はい",
+          "meaning": "空気を取りこむ臓器"
+        },
+        {
+          "term": "サーファクタント",
+          "reading": "さーふぁくたんと",
+          "meaning": "肺のふくろがつぶれにくくするもの"
+        },
+        {
+          "term": "呼吸窮迫",
+          "reading": "こきゅうきゅうはく",
+          "meaning": "息をするのがとても苦しいこと"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-046",
+      "chapter": 10,
+      "topic": "新生児一過性多呼吸",
+      "reference_pages": [
+        729
+      ],
+      "related_question_ids": [
+        "10-728-05"
+      ],
+      "body": "新生児一過性多呼吸は、生まれたあとに肺の中の水がぬけるのに少し時間がかかるため、赤ちゃんの呼吸が速くなる状態です。帝王切開で生まれた赤ちゃんで起こりやすいとされています。息は速いですが、多くは数日でよくなります。呼吸窮迫症候群より軽いことが多いですが、最初は見分けにくいので、呼吸のようすや酸素の状態をよく見守ります。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"息が速い赤ちゃん\"><title>息が速い赤ちゃん</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">息が速い赤ちゃん</text><g transform=\"translate(145 210) scale(0.95)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><path d=\"M200 205 q25 -30 50 0 q25 30 50 0\" fill=\"none\" stroke=\"#8CC7E5\" stroke-width=\"8\"/><text x=\"350\" y=\"145\" font-size=\"20\" text-anchor=\"middle\">肺の水が少し残る</text><text x=\"350\" y=\"185\" font-size=\"18\" text-anchor=\"middle\">息が速い</text><text x=\"350\" y=\"220\" font-size=\"18\" text-anchor=\"middle\">多くは数日で改善</text><text x=\"350\" y=\"255\" font-size=\"18\" text-anchor=\"middle\">よく見守る</text></g></svg>",
+      "terms": [
+        {
+          "term": "一過性",
+          "reading": "いっかせい",
+          "meaning": "しばらくするとよくなること"
+        },
+        {
+          "term": "多呼吸",
+          "reading": "たこきゅう",
+          "meaning": "呼吸の回数が多いこと"
+        },
+        {
+          "term": "帝王切開",
+          "reading": "ていおうせっかい",
+          "meaning": "おなかを切って赤ちゃんを出す方法"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-047",
+      "chapter": 10,
+      "topic": "Rh不適合のしくみ",
+      "reference_pages": [
+        730
+      ],
+      "related_question_ids": [
+        "10-730-01"
+      ],
+      "body": "血液には、A型やB型だけでなく、Rhというちがいもあります。Rhがないお母さんと、Rhがある赤ちゃんの組み合わせでは、赤ちゃんの血が少しお母さんの体に入ることがあります。すると、お母さんの体が赤ちゃんの赤血球を敵と覚えてしまい、次の妊娠でその抗体が胎盤を通って赤ちゃんの赤血球をこわすことがあります。これがRh不適合の基本のしくみです。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"Rh不適合のはじまり\"><title>Rh不適合のはじまり</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">Rh不適合のはじまり</text><rect x=\"45\" y=\"105\" width=\"125\" height=\"190\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"108\" y=\"145\" font-size=\"19\" text-anchor=\"middle\">Rh−の母</text><text x=\"108\" y=\"185\" font-size=\"18\" text-anchor=\"middle\">赤ちゃんの血が入る</text><rect x=\"190\" y=\"105\" width=\"125\" height=\"190\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"252\" y=\"145\" font-size=\"19\" text-anchor=\"middle\">抗体ができる</text><rect x=\"335\" y=\"105\" width=\"125\" height=\"190\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"398\" y=\"145\" font-size=\"19\" text-anchor=\"middle\">次の赤ちゃんへ</text><text x=\"398\" y=\"185\" font-size=\"18\" text-anchor=\"middle\">赤血球をこわす</text><line x1=\"170\" y1=\"200\" x2=\"190\" y2=\"200\" stroke=\"#293D36\" stroke-width=\"4\"/><line x1=\"315\" y1=\"200\" x2=\"335\" y2=\"200\" stroke=\"#293D36\" stroke-width=\"4\"/></g></svg>",
+      "terms": [
+        {
+          "term": "Rh血液型",
+          "reading": "あーるえいちけつえきがた",
+          "meaning": "血液の型の一つ"
+        },
+        {
+          "term": "抗体",
+          "reading": "こうたい",
+          "meaning": "体が相手を攻撃するときに作るもの"
+        },
+        {
+          "term": "赤血球",
+          "reading": "せっけっきゅう",
+          "meaning": "血の中で酸素を運ぶ細胞"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-048",
+      "chapter": 10,
+      "topic": "新生児溶血性疾患",
+      "reference_pages": [
+        731
+      ],
+      "related_question_ids": [
+        "10-730-02",
+        "10-730-03"
+      ],
+      "body": "Rh不適合で赤ちゃんの赤血球がこわれると、貧血になったり、黄疸が強く出たりします。ひどいと体に水がたまる胎児水腫になることもあります。調べるときは、血液型やクームス試験、ビリルビンの値などを見ます。治療では、光線を当てたり、血液を入れかえたりして、赤血球がこわれて出るものの害をへらします。次の妊娠を守るため、予防の注射も大切です。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"赤血球がこわれると\"><title>赤血球がこわれると</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">赤血球がこわれると</text><rect x=\"35\" y=\"90\" width=\"125\" height=\"225\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(98 210) scale(0.58)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"98\" y=\"305\" font-size=\"17\" text-anchor=\"middle\">黄疸</text><rect x=\"188\" y=\"90\" width=\"125\" height=\"225\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><g transform=\"translate(250 210) scale(0.58)\"><circle cx=\"0\" cy=\"-24\" r=\"18\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\"/><path d=\"M10 -2 Q45 10 30 43 Q10 62 -25 38 Q-38 24 -10 7Z\" fill=\"#8CC7E5\" stroke=\"#293D36\" stroke-width=\"4\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/><path d=\"M10 6 Q-20 12 -4 25 M22 34 Q-2 45 -14 24\" fill=\"none\" stroke=\"#293D36\" stroke-width=\"3\" stroke-linecap=\"round\" stroke-linejoin=\"round\"/></g><text x=\"250\" y=\"305\" font-size=\"17\" text-anchor=\"middle\">貧血</text><rect x=\"340\" y=\"90\" width=\"125\" height=\"225\" rx=\"18\" fill=\"white\" stroke=\"#293D36\" stroke-width=\"3\"/><text x=\"402\" y=\"135\" font-size=\"18\" text-anchor=\"middle\">治療</text><text x=\"402\" y=\"175\" font-size=\"16\" text-anchor=\"middle\">光を当てる</text><text x=\"402\" y=\"210\" font-size=\"16\" text-anchor=\"middle\">血液を入れかえる</text><text x=\"402\" y=\"245\" font-size=\"16\" text-anchor=\"middle\">予防の注射</text></g></svg>",
+      "terms": [
+        {
+          "term": "溶血",
+          "reading": "ようけつ",
+          "meaning": "赤血球がこわれること"
+        },
+        {
+          "term": "黄疸",
+          "reading": "おうだん",
+          "meaning": "皮ふや白目が黄色くなること"
+        },
+        {
+          "term": "クームス試験",
+          "reading": "くーむすしけん",
+          "meaning": "赤血球に抗体がついているか見る検査"
+        },
+        {
+          "term": "交換輸血",
+          "reading": "こうかんゆけつ",
+          "meaning": "赤ちゃんの血液を入れかえる治療"
+        }
+      ]
+    },
+    {
+      "guide_id": "10-G-049",
+      "chapter": 10,
+      "topic": "新生児黄疸と核黄疸",
+      "reference_pages": [
+        732
+      ],
+      "related_question_ids": [
+        "10-730-04",
+        "10-730-05"
+      ],
+      "body": "赤ちゃんの体では、古くなった赤血球がこわれるとビリルビンという黄色いものができます。生まれたばかりの赤ちゃんはこれを処理する力がまだ弱く、黄疸が出やすいです。多くはしぜんに軽くおさまりますが、強くなりすぎると脳に悪い影響を与えることがあります。これが核黄疸です。早く出る黄疸や長く続く黄疸では、病気がないか注意して調べます。",
+      "svg": "<svg xmlns=\"http://www.w3.org/2000/svg\" viewBox=\"0 0 500 400\" width=\"500\" height=\"400\" role=\"img\" aria-label=\"黄疸が強すぎると危ない\"><title>黄疸が強すぎると危ない</title><rect width=\"500\" height=\"400\" rx=\"18\" fill=\"#F6F8F3\"/><g fill=\"#293D36\" font-family=\"Meiryo, Yu Gothic, Noto Sans CJK JP, sans-serif\" font-weight=\"700\"><text x=\"250\" y=\"36\" font-size=\"24\" text-anchor=\"middle\">黄疸が強すぎると危ない</text><circle cx=\"115\" cy=\"185\" r=\"56\" fill=\"#F8E4A5\" stroke=\"#293D36\" stroke-width=\"4\"/><text x=\"115\" y=\"190\" font-size=\"18\" text-anchor=\"middle\">黄色くなる</text><path d=\"M180 185 L245 185\" stroke=\"#293D36\" stroke-width=\"4\"/><polygon points=\"245,185 231,177 231,193\" fill=\"#293D36\"/><circle cx=\"345\" cy=\"185\" r=\"56\" fill=\"#F8E4A5\" stroke=\"#D45B63\" stroke-width=\"8\"/><text x=\"345\" y=\"175\" font-size=\"18\" text-anchor=\"middle\">強すぎると</text><text x=\"345\" y=\"205\" font-size=\"18\" text-anchor=\"middle\">脳に害</text><text x=\"250\" y=\"325\" font-size=\"20\" text-anchor=\"middle\">ふつうの黄疸と重い黄疸を見分ける</text></g></svg>",
+      "terms": [
+        {
+          "term": "ビリルビン",
+          "reading": "びりるびん",
+          "meaning": "赤血球がこわれてできる黄色いもの"
+        },
+        {
+          "term": "核黄疸",
+          "reading": "かくおうだん",
+          "meaning": "黄疸が強くて脳に悪い影響が出ること"
+        },
+        {
+          "term": "病的黄疸",
+          "reading": "びょうてきおうだん",
+          "meaning": "病気が関係して強く出る黄疸"
+        }
+      ]
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest",
+    "chapter": "C10",
+    "stage": "G",
+    "version": "V001",
+    "status": "draft_complete",
+    "source_question_version": "MJQuest_C10_B_p690-732_105_V004",
+    "schema_status": "provisional",
+    "question_count": 105,
+    "guide_count": 49,
+    "printed_page_range": "690-732"
+  }
+}

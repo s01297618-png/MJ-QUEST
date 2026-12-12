@@ -1,0 +1,3421 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 10,
+  "stage": "D",
+  "status": "pending_HQ_review",
+  "comments": [
+    {
+      "article_id": "C10-ICD-001",
+      "question_id": "10-692-03",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "異所性妊娠（着床部位）",
+      "reference_pages": [
+        692,
+        693
+      ],
+      "title": "異所性妊娠は着床した部位で分類する",
+      "code_pairs": [
+        {
+          "condition": "腹腔妊娠",
+          "icd10": "O00.0",
+          "icd11": "JA01.0"
+        },
+        {
+          "condition": "卵管妊娠",
+          "icd10": "O00.1",
+          "icd11": "JA01.1"
+        },
+        {
+          "condition": "卵巣妊娠",
+          "icd10": "O00.2",
+          "icd11": "JA01.2"
+        }
+      ],
+      "comment": "異所性妊娠は子宮腔以外に着床した妊娠である。どちらの版でも着床部位によって分類するため、手術記録や確定診断から部位を確認することが大切である。",
+      "character_count": 71,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-002",
+      "question_id": "10-696-02",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "頸管妊娠",
+      "reference_pages": [
+        692,
+        696,
+        697
+      ],
+      "title": "頸管妊娠には専用の番号があるのか",
+      "code_pairs": [
+        {
+          "condition": "その他の異所性妊娠（頸管妊娠を含む）",
+          "icd10": "O00.8",
+          "icd11": "JA01.Y"
+        },
+        {
+          "condition": "部位が不明の異所性妊娠",
+          "icd10": "O00.9",
+          "icd11": "JA01.Z"
+        }
+      ],
+      "comment": "頸管妊娠はICD-10ではその他の子宮外妊娠に含まれる。ICD-11の基本分類でも、部位が明示されたその他の異所性妊娠と部位不明は区別される。部位の記載が重要である。",
+      "character_count": 83,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-003",
+      "question_id": "10-696-03",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "胞状奇胎（病理・分類）",
+      "reference_pages": [
+        697,
+        698
+      ],
+      "title": "胞状奇胎は全胞状と部分胞状に分かれる",
+      "code_pairs": [
+        {
+          "condition": "全胞状奇胎",
+          "icd10": "O01.0",
+          "icd11": "JA02.0"
+        },
+        {
+          "condition": "部分胞状奇胎",
+          "icd10": "O01.1",
+          "icd11": "JA02.1"
+        }
+      ],
+      "comment": "胞状奇胎は胎盤になる組織の異常であり、全胞状と部分胞状で分類番号が異なる。手術後の病理診断で病型が判明したら、医師の最終診断を確認して病名を整理する。",
+      "character_count": 75,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-004",
+      "question_id": "10-698-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "自然流産（切迫・進行）",
+      "reference_pages": [
+        699
+      ],
+      "title": "切迫流産は流産が成立した状態ではない",
+      "code_pairs": [
+        {
+          "condition": "切迫流産",
+          "icd10": "O20.0",
+          "icd11": "JA40.0"
+        },
+        {
+          "condition": "自然流産（上位分類）",
+          "icd10": "O03",
+          "icd11": "JA00.0"
+        }
+      ],
+      "comment": "切迫流産は妊娠が継続する可能性のある状態で、すでに流産した場合とは分類が異なる。両版とも切迫流産は妊娠早期の出血の分類に含まれる。",
+      "character_count": 65,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-005",
+      "question_id": "10-698-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "自然流産（完全・不全）",
+      "reference_pages": [
+        699
+      ],
+      "title": "自然流産では子宮内の残留物も重要",
+      "code_pairs": [
+        {
+          "condition": "不全・合併症なし",
+          "icd10": "O03.4",
+          "icd11": "JA00.04"
+        },
+        {
+          "condition": "完全又は詳細不明・合併症なし",
+          "icd10": "O03.9",
+          "icd11": "JA00.09"
+        }
+      ],
+      "comment": "自然流産でも子宮内に妊娠組織が残っているかで分類が変わる。感染や大量出血の有無でも番号が変わるため、単に「流産」とだけ記録するより、病型と合併症がわかる記載が望ましい。",
+      "character_count": 84,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-006",
+      "question_id": "10-700-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "自然流産（稽留・遷延）",
+      "reference_pages": [
+        699,
+        700
+      ],
+      "title": "稽留流産は自然流産と別の分類にある",
+      "code_pairs": [
+        {
+          "condition": "稽留流産",
+          "icd10": "O02.1",
+          "icd11": "JA03"
+        }
+      ],
+      "comment": "胎児が死亡しても子宮内に残っている稽留流産には、自然流産の一般的な分類とは別のコードがある。処置を行ったことだけでは病型を判断できないので、医師の診断を確認する。",
+      "character_count": 81,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-007",
+      "question_id": "10-702-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "妊娠高血圧症候群（病型）",
+      "reference_pages": [
+        702
+      ],
+      "title": "妊娠高血圧と妊娠高血圧腎症を区別",
+      "code_pairs": [
+        {
+          "condition": "妊娠高血圧症",
+          "icd10": "O13",
+          "icd11": "JA23"
+        },
+        {
+          "condition": "妊娠高血圧腎症（上位分類）",
+          "icd10": "O14",
+          "icd11": "JA24"
+        }
+      ],
+      "comment": "妊娠高血圧症と妊娠高血圧腎症は別の病型である。ICD-10のO14は子癇前症という名称だが、ICD-11の日本語資料では妊娠高血圧腎症と表記されている。病名の意味も押さえたい。",
+      "character_count": 88,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-008",
+      "question_id": "10-700-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "妊娠高血圧症候群（基本概念）",
+      "reference_pages": [
+        701,
+        702,
+        703
+      ],
+      "title": "妊娠前からの高血圧も分類が異なる",
+      "code_pairs": [
+        {
+          "condition": "既存の本態性高血圧を合併した妊娠",
+          "icd10": "O10.0",
+          "icd11": "JA20.0"
+        },
+        {
+          "condition": "慢性高血圧に加重した妊娠高血圧腎症",
+          "icd10": "O11",
+          "icd11": "JA21"
+        }
+      ],
+      "comment": "妊娠する前から高血圧がある場合と、そこに妊娠高血圧腎症が加わった場合は区別される。初診時の既往歴や妊娠初期の血圧は、病型の判断にも関係する重要な情報である。",
+      "character_count": 78,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-009",
+      "question_id": "10-702-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "HELLP症候群",
+      "reference_pages": [
+        702,
+        703,
+        704
+      ],
+      "title": "HELLP症候群には専用の分類番号がある",
+      "code_pairs": [
+        {
+          "condition": "HELLP症候群",
+          "icd10": "O14.2",
+          "icd11": "JA24.2"
+        }
+      ],
+      "comment": "溶血、肝酵素の上昇、血小板減少を特徴とするHELLP症候群には、両版とも専用の番号がある。肝障害だけに着目せず、医師が診断した産科の病態として記録することが大切である。",
+      "character_count": 84,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-010",
+      "question_id": "10-702-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "子癇",
+      "reference_pages": [
+        702,
+        703
+      ],
+      "title": "子癇はけいれんが起きた時期で分類する",
+      "code_pairs": [
+        {
+          "condition": "妊娠子癇",
+          "icd10": "O15.0",
+          "icd11": "JA25.0"
+        },
+        {
+          "condition": "分娩子癇",
+          "icd10": "O15.1",
+          "icd11": "JA25.1"
+        },
+        {
+          "condition": "産褥子癇",
+          "icd10": "O15.2",
+          "icd11": "JA25.2"
+        }
+      ],
+      "comment": "子癇は分娩前だけでなく、分娩中や産後にも起こる。両版とも発症した時期によって分類が分かれている。産後に発症した場合も分娩日時と発症日時を確認することが重要である。",
+      "character_count": 81,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-011",
+      "question_id": "10-704-02",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "妊娠悪阻（臨床像）",
+      "reference_pages": [
+        701,
+        704
+      ],
+      "title": "妊娠悪阻は代謝障害の有無で分類する",
+      "code_pairs": [
+        {
+          "condition": "軽度妊娠悪阻",
+          "icd10": "O21.0",
+          "icd11": "JA60.0"
+        },
+        {
+          "condition": "代謝障害を伴う妊娠悪阻",
+          "icd10": "O21.1",
+          "icd11": "JA60.1"
+        }
+      ],
+      "comment": "妊娠初期の悪阻で脱水や電解質の異常などが起きると、代謝障害を伴う病型として分類される。嘔吐の回数だけで分類せず、医師の診断と検査結果の記載を確認する。",
+      "character_count": 75,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-012",
+      "question_id": "10-704-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "多胎妊娠（一卵性双胎）",
+      "reference_pages": [
+        705
+      ],
+      "title": "双胎妊娠は卵性ではなく胎児数で分類",
+      "code_pairs": [
+        {
+          "condition": "双胎妊娠",
+          "icd10": "O30.0",
+          "icd11": "JA80.0"
+        },
+        {
+          "condition": "三胎妊娠",
+          "icd10": "O30.1",
+          "icd11": "JA80.1"
+        }
+      ],
+      "comment": "基本分類では双胎か三胎かという胎児数が区別される。一卵性か二卵性かだけでコードを選ぶわけではない。絨毛膜や羊膜の数も、臨床上重要なので診療録に残す。",
+      "character_count": 74,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-013",
+      "question_id": "10-690-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "正常分娩（娩出力）",
+      "reference_pages": [
+        691
+      ],
+      "title": "ICD-11は日本でいつから使われるのか",
+      "code_pairs": [],
+      "comment": "WHOでは2022年にICD-11が発効した。日本の公的統計は2027年1月1日から2023年版に準拠する予定である。レセプトや院内システムの切替時期は別に確認する必要がある。",
+      "character_count": 88,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "疾病、傷害及び死因の統計分類（ICD-11準拠）",
+          "publication_year_or_version": "令和8年告示",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "令和8年度診療報酬改定について",
+          "publication_year_or_version": "2026",
+          "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-PR-001",
+      "question_id": "10-690-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "胎児発育",
+      "reference_pages": [
+        690
+      ],
+      "title": "里帰り先でも妊婦健診の助成は使える？",
+      "case": "里帰り中の妊婦が、住民票のある自治体の受診券を受付に提示した。",
+      "point": "妊婦健診の公費助成は自治体によって内容や手続きが異なる。受診券がその施設で使えるか確認し、使えない場合は領収書による後日の助成申請など、住所地の自治体の案内につなぐ。",
+      "character_count": 114,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "妊婦に対する健康診査についての望ましい基準",
+          "publication_year_or_version": "平成27年告示第226号",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82ab4662",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "国からの金銭的な助成・支援 Q&A",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.bosei-navi.mhlw.go.jp/faq/faq19.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-002",
+      "question_id": "10-692-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "正常分娩（分娩時期）",
+      "reference_pages": [
+        692
+      ],
+      "title": "正常分娩から帝王切開に変わったら？",
+      "case": "正常分娩を予定していた妊婦が、医学的な理由で帝王切開になった。",
+      "point": "帝王切開など医学的に必要な治療は健康保険の対象になる。出産育児一時金も要件を満たせば利用できる。会計では保険診療分と保険外費用を区別し、患者に説明する。",
+      "character_count": 107,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "全国健康保険協会",
+          "title": "出産育児一時金",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/002/index.html",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "出産育児一時金等について",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-003",
+      "question_id": "10-694-03",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "卵管妊娠（検査）",
+      "reference_pages": [
+        694,
+        695
+      ],
+      "title": "異所性妊娠疑いを確定病名にしてよい？",
+      "case": "妊娠検査が陽性で、診療録には異所性妊娠疑いと書かれていた。",
+      "point": "検査結果だけで医療事務職が確定病名に変更してはいけない。医師の診断を確認し、確定または否定された時点で病名の整理を行う。疑い病名を放置しないことも大切である。",
+      "character_count": 108,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "保険診療の理解のために",
+          "publication_year_or_version": "公開資料",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/dl/shidou_kansa_01.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "令和8年度診療報酬改定について",
+          "publication_year_or_version": "2026",
+          "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-004",
+      "question_id": "10-696-05",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "胞状奇胎（検査）",
+      "reference_pages": [
+        697,
+        698
+      ],
+      "title": "病理診断が出た後の病名をどう扱う？",
+      "case": "胞状奇胎疑いで手術後、病理結果に部分胞状奇胎と記載された。",
+      "point": "病理報告書と退院時の診断名が一致しているか確認する。診断が確定したか不明なら医師に照会し、確定後に病名を整理する。病理所見を見て事務職が独自に診断しない。",
+      "character_count": 106,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "保険診療の理解のために",
+          "publication_year_or_version": "公開資料",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/dl/shidou_kansa_01.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "令和8年度診療報酬改定について",
+          "publication_year_or_version": "2026",
+          "url": "https://www.mhlw.go.jp/stf/newpage_67729.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-005",
+      "question_id": "10-698-05",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "自然流産（完全・不全）",
+      "reference_pages": [
+        699
+      ],
+      "title": "流産でも出産育児一時金を受け取れる？",
+      "case": "妊娠15週で流産した患者から、出産育児一時金について相談を受けた。",
+      "point": "公的医療保険に加入し、妊娠85日以上での出産という要件を満たせば、流産や死産でも対象になる。患者の悲しみに配慮しながら妊娠日数と加入先を確認し、申請方法を案内する。",
+      "character_count": 115,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "出産育児一時金等について",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/shussan/index.html",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "全国健康保険協会",
+          "title": "出産育児一時金",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/002/index.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-006",
+      "question_id": "10-700-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "自然流産（稽留・遷延）",
+      "reference_pages": [
+        699,
+        700
+      ],
+      "title": "流産でも死産届が必要になることがある",
+      "case": "妊娠14週で胎児が死亡し、娩出後に家族から必要な手続きを尋ねられた。",
+      "point": "妊娠満12週以後の死児の出産は届出上の死産となる。医師等の死産証書または死胎検案書を添えて、原則7日以内に市町村へ届け出る。書類の準備を院内担当者と確認する。",
+      "character_count": 113,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "e-Gov法令検索",
+          "title": "死産の届出に関する規程",
+          "publication_year_or_version": "昭和21年厚生省令第42号",
+          "url": "https://laws.e-gov.go.jp/law/321M30000100042/",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "令和6年人口動態統計 第7章 死産",
+          "publication_year_or_version": "2024年統計",
+          "url": "https://www.mhlw.go.jp/toukei/saikin/hw/jinkou/houkoku24/dl/02.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-007",
+      "question_id": "10-702-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "妊娠高血圧症候群（病型）",
+      "reference_pages": [
+        702
+      ],
+      "title": "高血圧の病名は妊娠前の記録も確認",
+      "case": "妊娠中の患者の病名が高血圧症だけで、以前からの高血圧かどうかわからない。",
+      "point": "妊娠前の病歴は妊娠高血圧症の病型を区別する手がかりになる。初診記録や紹介状を確認し、病型が不明なら医師に照会する。分類コードだけを見て病名を決めない。",
+      "character_count": 111,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "保険診療の理解のために",
+          "publication_year_or_version": "公開資料",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/dl/shidou_kansa_01.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-008",
+      "question_id": "10-704-02",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "妊娠悪阻（臨床像）",
+      "reference_pages": [
+        701,
+        704
+      ],
+      "title": "妊娠悪阻で仕事を休むときの書類とは",
+      "case": "つわりが重く、勤務時間を短くしたいと患者が受付で相談した。",
+      "point": "母性健康管理指導事項連絡カードは、医師等の指導内容を勤務先へ伝えるための書類である。医師等が必要な措置を記載するので、受付では書類の手続きや相談窓口を案内する。",
+      "character_count": 109,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "母健連絡カードについて",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.bosei-navi.mhlw.go.jp/renraku_card/",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-009",
+      "question_id": "10-704-03",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "妊娠悪阻（神経合併症）",
+      "reference_pages": [
+        704
+      ],
+      "title": "妊娠悪阻による休業と傷病手当金",
+      "case": "妊娠悪阻で入院した会社員から、休業中の収入について質問された。",
+      "point": "健康保険の被保険者が療養で働けず、連続3日間の待期後も休業し、十分な給与がないなどの要件を満たせば傷病手当金の対象となり得る。医師と事業主の証明、加入先への確認を案内する。",
+      "character_count": 117,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "全国健康保険協会",
+          "title": "傷病手当金",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/benefit/injury_and_sickness_allowance/index.html",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "全国健康保険協会",
+          "title": "傷病手当金 よくあるご質問",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/002/index.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-010",
+      "question_id": "10-704-05",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "多胎妊娠（一卵性双胎）",
+      "reference_pages": [
+        705
+      ],
+      "title": "双胎妊娠では産前休業の期間が長い",
+      "case": "双子を妊娠した会社員が、産前休業の開始時期を尋ねてきた。",
+      "point": "労働基準法では本人が請求した場合、産前休業は通常6週間だが、多胎妊娠では14週間となる。出産予定日と多胎妊娠の記録を確認し、勤務先の手続きにつなげる。",
+      "character_count": 103,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "産前・産後の休業について",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.bosei-navi.mhlw.go.jp/gimu/kyugyo.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-ICD-014",
+      "question_id": "10-706-03",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "双胎間輸血症候群",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "title": "双胎間輸血は胎盤の障害として分類する",
+      "code_pairs": [
+        {
+          "condition": "胎盤輸血症候群（母体側）",
+          "icd10": "O43.0",
+          "icd11": "JA8A.0"
+        }
+      ],
+      "comment": "双胎間輸血症候群では、胎盤の血管を通じて双子の血液の分布が偏る。母体の診療録では多胎妊娠そのものとは別に、胎盤輸血症候群という分類がある。児の病態とは区別しよう。",
+      "character_count": 81,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-015",
+      "question_id": "10-706-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "双胎の一児死亡",
+      "reference_pages": [
+        707
+      ],
+      "title": "双子の一児が死亡しても妊娠は続く",
+      "code_pairs": [
+        {
+          "condition": "一胎以上の流産後の妊娠継続",
+          "icd10": "O31.1",
+          "icd11": "JA81.1"
+        },
+        {
+          "condition": "一胎以上の子宮内死亡後の妊娠継続",
+          "icd10": "O31.2",
+          "icd11": "JA81.2"
+        }
+      ],
+      "comment": "多胎妊娠では一児が死亡しても、もう一児の妊娠が継続することがある。母体の記録では妊娠全体が終了した場合と区別し、流産か子宮内死亡かも医師の診断から確認する。",
+      "character_count": 78,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-016",
+      "question_id": "10-708-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "骨盤位",
+      "reference_pages": [
+        708
+      ],
+      "title": "逆子と逆子による分娩停止は別の分類",
+      "code_pairs": [
+        {
+          "condition": "骨盤位のための母体ケア",
+          "icd10": "O32.1",
+          "icd11": "JA82.1"
+        },
+        {
+          "condition": "骨盤位による分娩停止",
+          "icd10": "O64.1",
+          "icd11": "JB04.1"
+        },
+        {
+          "condition": "横位・斜位のための母体ケア",
+          "icd10": "O32.2",
+          "icd11": "JA82.2"
+        }
+      ],
+      "comment": "骨盤位（逆子）のために妊娠中から管理を受ける場合と、骨盤位が原因で分娩が止まった場合では分類が違う。帝王切開の有無だけでなく、分娩停止が診断されたかを確認する。",
+      "character_count": 80,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-017",
+      "question_id": "10-710-03",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "高在縦定位・低在横定位の鑑別",
+      "reference_pages": [
+        709,
+        710,
+        711
+      ],
+      "title": "児頭の回旋が止まったときの分類",
+      "code_pairs": [
+        {
+          "condition": "児頭の回旋不全による分娩停止",
+          "icd10": "O64.0",
+          "icd11": "JB04.0"
+        }
+      ],
+      "comment": "分娩時には胎児の頭が向きを変えながら産道を進む。児頭の回旋不全が原因で分娩が止まった場合には専用の分類がある。単なる分娩時間の延長とは区別する。",
+      "character_count": 72,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-018",
+      "question_id": "10-710-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "児頭骨盤不均衡の病態",
+      "reference_pages": [
+        711,
+        712
+      ],
+      "title": "児頭骨盤不均衡と分娩停止を区別する",
+      "code_pairs": [
+        {
+          "condition": "胎児骨盤不均衡（母体ケア、詳細不明）",
+          "icd10": "O33.9",
+          "icd11": "JA83.Z"
+        },
+        {
+          "condition": "胎児骨盤不均衡による分娩停止、詳細不明",
+          "icd10": "O65.4",
+          "icd11": "JB05.4"
+        }
+      ],
+      "comment": "胎児の頭と母体の骨盤の大きさが合わない状態を児頭骨盤不均衡という。分娩前にその疑いで管理する場合と、実際に分娩停止を起こした場合では分類が異なる。",
+      "character_count": 73,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-019",
+      "question_id": "10-712-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "羊水過少症の原因",
+      "reference_pages": [
+        712,
+        713
+      ],
+      "title": "羊水が多い場合と少ない場合の分類",
+      "code_pairs": [
+        {
+          "condition": "羊水過多症",
+          "icd10": "O40",
+          "icd11": "JA87"
+        },
+        {
+          "condition": "羊水過少症",
+          "icd10": "O41.0",
+          "icd11": "JA88.0"
+        }
+      ],
+      "comment": "羊水過多症と羊水過少症は、それぞれ独立した分類がある。羊水が少なくなる原因には破水もあるため、羊水量の所見だけでコードを決めず、破水や原因疾患の記載も確認する。",
+      "character_count": 80,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-020",
+      "question_id": "10-714-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "前期破水の定義",
+      "reference_pages": [
+        714,
+        721
+      ],
+      "title": "前期破水では破水時刻の記録が重要",
+      "code_pairs": [
+        {
+          "condition": "前期破水（上位分類）",
+          "icd10": "O42",
+          "icd11": "JA89"
+        },
+        {
+          "condition": "治療による分娩遷延",
+          "icd10": "O42.2",
+          "icd11": "JA89.2"
+        },
+        {
+          "condition": "早産期前期破水",
+          "icd10": "O42（上位分類）",
+          "icd11": "JA89.3"
+        }
+      ],
+      "comment": "前期破水は陣痛が始まる前の破水である。破水から陣痛開始までの時間で分類が分かれ、ICD-11には早産期前期破水の項目もある。妊娠週数と両方の時刻を記録しておく。",
+      "character_count": 80,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-021",
+      "question_id": "10-714-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "前置胎盤の分類",
+      "reference_pages": [
+        715
+      ],
+      "title": "前置胎盤は出血の有無でも分類する",
+      "code_pairs": [
+        {
+          "condition": "出血なしと明示された前置胎盤",
+          "icd10": "O44.0",
+          "icd11": "JA8B.0"
+        },
+        {
+          "condition": "出血を伴う前置胎盤",
+          "icd10": "O44.1",
+          "icd11": "JA8B.1"
+        }
+      ],
+      "comment": "臨床では胎盤と子宮口の位置関係が重要だが、疾病分類では出血の有無も大切である。出血なしと明記されているかを確認する。未記載を出血なしと判断してはいけない。",
+      "character_count": 77,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-022",
+      "question_id": "10-716-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "常位胎盤早期剝離の検査・合併症",
+      "reference_pages": [
+        717
+      ],
+      "title": "胎盤早期剝離では凝固障害も確認する",
+      "code_pairs": [
+        {
+          "condition": "凝固障害を伴う胎盤早期剝離",
+          "icd10": "O45.0",
+          "icd11": "JA8C.0"
+        },
+        {
+          "condition": "胎盤早期剝離、詳細不明",
+          "icd10": "O45.9",
+          "icd11": "JA8C.Z"
+        }
+      ],
+      "comment": "胎盤早期剝離は大量出血や血液が固まりにくくなるDICを伴うことがある。両版とも凝固障害を伴う場合の分類があるため、検査結果だけでなく医師の合併症診断を確認する。",
+      "character_count": 80,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-023",
+      "question_id": "10-718-02",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "過期妊娠の診断と管理",
+      "reference_pages": [
+        718,
+        720
+      ],
+      "title": "過期妊娠は分娩方法とは別に分類する",
+      "code_pairs": [
+        {
+          "condition": "遷延妊娠・過期妊娠",
+          "icd10": "O48",
+          "icd11": "JA8E"
+        }
+      ],
+      "comment": "妊娠42週以降まで継続した過期妊娠には、両版とも母体の病態としての分類がある。分娩誘発や帝王切開といった処置の名称ではないため、妊娠週数と診断を確認する。",
+      "character_count": 77,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-024",
+      "question_id": "10-718-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "早産の定義",
+      "reference_pages": [
+        718,
+        719
+      ],
+      "title": "切迫早産と実際の早産は区別する",
+      "code_pairs": [
+        {
+          "condition": "切迫早産",
+          "icd10": "O60.0",
+          "icd11": "JB00.0"
+        },
+        {
+          "condition": "自然陣痛による早産（代表例）",
+          "icd10": "O60.1",
+          "icd11": "JB00.1"
+        },
+        {
+          "condition": "切迫早産後の正期産",
+          "icd10": "O60.2",
+          "icd11": "JB00.2"
+        }
+      ],
+      "comment": "切迫早産で入院しても正期産に至ることがある。切迫早産と早産は同じ意味ではない。退院時には実際に分娩したか、何週で分娩したかを確認し、最終診断に沿って分類する。",
+      "character_count": 79,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-025",
+      "question_id": "10-720-02",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "微弱陣痛の分類",
+      "reference_pages": [
+        720,
+        721
+      ],
+      "title": "微弱陣痛はいつ弱くなったかで分類",
+      "code_pairs": [
+        {
+          "condition": "原発性微弱陣痛",
+          "icd10": "O62.0",
+          "icd11": "JB02.0"
+        },
+        {
+          "condition": "続発性微弱陣痛",
+          "icd10": "O62.1",
+          "icd11": "JB02.1"
+        }
+      ],
+      "comment": "最初から陣痛が弱い原発性微弱陣痛と、分娩途中で弱くなる続発性微弱陣痛では番号が異なる。分娩経過記録には陣痛の変化がわかる情報が必要である。",
+      "character_count": 69,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-026",
+      "question_id": "10-720-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "遷延分娩の経過",
+      "reference_pages": [
+        721
+      ],
+      "title": "遷延分娩は分娩のどの時期かで分類",
+      "code_pairs": [
+        {
+          "condition": "第1期遷延",
+          "icd10": "O63.0",
+          "icd11": "JB03.0"
+        },
+        {
+          "condition": "第2期遷延",
+          "icd10": "O63.1",
+          "icd11": "JB03.1"
+        },
+        {
+          "condition": "後続児の遷延分娩",
+          "icd10": "O63.2",
+          "icd11": "JB03.2"
+        }
+      ],
+      "comment": "子宮口が全開大するまでの第1期と、全開大から児の娩出までの第2期は別の分類である。双子などの後続児の遷延にも項目があり、分娩経過を時系列で確認する。",
+      "character_count": 74,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "point": null
+    },
+    {
+      "article_id": "C10-PR-011",
+      "question_id": "10-706-02",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "多胎妊娠の経過",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "title": "双子の妊婦健診には追加助成がある？",
+      "case": "双子を妊娠した患者が、健診の受診券が足りなくなったと相談した。",
+      "point": "多胎妊娠では健診回数が増えることがある。自治体によって追加の健診費用助成を受けられるため、住民票のある自治体の制度や受診券の追加交付方法を確認して案内する。",
+      "character_count": 109,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "こども家庭庁",
+          "title": "多胎を妊娠・出産した方へ",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://mchbook.cfa.go.jp/category02/page02_01.php",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-012",
+      "question_id": "10-706-02",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "多胎妊娠の経過",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "title": "双子の出産育児一時金は一人分なのか",
+      "case": "双子を出産予定の妊婦から、出産育児一時金は一回分だけかと尋ねられた。",
+      "point": "出産育児一時金は要件を満たせば胎児数に応じて支給されるため、双胎では二人分が対象となる。直接支払制度の利用の有無と実際の出産費用を確認し、差額の扱いを案内する。",
+      "character_count": 114,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "協会けんぽ",
+          "title": "出産育児一時金",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/002/index.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-013",
+      "question_id": "10-706-03",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "双胎間輸血症候群",
+      "reference_pages": [
+        706,
+        707
+      ],
+      "title": "出生前の赤ちゃんの手術も医療費になる",
+      "case": "双胎間輸血症候群の妊婦が胎児鏡下レーザー手術を受けるため紹介された。",
+      "point": "胎児治療には保険診療として実施されるものがある。国立成育医療研究センターの病院情報にも胎盤血管レーザー手術の入院実績がある。紹介先に算定条件や費用を確認し、患者を案内する。",
+      "character_count": 120,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "国立成育医療研究センター",
+          "title": "令和7年度 病院情報",
+          "publication_year_or_version": "2026年掲載",
+          "url": "https://www.ncchd.go.jp/hospital/about/shihyo/",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-014",
+      "question_id": "10-714-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "前期破水の定義",
+      "reference_pages": [
+        714,
+        721
+      ],
+      "title": "破水の時刻が診療情報として役立つ",
+      "case": "入院記録には破水時刻があるが、退院時の要約には陣痛開始時刻が書かれていなかった。",
+      "point": "前期破水の分類には破水から陣痛開始までの時間が関係する。助産記録などを参照し、不明な点は担当者に確認する。事務職が分娩時刻から陣痛開始時刻を推測して入力してはいけない。",
+      "character_count": 124,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-015",
+      "question_id": "10-716-05",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "常位胎盤早期剝離の検査・合併症",
+      "reference_pages": [
+        717
+      ],
+      "title": "胎盤早期剝離後の補償制度を知っておく",
+      "case": "胎盤早期剝離で出生した児に重い脳性麻痺が残り、家族が補償について相談した。",
+      "point": "産科医療補償制度は分娩に関連した重い脳性麻痺について、所定の基準で補償を審査する制度である。胎盤早期剝離だけで対象とは決まらない。院内担当者を通じて申請方法を案内する。",
+      "character_count": 121,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "産科医療補償制度について",
+          "publication_year_or_version": "2022年基準／2026年確認",
+          "url": "https://www.mhlw.go.jp/stf/seisakunitsuite/bunya/kenkou_iryou/iryou/i-anzen/sanka-iryou/newpage_77285.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-016",
+      "question_id": "10-718-02",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "過期妊娠の診断と管理",
+      "reference_pages": [
+        718,
+        720
+      ],
+      "title": "予定日を過ぎた分も出産手当金の対象？",
+      "case": "出産予定日を過ぎてから出産した会社員が、産前の休業期間について相談した。",
+      "point": "健康保険の被保険者本人が支給要件を満たす場合、予定日より遅れた出産までの休業期間も出産手当金の対象となる。予定日と実際の出産日を区別し、申請書の記載を確認する。",
+      "character_count": 116,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "協会けんぽ",
+          "title": "出産手当金",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/001/",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-017",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "切迫早産の治療",
+      "reference_pages": [
+        719,
+        720
+      ],
+      "title": "切迫早産の入院が月をまたいだ場合",
+      "case": "切迫早産で月末に入院した患者が、高額療養費の自己負担上限について尋ねた。",
+      "point": "高額療養費は原則として暦月ごとに計算される。月をまたぐ入院では月別に保険診療分を確認する。マイナ保険証などを用いた限度額の確認方法を案内し、個別金額は保険者と確認する。",
+      "character_count": 120,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "協会けんぽ",
+          "title": "健康保険限度額適用認定申請書",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/application_form/benefit/004/",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-018",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "切迫早産の治療",
+      "reference_pages": [
+        719,
+        720
+      ],
+      "title": "入院の食事代も高額療養費に含まれる？",
+      "case": "切迫早産で長期入院した患者が、食事代や個室料金も自己負担上限に含まれるかと尋ねた。",
+      "point": "高額療養費の対象は保険診療の自己負担額であり、入院時の食事負担額や保険外の差額ベッド代などは対象外である。会計では保険診療分とその他の費用を区別して説明する。",
+      "character_count": 120,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "協会けんぽ",
+          "title": "高額療養費のよくあるご質問",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/004/",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-019",
+      "question_id": "10-720-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "切迫早産の治療",
+      "reference_pages": [
+        719,
+        720
+      ],
+      "title": "傷病手当金と出産手当金が重なったら",
+      "case": "切迫早産で傷病手当金を受けていた会社員が、出産手当金の対象期間に入った。",
+      "point": "同じ期間に両方の手当金を満額受給することはできない。出産手当金の額が傷病手当金より少ない場合は差額が支給され得る。休業期間と医師の証明を確認し、保険者へ案内する。",
+      "character_count": 117,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "協会けんぽ",
+          "title": "出産手当金",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/benefit/childbirth/001/",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "協会けんぽ",
+          "title": "傷病手当金のよくあるご質問",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.kyoukaikenpo.or.jp/faq/benefit/002/",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-020",
+      "question_id": "10-720-02",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "微弱陣痛の分類",
+      "reference_pages": [
+        720,
+        721
+      ],
+      "title": "陣痛促進薬の使用前には説明と同意を",
+      "case": "微弱陣痛に対してオキシトシンが使われた。診療情報の点検で説明と同意の記録を探した。",
+      "point": "薬の必要性や危険性を説明し、同意を得てから投与することが求められている。投与中は分娩監視も重要である。記録が見当たらない場合は担当者に確認し、独断で記録を補わない。",
+      "character_count": 123,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "PMDA",
+          "title": "子宮収縮薬の適正使用に関するお知らせ",
+          "publication_year_or_version": "2026年1月掲載",
+          "url": "https://www.pmda.go.jp/safety/info-services/drugs/calling-attention/properly-use-alert/0004.html",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省／PMDA",
+          "title": "オキシトシン使用上の注意改訂",
+          "publication_year_or_version": "2020年",
+          "url": "https://www.pmda.go.jp/files/000238311.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "comment": null
+    },
+    {
+      "article_id": "C10-ICD-027",
+      "question_id": "10-722-02",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "会陰裂傷の深達度",
+      "reference_pages": [
+        722
+      ],
+      "title": "会陰裂傷は傷がどこまで達したかで分類",
+      "code_pairs": [
+        {
+          "condition": "第1度",
+          "icd10": "O70.0",
+          "icd11": "JB09.0"
+        },
+        {
+          "condition": "第2度",
+          "icd10": "O70.1",
+          "icd11": "JB09.1"
+        },
+        {
+          "condition": "第3度",
+          "icd10": "O70.2",
+          "icd11": "JB09.2"
+        },
+        {
+          "condition": "第4度",
+          "icd10": "O70.3",
+          "icd11": "JB09.3"
+        }
+      ],
+      "comment": "会陰裂傷は傷の深さで分類する。会陰筋までなら第2度、肛門括約筋に達すれば第3度、さらに肛門や直腸の粘膜に達すれば第4度となる。縫合したという記録だけでは深さはわからない。",
+      "character_count": 85,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-028",
+      "question_id": "10-722-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "子宮破裂",
+      "reference_pages": [
+        723
+      ],
+      "title": "子宮破裂は分娩開始の前後で分類する",
+      "code_pairs": [
+        {
+          "condition": "分娩開始前の子宮破裂",
+          "icd10": "O71.0",
+          "icd11": "JB0A.0"
+        },
+        {
+          "condition": "分娩中の子宮破裂",
+          "icd10": "O71.1",
+          "icd11": "JB0A.1"
+        }
+      ],
+      "comment": "子宮破裂は分娩が始まる前にも、分娩中にも起こる。どちらの版にも発症時期による分類がある。完全破裂か不全破裂かという医学的な分類とは別に、発症と分娩開始の時期を確認しよう。",
+      "character_count": 85,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-029",
+      "question_id": "10-722-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "頸管裂傷",
+      "reference_pages": [
+        723,
+        724
+      ],
+      "title": "産道の裂傷は傷の場所を確認しよう",
+      "code_pairs": [
+        {
+          "condition": "子宮頸部の産科的裂傷",
+          "icd10": "O71.3",
+          "icd11": "JB0A.3"
+        },
+        {
+          "condition": "分娩時の第2度会陰裂傷",
+          "icd10": "O70.1",
+          "icd11": "JB09.1"
+        }
+      ],
+      "comment": "頸管裂傷と会陰裂傷はいずれも分娩時の損傷だが、傷が生じた場所が違う。縫合処置の記録だけで同じ病名にせず、診療録や分娩記録に書かれた損傷部位を確認する。",
+      "character_count": 75,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-030",
+      "question_id": "10-724-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "弛緩出血の症状",
+      "reference_pages": [
+        712,
+        723,
+        724
+      ],
+      "title": "分娩後の出血は起きた時期で分類する",
+      "code_pairs": [
+        {
+          "condition": "分娩第3期の異常出血",
+          "icd10": "O72.0",
+          "icd11": "JA43.0"
+        },
+        {
+          "condition": "その他の分娩直後の異常出血",
+          "icd10": "O72.1",
+          "icd11": "JA43.1"
+        },
+        {
+          "condition": "遅延性・続発性の分娩後出血",
+          "icd10": "O72.2",
+          "icd11": "JA43.2"
+        }
+      ],
+      "comment": "胎盤が出る前の出血と、胎盤が出た直後の出血では分類が異なる。子宮の収縮が弱くなる弛緩出血では、出血の時刻や胎盤娩出の時刻を確認する。出血量だけで番号を選ばない。",
+      "character_count": 80,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-031",
+      "question_id": "10-724-03",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "単胎自然分娩",
+      "reference_pages": [
+        724,
+        725
+      ],
+      "title": "自然分娩にも児の向きによる分類がある",
+      "code_pairs": [
+        {
+          "condition": "自然頭位分娩",
+          "icd10": "O80.0",
+          "icd11": "JB20.0"
+        },
+        {
+          "condition": "自然骨盤位分娩",
+          "icd10": "O80.1",
+          "icd11": "JB20.1"
+        }
+      ],
+      "comment": "頭から生まれる頭位と、お尻や足から生まれる骨盤位では自然分娩でも分類が違う。分娩方法のコードと分娩合併症のコードは役割が異なるので、主病名の決定には適用する分類規則も確認する。",
+      "character_count": 88,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-032",
+      "question_id": "10-724-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "産褥熱の定義と症状",
+      "reference_pages": [
+        725,
+        726
+      ],
+      "title": "産後の発熱をすべて敗血症にしない",
+      "code_pairs": [
+        {
+          "condition": "産褥敗血症",
+          "icd10": "O85",
+          "icd11": "JB40.0"
+        },
+        {
+          "condition": "産科的手術創の感染",
+          "icd10": "O86.0",
+          "icd11": "JB40.1"
+        },
+        {
+          "condition": "分娩後の腎尿路感染",
+          "icd10": "O86.2",
+          "icd11": "JB40.3"
+        },
+        {
+          "condition": "分娩後の原因不明の発熱",
+          "icd10": "O86.4",
+          "icd11": "JB40.4"
+        }
+      ],
+      "comment": "産後の感染症は原因や部位で分類される。ICD-10のO85には産褥熱も含まれるが、発熱だけで臨床的な敗血症と決めることはできない。医師の診断と適用版の包含・除外を確認しよう。",
+      "character_count": 87,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-033",
+      "question_id": "10-726-02",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "羊水塞栓症の発症",
+      "reference_pages": [
+        717,
+        726
+      ],
+      "title": "羊水塞栓と血栓による塞栓を区別する",
+      "code_pairs": [
+        {
+          "condition": "羊水塞栓症",
+          "icd10": "O88.1",
+          "icd11": "JB42.1"
+        },
+        {
+          "condition": "産科的血栓塞栓症",
+          "icd10": "O88.2",
+          "icd11": "JB42.2"
+        }
+      ],
+      "comment": "羊水塞栓症と血栓による肺塞栓症は、どちらも急な呼吸・循環障害を起こし得るが、病態が異なる。産科的塞栓症には原因別の分類があるため、確定した診断名を確認する。",
+      "character_count": 78,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-034",
+      "question_id": "10-726-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "低出生体重児の区分",
+      "reference_pages": [
+        727
+      ],
+      "title": "ICD-11では出生体重をさらに細かく分類",
+      "code_pairs": [
+        {
+          "condition": "出生体重800gの例",
+          "icd10": "P07.0",
+          "icd11": "KA21.02"
+        },
+        {
+          "condition": "出生体重1200gの例",
+          "icd10": "P07.1a",
+          "icd11": "KA21.10"
+        },
+        {
+          "condition": "出生体重1400gの例",
+          "icd10": "P07.1a",
+          "icd11": "KA21.11"
+        },
+        {
+          "condition": "出生体重2100gの例",
+          "icd10": "P07.1b",
+          "icd11": "KA21.21"
+        }
+      ],
+      "comment": "ICD-10の国内細分類に比べ、ICD-11では出生体重の区分がさらに細かい。例えば1200gと1400gの児では番号が異なる。低出生体重と診断された児については、出生時の実測値が役立つ。",
+      "character_count": 94,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-035",
+      "question_id": "10-726-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "低出生体重児の発育評価",
+      "reference_pages": [
+        727
+      ],
+      "title": "早産児は在胎週数でも細かく分類される",
+      "code_pairs": [
+        {
+          "condition": "在胎26週で出生した早産児の例",
+          "icd10": "P07.2",
+          "icd11": "KA21.35"
+        },
+        {
+          "condition": "在胎30週で出生した早産児の例",
+          "icd10": "P07.3",
+          "icd11": "KA21.42"
+        },
+        {
+          "condition": "在胎35週で出生した早産児の例",
+          "icd10": "P07.3",
+          "icd11": "KA21.47"
+        }
+      ],
+      "comment": "ICD-11では在胎週数による早産児の分類が細かくなった。出生体重だけでは何週で生まれたかはわからない。体重と在胎週数の両方を記録し、実際のコード選択では各版の規則に従う。",
+      "character_count": 86,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-036",
+      "question_id": "10-728-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "新生児仮死の評価",
+      "reference_pages": [
+        728
+      ],
+      "title": "アプガーの低い点数だけでは仮死としない",
+      "code_pairs": [
+        {
+          "condition": "出生時仮死（上位分類）",
+          "icd10": "P21",
+          "icd11": "KB21"
+        },
+        {
+          "condition": "5分アプガー0～3点を伴う新生児仮死（ICD-11の別枠）",
+          "icd10": "対照コード未提示",
+          "icd11": "KD30.0"
+        },
+        {
+          "condition": "5分アプガー4～6点を伴う新生児仮死（ICD-11の別枠）",
+          "icd10": "対照コード未提示",
+          "icd11": "KD30.1"
+        }
+      ],
+      "comment": "ICD-10では仮死などの診断のない低アプガー値だけでP21を付けない。ICD-11の分類表には5分値を用いる新生児仮死の別枠もある。点数の時点を確認し、診断名と分類規則を照合しよう。",
+      "character_count": 92,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-037",
+      "question_id": "10-728-03",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "新生児呼吸窮迫症候群の病態",
+      "reference_pages": [
+        729
+      ],
+      "title": "新生児の呼吸障害は原因によって分類",
+      "code_pairs": [
+        {
+          "condition": "新生児呼吸窮迫症候群（上位分類）",
+          "icd10": "P22.0",
+          "icd11": "KB23.0"
+        },
+        {
+          "condition": "新生児一過性多呼吸",
+          "icd10": "P22.1",
+          "icd11": "KB23.1"
+        },
+        {
+          "condition": "サーファクタント補充療法によって変化した呼吸窮迫症候群",
+          "icd10": "対照コード未提示",
+          "icd11": "KB23.01"
+        }
+      ],
+      "comment": "肺胞を開く物質が不足する呼吸窮迫症候群と、肺液の吸収が遅れる一過性多呼吸は別の病気である。ICD-11には治療によって変化した呼吸窮迫症候群の細分類もある。治療歴と診断を確認する。",
+      "character_count": 90,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-038",
+      "question_id": "10-730-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "新生児溶血性疾患の感作機序",
+      "reference_pages": [
+        730
+      ],
+      "title": "新生児の溶血は血液型の種類で分類する",
+      "code_pairs": [
+        {
+          "condition": "Rh同種免疫",
+          "icd10": "P55.0",
+          "icd11": "KA84.0"
+        },
+        {
+          "condition": "ABO同種免疫",
+          "icd10": "P55.1",
+          "icd11": "KA84.2"
+        },
+        {
+          "condition": "同種免疫による胎児水腫",
+          "icd10": "P56.0",
+          "icd11": "KA85.0"
+        }
+      ],
+      "comment": "母体の抗体による溶血性疾患は、RhとABOの血液型に関連する病態などに分かれる。胎児水腫まで起きた場合にも分類がある。母体の血液型だけで児の病名を決めず、児の診断を確認する。",
+      "character_count": 87,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-ICD-039",
+      "question_id": "10-730-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "核黄疸の病態と症状",
+      "reference_pages": [
+        732
+      ],
+      "title": "黄疸と脳に障害を起こす核黄疸は別分類",
+      "code_pairs": [
+        {
+          "condition": "核黄疸（上位分類）",
+          "icd10": "P57",
+          "icd11": "KA86"
+        },
+        {
+          "condition": "母乳の抱合抑制因子による新生児黄疸",
+          "icd10": "P59.3",
+          "icd11": "KA87.2"
+        },
+        {
+          "condition": "詳細不明の新生児黄疸・高ビリルビン血症",
+          "icd10": "P59.9",
+          "icd11": "KA87.Z"
+        }
+      ],
+      "comment": "黄疸はビリルビンの増加で皮膚などが黄色くなる所見で、核黄疸はビリルビンによる脳の障害である。ビリルビン値が高いだけで核黄疸とは分類しない。黄疸の原因や神経障害の診断も確認しよう。",
+      "character_count": 89,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "point": null
+    },
+    {
+      "article_id": "C10-PR-021",
+      "question_id": "10-724-03",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "単胎自然分娩",
+      "reference_pages": [
+        724,
+        725
+      ],
+      "title": "出生届は退院するまで待ってよいのか",
+      "case": "赤ちゃんが長く入院することになり、家族から出生届は退院後でよいかと尋ねられた。",
+      "point": "国内で生まれた児の出生届は、出生の日から14日以内に提出する。入院中でも期限は変わらない。出生証明書と届書の準備を確認し、市区町村の戸籍窓口を案内する。",
+      "character_count": 115,
+      "sources": [
+        {
+          "organization": "法務省",
+          "title": "出生届",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.moj.go.jp/ONLINE/FAMILYREGISTER/5-1.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-022",
+      "question_id": "10-724-03",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "単胎自然分娩",
+      "reference_pages": [
+        724,
+        725
+      ],
+      "title": "母親と新生児の病名は別々に管理する",
+      "case": "分娩記録に母体の弛緩出血と児の呼吸窮迫が記載されていた。",
+      "point": "母親の産科疾患と児の周産期疾患では分類の章が違う。それぞれの患者IDと診療記録を確認し、児の呼吸障害を母親の病名に登録しない。母児を関連付けて管理する場合も患者の取り違えを防ぐ。",
+      "character_count": 117,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-023",
+      "question_id": "10-724-05",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "産褥熱の定義と症状",
+      "reference_pages": [
+        725,
+        726
+      ],
+      "title": "退院後の育児不安には産後ケア事業も",
+      "case": "産後の感染症の治療を終えた母親が、退院後に一人で育児できるか不安だと相談した。",
+      "point": "自治体には母子の心身の回復や育児を支える産後ケア事業がある。病気の治療とは別の支援であるため、治療の必要性は医療者が判断し、利用条件や申請先を自治体に確認する。",
+      "character_count": 119,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "出産なび：産後ケア",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://birth-navi.mhlw.go.jp/postnatal-care",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-024",
+      "question_id": "10-726-04",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "低出生体重児の区分",
+      "reference_pages": [
+        727
+      ],
+      "title": "低出生体重児には出生届とは別の届出",
+      "case": "出生体重2300gの児の保護者が、出生届を提出すれば手続きは終わるのかと尋ねた。",
+      "point": "母子保健法では出生体重が2500g未満の場合、保護者は速やかに児の現在地の市町村へ届け出る。戸籍の出生届とは別の制度で、保健指導などにつながる。自治体の届出方法を案内する。",
+      "character_count": 126,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "母子保健法 第18条・第20条",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82106000",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "法務省",
+          "title": "出生届",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.moj.go.jp/ONLINE/FAMILYREGISTER/5-1.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-025",
+      "question_id": "10-726-04",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "低出生体重児の区分",
+      "reference_pages": [
+        727
+      ],
+      "title": "低出生体重児の入院に使える公費制度",
+      "case": "出生体重1800gの児がNICUに入院した。家族から医療費の助成について相談された。",
+      "point": "未熟児養育医療は、入院養育が必要と認められた未熟児を対象とする公費制度である。仙台市では2000g以下などの要件がある。全ての低出生体重児が自動的に対象になるわけではなく、指定医療機関や申請を確認する。",
+      "character_count": 143,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "母子保健法 第18条・第20条",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=82106000",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "仙台市",
+          "title": "未熟児養育医療給付",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.city.sendai.jp/kodomo-chiiki/kurashi/kenkotofukushi/kosodate/teate/kyufu.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-026",
+      "question_id": "10-726-05",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "低出生体重児の発育評価",
+      "reference_pages": [
+        727
+      ],
+      "title": "赤ちゃんの健康保険の手続きはどうする",
+      "case": "出生した児が治療を必要としたが、まだ親の健康保険の扶養に入れる手続きが済んでいない。",
+      "point": "協会けんぽで被扶養者にする場合は、勤務先を通じて届出を行う。資格確認が間に合わず急ぎ受診する場合には資格証明書の申請方法もある。保険者と院内の会計担当者に確認し、必要な手続きを案内する。",
+      "character_count": 135,
+      "sources": [
+        {
+          "organization": "日本年金機構",
+          "title": "子どもが生まれました。新生児を扶養に入れる手続きは、どのようにすればいいですか。",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.nenkin.go.jp/section/faq/kounen/dependents/add/shinseiji.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-027",
+      "question_id": "10-728-02",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "アプガー・スコアの採点",
+      "reference_pages": [
+        728
+      ],
+      "title": "アプガーの点数は何分後かも確認する",
+      "case": "分娩記録にアプガー5点とあったが、測定した時点が記載されていなかった。",
+      "point": "アプガーは出生後の評価時点によって値が変わる。疾病分類にも1分値や5分値に関する記載がある。採点時点と児の診断を確認し、不明な場合は担当者に照会する。点数だけで病名を追加しない。",
+      "character_count": 124,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XVI章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou16.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-028",
+      "question_id": "10-728-04",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "新生児呼吸窮迫症候群の臨床像",
+      "reference_pages": [
+        729,
+        730
+      ],
+      "title": "子どもの入院費もすべて助成されるのか",
+      "case": "呼吸障害で入院した児の家族が、子ども医療費助成があれば請求額は全て無料かと尋ねた。",
+      "point": "子ども医療費助成は自治体によって条件が異なる。例えば仙台市では保険診療の自己負担が助成対象だが、差額ベッド代や入院食の標準負担額などは対象外。公費と保険外費用を分けて説明する。",
+      "character_count": 129,
+      "sources": [
+        {
+          "organization": "仙台市",
+          "title": "こども医療費助成",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.city.sendai.jp/kate/kurashi/kenkotofukushi/kosodate/teate/jose.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    },
+    {
+      "article_id": "C10-PR-029",
+      "question_id": "10-730-03",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "新生児溶血性疾患の検査・治療",
+      "reference_pages": [
+        730,
+        731,
+        732
+      ],
+      "title": "輸血の記録は20年以上保存する理由",
+      "case": "新生児の溶血性疾患で交換輸血を行い、使用した血液製剤の記録を点検した。",
+      "point": "特定生物由来製品に指定された血液製剤は、患者情報や製品名、製造番号、使用日などを記録し、使用日から少なくとも20年間保存する。後から安全性の問題が生じた際に対象患者を追跡できるようにするためである。",
+      "character_count": 134,
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "医薬品医療機器等法施行規則（特定生物由来製品の記録の保存）",
+          "publication_year_or_version": "2026年確認",
+          "url": "https://www.mhlw.go.jp/web/t_doc?dataId=81006000&dataType=0&pageNo=13",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "輸血療法の実施に関する指針",
+          "publication_year_or_version": "公開資料・2026年確認",
+          "url": "https://www.mhlw.go.jp/new-info/kobetu/iyaku/kenketsugo/5tekisei3a.html",
+          "checked_date": "2026-12-12"
+        }
+      ],
+      "checked_date": "2026-12-12",
+      "comment": null
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest",
+    "chapter": 10,
+    "stage": "D",
+    "version": "V001",
+    "status": "all_lots_produced_pending_final_review",
+    "base_question_file": "MJQuest_C10_B_p690-732_105_V003.json",
+    "base_sha256": "88a04210b562adef6fa3eeab4dc42f1684b7f9c0c6ecc5217761f7c032f3e7bb",
+    "printed_page_range": [
+      690,
+      732
+    ],
+    "screened_question_count": 105,
+    "article_count": 68,
+    "icd_count": 39,
+    "practice_count": 29,
+    "linked_question_count": 49,
+    "checked_date": "2026-12-12",
+    "schema_status": "provisional_pending_HQ_schema",
+    "notes": [
+      "ICD-10は国内2013年版準拠内容例示表。ICD-11は日本の2027年施行予定版に対応する2023年版MMSの2025年6月11日差替基本分類表案による比較。最終告示付属xlsxは取得できず、最終表との逐項照合は未実施。",
+      "コードは学習用の代表例・上位分類を含む。診療報酬算定コードや完全な自動変換表ではない。ICD-11の臨床コーディングに必要な索引・包含・除外・追加コードの網羅確認は未実施。",
+      "PRACTICEのCASEは架空の教育場面。POINTは公的資料に基づく一般的な実務解説。個別算定や給付可否は保険者・施設の運用等で確認する。",
+      "学生向け記事の長さは目安。タイトルや専門用語は明確性優先。",
+      "問題本体・工程Cは変更していない。Dのデータ構造はHQ詳細仕様未確認のため暫定。",
+      "PDF画像の一部は取得失敗したが、テキスト抽出でコードを確認。2025年版基本分類表案のp.141は画像でも確認。",
+      "ICD-10は国内2013年版準拠内容例示表、ICD-11は2023年版に対応する2025年6月11日差替基本分類表案を照合。最終告示付属xlsxは取得できず逐項照合未実施。ICD-11資料の画像取得も失敗したため抽出テキストで確認。国内2027年1月1日施行予定。",
+      "コードは教育用の代表例・上位分類を含み、自動変換表ではない。前期破水の24時間境界は版間の表記差があるため個別対応表を作らず、適用版の定義確認を求める。",
+      "PRACTICEのCASEは架空の教育場面。個別の給付・算定可否や自治体の助成条件は各担当機関に確認する。",
+      "HQ詳細仕様未確認のため暫定。既存ロットと問題本体・工程Cは変更しない。",
+      "ICD-10は国内2013年版準拠の内容例示表、ICD-11は2023年版に対応する2025年6月11日差替基本分類表案を照合した。厚生労働省の2026年告示（2027年1月1日施行予定）を確認したが、最終基本分類表xlsxの取得はできなかった。PDF画像取得にも失敗し、抽出テキストで照合した。",
+      "コードは代表例・上位分類を含む。対照コード未提示は掲載した比較で一対一の対応を示さない意図であり、対応コードが存在しないとの断定ではない。P07.1a/bは国内細分類。実際の分類には適用版の索引、包含・除外、主傷病選択規則等を確認する。",
+      "PRACTICEのCASEは架空の教育場面。制度は国内公的資料で確認した。自治体例は仙台市の例であり、全国共通の金額・給付条件として扱わない。個別算定や受給資格の審査は未実施。",
+      "問題V003と工程C、承認済み46記事は改変しない。HQ共通JSON仕様未確認のため従来ロットと同じ暫定形式を踏襲した。"
+    ],
+    "question_screening": [
+      {
+        "question_id": "10-690-01",
+        "topic": "胎児発育",
+        "article_ids": [
+          "C10-PR-001"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-690-02",
+        "topic": "妊娠による母体変化（循環・呼吸）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-690-03",
+        "topic": "妊娠による母体変化（腎・性器・内分泌）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-690-04",
+        "topic": "正常分娩（娩出力）",
+        "article_ids": [
+          "C10-ICD-013"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-690-05",
+        "topic": "正常分娩（三要素）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-692-01",
+        "topic": "正常分娩（分娩時期）",
+        "article_ids": [
+          "C10-PR-002"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-692-02",
+        "topic": "正常分娩（経過時間）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-692-03",
+        "topic": "異所性妊娠（着床部位）",
+        "article_ids": [
+          "C10-ICD-001"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-692-04",
+        "topic": "卵管妊娠（原因）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-692-05",
+        "topic": "卵管妊娠（経過）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-694-01",
+        "topic": "卵管妊娠（流産・破裂）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-694-02",
+        "topic": "卵管妊娠（症状）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-694-03",
+        "topic": "卵管妊娠（検査）",
+        "article_ids": [
+          "C10-PR-003"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-694-04",
+        "topic": "卵管妊娠（治療）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-694-05",
+        "topic": "卵巣妊娠",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-696-01",
+        "topic": "腹腔妊娠",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-696-02",
+        "topic": "頸管妊娠",
+        "article_ids": [
+          "C10-ICD-002"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-696-03",
+        "topic": "胞状奇胎（病理・分類）",
+        "article_ids": [
+          "C10-ICD-003"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-696-04",
+        "topic": "胞状奇胎（症状）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-696-05",
+        "topic": "胞状奇胎（検査）",
+        "article_ids": [
+          "C10-PR-004"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-698-01",
+        "topic": "胞状奇胎（経過管理）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-698-02",
+        "topic": "自然流産（胎児側要因）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-698-03",
+        "topic": "自然流産（母体側要因）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-698-04",
+        "topic": "自然流産（切迫・進行）",
+        "article_ids": [
+          "C10-ICD-004"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-698-05",
+        "topic": "自然流産（完全・不全）",
+        "article_ids": [
+          "C10-ICD-005",
+          "C10-PR-005"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-700-01",
+        "topic": "自然流産（稽留・遷延）",
+        "article_ids": [
+          "C10-ICD-006",
+          "C10-PR-006"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-700-02",
+        "topic": "自然流産（感染）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-700-03",
+        "topic": "自然流産（診断）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-700-04",
+        "topic": "自然流産（頸管無力症）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-700-05",
+        "topic": "妊娠高血圧症候群（基本概念）",
+        "article_ids": [
+          "C10-ICD-008"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-702-01",
+        "topic": "妊娠高血圧症候群（病型）",
+        "article_ids": [
+          "C10-ICD-007",
+          "C10-PR-007"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-702-02",
+        "topic": "妊娠高血圧症候群（病態）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-702-03",
+        "topic": "妊娠高血圧症候群（検査）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-702-04",
+        "topic": "HELLP症候群",
+        "article_ids": [
+          "C10-ICD-009"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-702-05",
+        "topic": "子癇",
+        "article_ids": [
+          "C10-ICD-010"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-704-01",
+        "topic": "妊娠高血圧症候群（治療）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-704-02",
+        "topic": "妊娠悪阻（臨床像）",
+        "article_ids": [
+          "C10-ICD-011",
+          "C10-PR-008"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-704-03",
+        "topic": "妊娠悪阻（神経合併症）",
+        "article_ids": [
+          "C10-PR-009"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-704-04",
+        "topic": "多胎妊娠（卵膜）",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-704-05",
+        "topic": "多胎妊娠（一卵性双胎）",
+        "article_ids": [
+          "C10-ICD-012",
+          "C10-PR-010"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-706-01",
+        "topic": "多胎妊娠の膜性分類",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-706-02",
+        "topic": "多胎妊娠の経過",
+        "article_ids": [
+          "C10-PR-011",
+          "C10-PR-012"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-706-03",
+        "topic": "双胎間輸血症候群",
+        "article_ids": [
+          "C10-ICD-014",
+          "C10-PR-013"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-706-04",
+        "topic": "双胎の一児死亡",
+        "article_ids": [
+          "C10-ICD-015"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-706-05",
+        "topic": "胎位・胎勢・胎向",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-708-01",
+        "topic": "骨盤位",
+        "article_ids": [
+          "C10-ICD-016"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-708-02",
+        "topic": "横位",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-708-03",
+        "topic": "分娩機序の第1回旋",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-708-04",
+        "topic": "分娩機序の第2回旋",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-708-05",
+        "topic": "分娩機序の第3・第4回旋",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-710-01",
+        "topic": "反屈位",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-710-02",
+        "topic": "後方後頭位",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-710-03",
+        "topic": "高在縦定位・低在横定位の鑑別",
+        "article_ids": [
+          "C10-ICD-017"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-710-04",
+        "topic": "児頭骨盤不均衡の病態",
+        "article_ids": [
+          "C10-ICD-018"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-710-05",
+        "topic": "児頭骨盤不均衡の診断と治療",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-712-01",
+        "topic": "羊水過多症の発生機序",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-712-02",
+        "topic": "羊水過多症の臨床像",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-712-03",
+        "topic": "羊水過多症の検査・処置",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-712-04",
+        "topic": "羊水過少症の原因",
+        "article_ids": [
+          "C10-ICD-019"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-712-05",
+        "topic": "羊水過少症の臨床所見",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-714-01",
+        "topic": "前期破水の定義",
+        "article_ids": [
+          "C10-ICD-020",
+          "C10-PR-014"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-714-02",
+        "topic": "前期破水の臨床像",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-714-03",
+        "topic": "前置胎盤の定義",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-714-04",
+        "topic": "前置胎盤の分類",
+        "article_ids": [
+          "C10-ICD-021"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-714-05",
+        "topic": "前置胎盤のリスク因子",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-716-01",
+        "topic": "前置胎盤の出血",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-716-02",
+        "topic": "前置胎盤の診断と分娩方法",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-716-03",
+        "topic": "常位胎盤早期剝離の病態",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-716-04",
+        "topic": "常位胎盤早期剝離の症状",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-716-05",
+        "topic": "常位胎盤早期剝離の検査・合併症",
+        "article_ids": [
+          "C10-ICD-022",
+          "C10-PR-015"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-718-01",
+        "topic": "常位胎盤早期剝離の治療",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-718-02",
+        "topic": "過期妊娠の診断と管理",
+        "article_ids": [
+          "C10-ICD-023",
+          "C10-PR-016"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-718-03",
+        "topic": "過期妊娠の影響",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-718-04",
+        "topic": "早産の定義",
+        "article_ids": [
+          "C10-ICD-024"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-718-05",
+        "topic": "早産の分類・原因",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-720-01",
+        "topic": "切迫早産の治療",
+        "article_ids": [
+          "C10-PR-017",
+          "C10-PR-018",
+          "C10-PR-019"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-720-02",
+        "topic": "微弱陣痛の分類",
+        "article_ids": [
+          "C10-ICD-025",
+          "C10-PR-020"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-720-03",
+        "topic": "微弱陣痛の原因",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-720-04",
+        "topic": "遷延分娩の原因",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-720-05",
+        "topic": "遷延分娩の経過",
+        "article_ids": [
+          "C10-ICD-026"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-722-01",
+        "topic": "遷延分娩の第2期",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-722-02",
+        "topic": "会陰裂傷の深達度",
+        "article_ids": [
+          "C10-ICD-027"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-722-03",
+        "topic": "会陰裂傷の発生と修復",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-722-04",
+        "topic": "子宮破裂",
+        "article_ids": [
+          "C10-ICD-028"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-722-05",
+        "topic": "頸管裂傷",
+        "article_ids": [
+          "C10-ICD-029"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-724-01",
+        "topic": "弛緩出血の症状",
+        "article_ids": [
+          "C10-ICD-030"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-724-02",
+        "topic": "弛緩出血の治療",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-724-03",
+        "topic": "単胎自然分娩",
+        "article_ids": [
+          "C10-ICD-031",
+          "C10-PR-021",
+          "C10-PR-022"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-724-04",
+        "topic": "産褥熱の感染経路",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-724-05",
+        "topic": "産褥熱の定義と症状",
+        "article_ids": [
+          "C10-ICD-032",
+          "C10-PR-023"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-726-01",
+        "topic": "産褥熱の治療",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-726-02",
+        "topic": "羊水塞栓症の発症",
+        "article_ids": [
+          "C10-ICD-033"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-726-03",
+        "topic": "羊水塞栓症の臨床像",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-726-04",
+        "topic": "低出生体重児の区分",
+        "article_ids": [
+          "C10-ICD-034",
+          "C10-PR-024",
+          "C10-PR-025"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-726-05",
+        "topic": "低出生体重児の発育評価",
+        "article_ids": [
+          "C10-ICD-035",
+          "C10-PR-026"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-728-01",
+        "topic": "新生児仮死の評価",
+        "article_ids": [
+          "C10-ICD-036"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-728-02",
+        "topic": "アプガー・スコアの採点",
+        "article_ids": [
+          "C10-PR-027"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-728-03",
+        "topic": "新生児呼吸窮迫症候群の病態",
+        "article_ids": [
+          "C10-ICD-037"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-728-04",
+        "topic": "新生児呼吸窮迫症候群の臨床像",
+        "article_ids": [
+          "C10-PR-028"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-728-05",
+        "topic": "新生児一過性多呼吸",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-730-01",
+        "topic": "新生児溶血性疾患の感作機序",
+        "article_ids": [
+          "C10-ICD-038"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-730-02",
+        "topic": "新生児溶血性疾患の病型",
+        "article_ids": [],
+        "status": "not_selected"
+      },
+      {
+        "question_id": "10-730-03",
+        "topic": "新生児溶血性疾患の検査・治療",
+        "article_ids": [
+          "C10-PR-029"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-730-04",
+        "topic": "核黄疸の病態と症状",
+        "article_ids": [
+          "C10-ICD-039"
+        ],
+        "status": "selected"
+      },
+      {
+        "question_id": "10-730-05",
+        "topic": "新生児黄疸",
+        "article_ids": [],
+        "status": "not_selected"
+      }
+    ]
+  }
+}

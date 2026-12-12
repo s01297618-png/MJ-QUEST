@@ -1,0 +1,4687 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 8,
+  "stage": "D",
+  "status": "pending_HQ_review",
+  "comments": [
+    {
+      "question_id": "08-473-04",
+      "chapter": 8,
+      "reference_pages": [
+        474
+      ],
+      "title": "ICD-11への国内移行",
+      "category": "分類版・国内運用",
+      "textbook_context": "原本は循環器疾患を臨床的に分類している。",
+      "icd_practice_comment": "ICD-11は国際的には2022年1月1日に発効した。日本の統計分類は2027年1月1日にICD-11（2023年版）準拠へ移行予定である。診療報酬・DPCの運用時期とは区別して確認する。",
+      "codes": [],
+      "practice_point": "統計の対象年月と使用分類版を記録し、異なる分類版の統計を単純比較しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類（ICD-11準拠）",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "告示・施行日・ICD-11概要",
+          "region": "日本"
+        },
+        {
+          "name": "WHO ICD-11 MMS リリース一覧",
+          "classification_version": "ICD-11 MMS",
+          "url": "https://icd.who.int/browse/releases/mms/en",
+          "locator": "2026-01・2023-01",
+          "region": "国際"
+        }
+      ],
+      "comment": "ICD-11は国際的には2022年1月1日に発効した。日本の統計分類は2027年1月1日にICD-11（2023年版）準拠へ移行予定である。診療報酬・DPCの運用時期とは区別して確認する。",
+      "display_title": "ICD 2026",
+      "point": "統計の対象年月と使用分類版を記録し、異なる分類版の統計を単純比較しない。"
+    },
+    {
+      "question_id": "08-473-05",
+      "chapter": 8,
+      "reference_pages": [
+        474
+      ],
+      "title": "心雑音は診断名とは限らない",
+      "category": "徴候と確定診断",
+      "textbook_context": "原本では心雑音の聴診分類を説明する。",
+      "icd_practice_comment": "原因疾患が未確定で心雑音とだけ記載されている場合、ICD-10ではR01.1（詳細不明の心雑音）が候補となる。弁膜症の確定診断がある場合はその病名を確認し、雑音から病名を推測して登録しない。",
+      "codes": [
+        "R01.1"
+      ],
+      "practice_point": "所見のみか確定診断か、医師の記録で区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類・R01の検索結果",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40?base_code=&form_build_id=form-KtgH7RvD6MTb3tC3rPK_RqEAdQHy7xcfRvR5-ZgsLfw&form_id=main_form&komokuSearchFlg=1&komokuSearchFlg_dummy=1&op=all_search&page=416&revision=03&search_kind=40&search_method=keyword&search_word=&searchboxShow1=1&searchboxShow2=0&searchboxShow3=0&source=m",
+          "locator": "R01.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "原因疾患が未確定で心雑音とだけ記載されている場合、ICD-10ではR01.1（詳細不明の心雑音）が候補となる。弁膜症の確定診断がある場合はその病名を確認し、雑音から病名を推測して登録しない。",
+      "display_title": "ICD 2026",
+      "point": "所見のみか確定診断か、医師の記録で区別する。"
+    },
+    {
+      "question_id": "08-475-05",
+      "chapter": 8,
+      "reference_pages": [
+        476
+      ],
+      "title": "心電図異常と疾患名",
+      "category": "検査所見",
+      "textbook_context": "原本は心電図で評価できる病態を説明している。",
+      "icd_practice_comment": "心電図に異常があっても原因疾患の診断がない場合は、心血管機能検査の異常所見R94.3が候補となる。ST変化だけから心筋梗塞を登録せず、医師の確定診断と検査結果を照合する。",
+      "codes": [
+        "R94.3"
+      ],
+      "practice_point": "検査報告と退院時診断を照合する。疑い病名の扱いは対象制度の規則を参照する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/R94.3",
+          "locator": "R94.3",
+          "region": "日本"
+        }
+      ],
+      "comment": "心電図に異常があっても原因疾患の診断がない場合は、心血管機能検査の異常所見R94.3が候補となる。ST変化だけから心筋梗塞を登録せず、医師の確定診断と検査結果を照合する。",
+      "display_title": "ICD 2026",
+      "point": "検査報告と退院時診断を照合する。疑い病名の扱いは対象制度の規則を参照する。"
+    },
+    {
+      "question_id": "08-479-02",
+      "chapter": 8,
+      "reference_pages": [
+        479,
+        480
+      ],
+      "title": "急性リウマチ熱と慢性弁膜症",
+      "category": "病期・合併症",
+      "textbook_context": "原本P479は急性リウマチ熱、P480は慢性リウマチ性心疾患を扱う。",
+      "icd_practice_comment": "急性リウマチ熱は心臓併発症の記載がなければI00、心臓併発症があればI01系を検討する（舞踏病はI02系）。活動性のないリウマチ性弁膜症はI05～I09の対象となる。急性期と慢性期を区別する。",
+      "codes": [
+        "I00",
+        "I01",
+        "I02",
+        "I05–I09"
+      ],
+      "practice_point": "心炎の有無・病変部位・活動性・舞踏病の有無を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD内容例示表 第IX章 循環器系の疾患",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.2–3 I00–I02、I05–I09",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I01.9",
+          "locator": "I01.9",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I02",
+          "locator": "I02",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性リウマチ熱は心臓併発症の記載がなければI00、心臓併発症があればI01系を検討する（舞踏病はI02系）。活動性のないリウマチ性弁膜症はI05～I09の対象となる。急性期と慢性期を区別する。",
+      "display_title": "ICD 2026",
+      "point": "心炎の有無・病変部位・活動性・舞踏病の有無を確認する。"
+    },
+    {
+      "question_id": "08-479-05",
+      "chapter": 8,
+      "reference_pages": [
+        480
+      ],
+      "title": "僧帽弁狭窄症の原因不詳時の分類",
+      "category": "原因別コード",
+      "textbook_context": "原本の見出しはリウマチ性I05.0と非リウマチ性I34.2を併記する。",
+      "icd_practice_comment": "単独の僧帽弁狭窄症は原因の記載がない場合もI05.0に分類される。非リウマチ性と明記されればI34.2、先天性なら別分類となる。I05.0というコードだけでリウマチ熱の既往が確定したとは判断できない。",
+      "codes": [
+        "I05.0",
+        "I34.2"
+      ],
+      "practice_point": "弁膜症の病因が診療録に記載されているか確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD内容例示表 第IX章 循環器系の疾患",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.3 I05の包含・除外、p.16 I34",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I34.2",
+          "locator": "I34.2",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I05",
+          "locator": "I05",
+          "region": "日本"
+        }
+      ],
+      "comment": "単独の僧帽弁狭窄症は原因の記載がない場合もI05.0に分類される。非リウマチ性と明記されればI34.2、先天性なら別分類となる。I05.0というコードだけでリウマチ熱の既往が確定したとは判断できない。",
+      "display_title": "ICD 2026",
+      "point": "弁膜症の病因が診療録に記載されているか確認する。"
+    },
+    {
+      "question_id": "08-481-04",
+      "chapter": 8,
+      "reference_pages": [
+        482
+      ],
+      "title": "僧帽弁逆流の原因不詳時の分類",
+      "category": "原因別コード",
+      "textbook_context": "原本はリウマチ性、僧帽弁逸脱、乳頭筋障害などの原因を列挙する。",
+      "icd_practice_comment": "単独の僧帽弁閉鎖不全症は原因不詳ならI34.0、リウマチ性と明示されればI05.1となる。僧帽弁狭窄症の原因不詳時とは分類の扱いが異なる。狭窄の合併や先天性の記載にも注意する。",
+      "codes": [
+        "I34.0",
+        "I05.1"
+      ],
+      "practice_point": "病名の語尾だけでなく原因、併存する弁病変を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD内容例示表 第IX章 循環器系の疾患",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.3 I05.1、p.16 I34.0の包含・除外",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I34.0",
+          "locator": "I34.0",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I05.1",
+          "locator": "I05.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "単独の僧帽弁閉鎖不全症は原因不詳ならI34.0、リウマチ性と明示されればI05.1となる。僧帽弁狭窄症の原因不詳時とは分類の扱いが異なる。狭窄の合併や先天性の記載にも注意する。",
+      "display_title": "ICD 2026",
+      "point": "病名の語尾だけでなく原因、併存する弁病変を確認する。"
+    },
+    {
+      "question_id": "08-483-02",
+      "chapter": 8,
+      "reference_pages": [
+        483,
+        484
+      ],
+      "title": "大動脈弁狭窄症と先天性病変",
+      "category": "原因別コード",
+      "textbook_context": "原本はリウマチ性、先天性、加齢による石灰化性の病態に触れる。",
+      "icd_practice_comment": "単独の大動脈弁狭窄症はI35.0、リウマチ性と明示されればI06.0、先天性大動脈弁狭窄症はQ23.0となる。高齢者の石灰化性狭窄と先天性の弁異常を病名記載から区別する。",
+      "codes": [
+        "I35.0",
+        "I06.0",
+        "Q23.0"
+      ],
+      "practice_point": "先天性弁異常と後天性狭窄が併記される場合は両者の記載を確認し、使用制度の規則に従う。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD内容例示表 第IX章 循環器系の疾患",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.4 I06.0、p.16 I35除外",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I35.0",
+          "locator": "I35.0",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I06.0",
+          "locator": "I06.0",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10基本分類別人口動態統計",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/dbview?sid=0003412029",
+          "locator": "Q23.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "単独の大動脈弁狭窄症はI35.0、リウマチ性と明示されればI06.0、先天性大動脈弁狭窄症はQ23.0となる。高齢者の石灰化性狭窄と先天性の弁異常を病名記載から区別する。",
+      "display_title": "ICD 2026",
+      "point": "先天性弁異常と後天性狭窄が併記される場合は両者の記載を確認し、使用制度の規則に従う。"
+    },
+    {
+      "question_id": "08-485-03",
+      "chapter": 8,
+      "reference_pages": [
+        485
+      ],
+      "title": "大動脈弁逆流と連合弁膜症",
+      "category": "合併病変",
+      "textbook_context": "原本は大動脈弁閉鎖不全症の原因を記載している。",
+      "icd_practice_comment": "大動脈弁閉鎖不全症は単独ならI35.1、リウマチ性ならI06.1が候補となる。僧帽弁疾患も合併し両者の原因が不詳の場合はI08.0を検討する。非リウマチ性の原因が明示された連合弁膜症は別扱いとなる。",
+      "codes": [
+        "I35.1",
+        "I06.1",
+        "I08.0"
+      ],
+      "practice_point": "病変が及ぶ弁の数と病因を確認する。I08を非リウマチ性連合弁膜症に一律適用しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD内容例示表 第IX章 循環器系の疾患",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.4 I06.1・I08.0、p.16 I35の除外",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I35.1",
+          "locator": "I35.1",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I06.1",
+          "locator": "I06.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "大動脈弁閉鎖不全症は単独ならI35.1、リウマチ性ならI06.1が候補となる。僧帽弁疾患も合併し両者の原因が不詳の場合はI08.0を検討する。非リウマチ性の原因が明示された連合弁膜症は別扱いとなる。",
+      "display_title": "ICD 2026",
+      "point": "病変が及ぶ弁の数と病因を確認する。I08を非リウマチ性連合弁膜症に一律適用しない。"
+    },
+    {
+      "question_id": "08-485-05",
+      "chapter": 8,
+      "reference_pages": [
+        484,
+        486
+      ],
+      "title": "同じ弁に狭窄と逆流がある場合",
+      "category": "複合コード",
+      "textbook_context": "原本は狭窄症と閉鎖不全症を別項目として説明する。",
+      "icd_practice_comment": "大動脈弁の狭窄と閉鎖不全が併存する場合、非リウマチ性ではI35.2、リウマチ性ではI06.2がある。同じ弁の二つの病変を別々の弁の連合弁膜症と混同しない。診療録で合併病変を確認する。",
+      "codes": [
+        "I35.2",
+        "I06.2"
+      ],
+      "practice_point": "単一弁の複合病変と複数弁の病変を区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I35.2",
+          "locator": "I35.2",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I06.2",
+          "locator": "I06.2",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD内容例示表 第IX章 循環器系の疾患",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.4 I06.2、p.16 I35.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "大動脈弁の狭窄と閉鎖不全が併存する場合、非リウマチ性ではI35.2、リウマチ性ではI06.2がある。同じ弁の二つの病変を別々の弁の連合弁膜症と混同しない。診療録で合併病変を確認する。",
+      "display_title": "ICD 2026",
+      "point": "単一弁の複合病変と複数弁の病変を区別する。"
+    },
+    {
+      "question_id": "08-487-02",
+      "chapter": 8,
+      "reference_pages": [
+        487,
+        488
+      ],
+      "title": "先天性と後天性の心室中隔欠損",
+      "category": "原因・合併症",
+      "textbook_context": "原本は先天性心室中隔欠損症をQ21.0として説明する。",
+      "icd_practice_comment": "先天性心室中隔欠損症はQ21.0である。急性心筋梗塞の続発合併症として心室中隔が破裂した場合はI23.2を検討する。心室間の交通という共通所見だけで先天性疾患に分類しない。",
+      "codes": [
+        "Q21.0",
+        "I23.2"
+      ],
+      "practice_point": "発症時期と心筋梗塞との因果関係を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/Q21.0",
+          "locator": "Q21.0",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD内容例示表 第XVII章 先天奇形、変形及び染色体異常",
+          "classification_version": "ICD-10",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou17.pdf",
+          "locator": "p.12 Q21の除外・Q21.0",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD-10（2013年版）準拠分類資料",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/content/11201000/000708057.pdf#page=10",
+          "locator": "p.10 I23.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "先天性心室中隔欠損症はQ21.0である。急性心筋梗塞の続発合併症として心室中隔が破裂した場合はI23.2を検討する。心室間の交通という共通所見だけで先天性疾患に分類しない。",
+      "display_title": "ICD 2026",
+      "point": "発症時期と心筋梗塞との因果関係を確認する。"
+    },
+    {
+      "question_id": "08-487-03",
+      "chapter": 8,
+      "reference_pages": [
+        488
+      ],
+      "title": "ICD-11では心室中隔欠損を細分",
+      "category": "ICD-11比較",
+      "textbook_context": "原本P488はKirklin分類を説明する。",
+      "icd_practice_comment": "ICD-10では先天性心室中隔欠損症をQ21.0に分類する。ICD-11 MMS 2023年版ではLA88.4配下に筋性部（LA88.40）や中心膜様部（LA88.41）などがある。欠損部位の記録がより重要になる。",
+      "codes": [
+        "Q21.0",
+        "LA88.4",
+        "LA88.40",
+        "LA88.41"
+      ],
+      "practice_point": "Kirklin分類の番号だけで新コードへ自動変換せず、欠損部位・病型の記載を確認する。国内告示表の個別コードとの照合は今後の課題。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat 疾病、傷害及び死因の統計分類（基本分類）ICD-10（2013年版）",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/Q21.0",
+          "locator": "Q21.0",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD専門委員会資料・WHO公表データ（2023年1月版）",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501114.pdf#page=144",
+          "locator": "p.144 LA88.4–LA88.41（和訳案）",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類（ICD-11準拠）",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "告示・施行日・ICD-11概要",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-10では先天性心室中隔欠損症をQ21.0に分類する。ICD-11 MMS 2023年版ではLA88.4配下に筋性部（LA88.40）や中心膜様部（LA88.41）などがある。欠損部位の記録がより重要になる。",
+      "display_title": "ICD 2026",
+      "point": "Kirklin分類の番号だけで新コードへ自動変換せず、欠損部位・病型の記載を確認する。国内告示表の個別コードとの照合は今後の課題。"
+    },
+    {
+      "question_id": "08-489-02",
+      "chapter": 8,
+      "reference_pages": [
+        489,
+        490
+      ],
+      "title": "一次孔欠損と二次孔欠損の分類",
+      "category": "形態別分類",
+      "textbook_context": "原本は心房中隔欠損の一次孔・二次孔と房室中隔欠損を扱う。",
+      "icd_practice_comment": "ICD-10では二次孔欠損と卵円孔開存はQ21.1に含まれるが、一次孔欠損はQ21.2に含まれる。同じ心房間交通でも分類が異なるため、心エコー報告の欠損部位を確認する。",
+      "codes": [
+        "Q21.1",
+        "Q21.2"
+      ],
+      "practice_point": "卵円孔開存と二次孔欠損は臨床的に別病態であり、同一コードでも同一疾患とみなさない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XVII章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou17.pdf",
+          "locator": "p.12 Q21.1・Q21.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-10では二次孔欠損と卵円孔開存はQ21.1に含まれるが、一次孔欠損はQ21.2に含まれる。同じ心房間交通でも分類が異なるため、心エコー報告の欠損部位を確認する。",
+      "display_title": "ICD 2026",
+      "point": "卵円孔開存と二次孔欠損は臨床的に別病態であり、同一コードでも同一疾患とみなさない。"
+    },
+    {
+      "question_id": "08-493-01",
+      "chapter": 8,
+      "reference_pages": [
+        493
+      ],
+      "title": "ファロー四徴症の細分化",
+      "category": "ICD-11比較",
+      "textbook_context": "原本はファロー四徴症の解剖学的特徴を示す。",
+      "icd_practice_comment": "ICD-10ではQ21.3に分類される。ICD-11 MMS 2023年版ではLA88.2の下に肺動脈閉鎖を伴う病型などが設けられている。手術記録や画像報告から心奇形の詳細を確認する。",
+      "codes": [
+        "Q21.3",
+        "LA88.2",
+        "LA88.21",
+        "LA88.22"
+      ],
+      "practice_point": "LA88.21は肺動脈閉鎖合併、LA88.22はさらに体肺側副血行路を伴う分類。国内施行後の正式表で再確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/Q21.3",
+          "locator": "Q21.3",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD専門委員会 ICD-11分類用語和訳案",
+          "classification_version": "ICD-11 MMS 2023（和訳案）",
+          "url": "https://www.mhlw.go.jp/content/10701000/001278085.pdf",
+          "locator": "p.135 LA88.2配下",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD-11準拠統計分類",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "国内施行日",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-10ではQ21.3に分類される。ICD-11 MMS 2023年版ではLA88.2の下に肺動脈閉鎖を伴う病型などが設けられている。手術記録や画像報告から心奇形の詳細を確認する。",
+      "display_title": "ICD 2026",
+      "point": "LA88.21は肺動脈閉鎖合併、LA88.22はさらに体肺側副血行路を伴う分類。国内施行後の正式表で再確認する。"
+    },
+    {
+      "question_id": "08-493-05",
+      "chapter": 8,
+      "reference_pages": [
+        494,
+        495
+      ],
+      "title": "アイゼンメンゲル症候群の分類確認",
+      "category": "分類資料の不整合",
+      "textbook_context": "原本は先天性短絡疾患に続発する肺高血圧と短絡逆転を扱う。",
+      "icd_practice_comment": "国内の公開内容例示表ではI27.8とQ21.8の参照先に不整合がある。WHO ICD-10では症候群と欠損を区別する。原疾患・肺高血圧の診断を記録し、使用する分類版で確定する。",
+      "codes": [],
+      "practice_point": "I27.8、Q21.8は比較候補であり確定コードではない。国内第IX章p.13と第XVII章p.12で相反する除外記載を確認。単一コードの採用は保留。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.13 I27.8",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XVII章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou17.pdf",
+          "locator": "p.12 Q21.8",
+          "region": "日本"
+        },
+        {
+          "name": "WHO ICD-10 2019 Q21",
+          "classification_version": "ICD-10 2019",
+          "url": "https://icd.who.int/browse10/2019/en/GetConcept?ConceptId=Q21",
+          "locator": "Q21.8の欠損と症候群の区別（検索取得抜粋）",
+          "region": "国際"
+        }
+      ],
+      "comment": "国内の公開内容例示表ではI27.8とQ21.8の参照先に不整合がある。WHO ICD-10では症候群と欠損を区別する。原疾患・肺高血圧の診断を記録し、使用する分類版で確定する。",
+      "display_title": "ICD 2026",
+      "point": "I27.8、Q21.8は比較候補であり確定コードではない。国内第IX章p.13と第XVII章p.12で相反する除外記載を確認。単一コードの採用は保留。"
+    },
+    {
+      "question_id": "08-495-05",
+      "chapter": 8,
+      "reference_pages": [
+        496
+      ],
+      "title": "高血圧性心疾患と心不全",
+      "category": "因果関係・合併症",
+      "textbook_context": "原本は高血圧による臓器障害を示す。",
+      "icd_practice_comment": "高血圧による心不全と診断されればI11.0、高血圧性心疾患で心不全を伴わない場合はI11.9が候補となる。高血圧と心不全の併存だけから因果関係を推測せず、医師の診断を確認する。",
+      "codes": [
+        "I11.0",
+        "I11.9"
+      ],
+      "practice_point": "心不全の有無と高血圧との関係を退院時診断で確認する。死因分類の選択規則とは区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.6 I11",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I11",
+          "locator": "I11",
+          "region": "日本"
+        }
+      ],
+      "comment": "高血圧による心不全と診断されればI11.0、高血圧性心疾患で心不全を伴わない場合はI11.9が候補となる。高血圧と心不全の併存だけから因果関係を推測せず、医師の診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "心不全の有無と高血圧との関係を退院時診断で確認する。死因分類の選択規則とは区別する。"
+    },
+    {
+      "question_id": "08-497-01",
+      "chapter": 8,
+      "reference_pages": [
+        496,
+        497
+      ],
+      "title": "高血圧性心腎疾患の組合せ",
+      "category": "合併症別分類",
+      "textbook_context": "原本は高血圧の臓器障害と原因分類を説明する。",
+      "icd_practice_comment": "高血圧性心疾患と高血圧性腎疾患を併せ持つ場合はI13系を検討する。心不全合併はI13.0、腎不全合併はI13.1、両方の合併はI13.2で区別する。単なる三疾患の併存とは区別する。",
+      "codes": [
+        "I13.0",
+        "I13.1",
+        "I13.2",
+        "I13.9"
+      ],
+      "practice_point": "心・腎疾患の高血圧との関係と、心不全・腎不全の診断を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.6–7 I13",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I13.2",
+          "locator": "I13.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "高血圧性心疾患と高血圧性腎疾患を併せ持つ場合はI13系を検討する。心不全合併はI13.0、腎不全合併はI13.1、両方の合併はI13.2で区別する。単なる三疾患の併存とは区別する。",
+      "display_title": "ICD 2026",
+      "point": "心・腎疾患の高血圧との関係と、心不全・腎不全の診断を確認する。"
+    },
+    {
+      "question_id": "08-497-02",
+      "chapter": 8,
+      "reference_pages": [
+        497
+      ],
+      "title": "内分泌性高血圧の原因疾患",
+      "category": "原因別分類",
+      "textbook_context": "原本は内分泌性高血圧の原因疾患を列挙する。",
+      "icd_practice_comment": "内分泌疾患による二次性高血圧はI15.2に分類される。原発性アルドステロン症などの原因疾患も診療録で確認する。血圧が高いという所見だけで本態性高血圧に分類しない。",
+      "codes": [
+        "I15.2",
+        "I10"
+      ],
+      "practice_point": "原因疾患と続発性高血圧を区別し、主傷病の選択は対象制度の規則に従う。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I15.2",
+          "locator": "I15.2",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.6–7 I10・I15",
+          "region": "日本"
+        }
+      ],
+      "comment": "内分泌疾患による二次性高血圧はI15.2に分類される。原発性アルドステロン症などの原因疾患も診療録で確認する。血圧が高いという所見だけで本態性高血圧に分類しない。",
+      "display_title": "ICD 2026",
+      "point": "原因疾患と続発性高血圧を区別し、主傷病の選択は対象制度の規則に従う。"
+    },
+    {
+      "question_id": "08-499-01",
+      "chapter": 8,
+      "reference_pages": [
+        499
+      ],
+      "title": "腎硬化症と腎不全の有無",
+      "category": "合併症別分類",
+      "textbook_context": "原本は腎硬化症の病態を説明する。",
+      "icd_practice_comment": "腎硬化症はI12に含まれる。腎不全を伴う場合はI12.0、伴わない場合はI12.9に分かれる。腎機能検査の数値だけから腎不全と確定せず、医師の診断や腎疾患の記載を確認する。",
+      "codes": [
+        "I12.0",
+        "I12.9"
+      ],
+      "practice_point": "腎硬化症と腎不全の確定診断を照合する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.6 I12",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I12.0",
+          "locator": "I12.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "腎硬化症はI12に含まれる。腎不全を伴う場合はI12.0、伴わない場合はI12.9に分かれる。腎機能検査の数値だけから腎不全と確定せず、医師の診断や腎疾患の記載を確認する。",
+      "display_title": "ICD 2026",
+      "point": "腎硬化症と腎不全の確定診断を照合する。"
+    },
+    {
+      "question_id": "08-499-02",
+      "chapter": 8,
+      "reference_pages": [
+        499
+      ],
+      "title": "腎性高血圧と高血圧性腎疾患",
+      "category": "原因と結果",
+      "textbook_context": "原本は腎硬化症と腎血管性高血圧を別に説明する。",
+      "icd_practice_comment": "腎動脈の狭窄が原因の高血圧はI15.0、その他の腎障害による二次性高血圧はI15.1である。高血圧が原因となる腎疾患はI12系であり、腎疾患と高血圧の因果関係の向きを区別する。",
+      "codes": [
+        "I15.0",
+        "I15.1",
+        "I12"
+      ],
+      "practice_point": "腎動脈狭窄の存在だけで腎血管性高血圧と決めず、診断名を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.6–7 I12・I15",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I15.0",
+          "locator": "I15.0",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I15.1",
+          "locator": "I15.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "腎動脈の狭窄が原因の高血圧はI15.0、その他の腎障害による二次性高血圧はI15.1である。高血圧が原因となる腎疾患はI12系であり、腎疾患と高血圧の因果関係の向きを区別する。",
+      "display_title": "ICD 2026",
+      "point": "腎動脈狭窄の存在だけで腎血管性高血圧と決めず、診断名を確認する。"
+    },
+    {
+      "question_id": "08-499-05",
+      "chapter": 8,
+      "reference_pages": [
+        500,
+        501
+      ],
+      "title": "起立性低血圧と薬剤性低血圧",
+      "category": "原因別分類",
+      "textbook_context": "原本は低血圧の病型と症状を扱う。",
+      "icd_practice_comment": "起立性低血圧はI95.1、薬物による低血圧はI95.2が候補となる。立ちくらみや血圧低値だけで病型を決めず、体位変化との関係や薬剤の関与について確定した診断を確認する。",
+      "codes": [
+        "I95.1",
+        "I95.2"
+      ],
+      "practice_point": "薬剤による有害作用の追加コードの必要性は別途分類規則で確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I95.1",
+          "locator": "I95.1",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I95.2",
+          "locator": "I95.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "起立性低血圧はI95.1、薬物による低血圧はI95.2が候補となる。立ちくらみや血圧低値だけで病型を決めず、体位変化との関係や薬剤の関与について確定した診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "薬剤による有害作用の追加コードの必要性は別途分類規則で確認する。"
+    },
+    {
+      "question_id": "08-501-03",
+      "chapter": 8,
+      "reference_pages": [
+        502
+      ],
+      "title": "狭心症の病型別コード",
+      "category": "病型別分類",
+      "textbook_context": "原本は労作性・異型・不安定狭心症などを区別する。",
+      "icd_practice_comment": "不安定狭心症はI20.0、冠攣縮性・異型狭心症はI20.1、労作性狭心症はI20.8、病型の記載がない狭心症はI20.9が候補となる。安静時の胸痛だけで異型狭心症と判断しない。",
+      "codes": [
+        "I20.0",
+        "I20.1",
+        "I20.8",
+        "I20.9"
+      ],
+      "practice_point": "狭心症の病型と冠攣縮の診断記載を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.7–8 I20",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I20.0",
+          "locator": "I20.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "不安定狭心症はI20.0、冠攣縮性・異型狭心症はI20.1、労作性狭心症はI20.8、病型の記載がない狭心症はI20.9が候補となる。安静時の胸痛だけで異型狭心症と判断しない。",
+      "display_title": "ICD 2026",
+      "point": "狭心症の病型と冠攣縮の診断記載を確認する。"
+    },
+    {
+      "question_id": "08-503-04",
+      "chapter": 8,
+      "reference_pages": [
+        504,
+        505
+      ],
+      "title": "急性心筋梗塞の部位と深達度",
+      "category": "部位・病型別分類",
+      "textbook_context": "原本は急性心筋梗塞の病態・検査を扱う。",
+      "icd_practice_comment": "急性貫壁性心筋梗塞は前壁I21.0、下壁I21.1など部位で分類し、急性心内膜下梗塞はI21.4となる。ICD-10（2013年版）の分類名は臨床のST上昇・非ST上昇という分類と同一ではない。",
+      "codes": [
+        "I21.0",
+        "I21.1",
+        "I21.2",
+        "I21.3",
+        "I21.4",
+        "I21.9"
+      ],
+      "practice_point": "梗塞部位・病型について確定診断を確認し、心電図だけから組織学的深達度を推定しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.8–9 I21",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I21.4",
+          "locator": "I21.4",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I21.9",
+          "locator": "I21.9",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性貫壁性心筋梗塞は前壁I21.0、下壁I21.1など部位で分類し、急性心内膜下梗塞はI21.4となる。ICD-10（2013年版）の分類名は臨床のST上昇・非ST上昇という分類と同一ではない。",
+      "display_title": "ICD 2026",
+      "point": "梗塞部位・病型について確定診断を確認し、心電図だけから組織学的深達度を推定しない。"
+    },
+    {
+      "question_id": "08-503-05",
+      "chapter": 8,
+      "reference_pages": [
+        504
+      ],
+      "title": "急性・再発性・陳旧性心筋梗塞",
+      "category": "発症時期・病期",
+      "textbook_context": "原本は急性心筋梗塞の症状を扱う。",
+      "icd_practice_comment": "疾病分類では急性心筋梗塞はI21系、前回の梗塞発症から28日以内の新たな梗塞はI22系、陳旧性心筋梗塞はI25.2となる。過去に梗塞歴があるというだけではI22に分類できない。",
+      "codes": [
+        "I21",
+        "I22",
+        "I25.2"
+      ],
+      "practice_point": "前回と今回の発症日、入院日、今回の診断を確認する。死因分類の期間・選択規則とは区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.7–9 I21・I22、p.8 I25.2への除外参照",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I22.0",
+          "locator": "I22.0",
+          "region": "日本"
+        },
+        {
+          "name": "e-Stat ICD-10（2013年版）基本分類",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.e-stat.go.jp/classifications/terms/40/03/I25.2",
+          "locator": "I25.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "疾病分類では急性心筋梗塞はI21系、前回の梗塞発症から28日以内の新たな梗塞はI22系、陳旧性心筋梗塞はI25.2となる。過去に梗塞歴があるというだけではI22に分類できない。",
+      "display_title": "ICD 2026",
+      "point": "前回と今回の発症日、入院日、今回の診断を確認する。死因分類の期間・選択規則とは区別する。"
+    },
+    {
+      "question_id": "08-505-03",
+      "chapter": 8,
+      "reference_pages": [
+        505,
+        506
+      ],
+      "title": "心筋梗塞に続発する機械的合併症",
+      "category": "原疾患・続発合併症",
+      "textbook_context": "原本は心筋梗塞の合併症を扱う。",
+      "icd_practice_comment": "急性心筋梗塞後の心室中隔破裂はI23.2、乳頭筋断裂はI23.5が候補となる。梗塞と同時に生じた病変や、梗塞との関係が明記されない病変はI23系の対象と区別する。",
+      "codes": [
+        "I23.2",
+        "I23.5",
+        "I51.0",
+        "I51.2"
+      ],
+      "practice_point": "心エコー・手術記録と医師の診断から、発症順序と因果関係を確認する。I51.0、I51.2は他の後天性中隔欠損・乳頭筋断裂との比較候補。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.10–11 I23、p.24 I51",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性心筋梗塞後の心室中隔破裂はI23.2、乳頭筋断裂はI23.5が候補となる。梗塞と同時に生じた病変や、梗塞との関係が明記されない病変はI23系の対象と区別する。",
+      "display_title": "ICD 2026",
+      "point": "心エコー・手術記録と医師の診断から、発症順序と因果関係を確認する。I51.0、I51.2は他の後天性中隔欠損・乳頭筋断裂との比較候補。"
+    },
+    {
+      "question_id": "08-507-03",
+      "chapter": 8,
+      "reference_pages": [
+        507,
+        508
+      ],
+      "title": "肺塞栓症と急性肺性心",
+      "category": "合併症の記載",
+      "textbook_context": "原本は肺塞栓に伴う右心負荷と臨床像を扱う。",
+      "icd_practice_comment": "肺塞栓症に急性肺性心の記載があればI26.0、記載がなければI26.9に分類する。右室拡大やショックの所見だけで急性肺性心と推定せず、医師の診断を確認する。",
+      "codes": [
+        "I26.0",
+        "I26.9"
+      ],
+      "practice_point": "急性肺性心の診断の有無が分類の分岐点。I26.9は右心負荷がないことを証明するコードではない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.12–13 I26",
+          "region": "日本"
+        }
+      ],
+      "comment": "肺塞栓症に急性肺性心の記載があればI26.0、記載がなければI26.9に分類する。右室拡大やショックの所見だけで急性肺性心と推定せず、医師の診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "急性肺性心の診断の有無が分類の分岐点。I26.9は右心負荷がないことを証明するコードではない。"
+    },
+    {
+      "question_id": "08-509-01",
+      "chapter": 8,
+      "reference_pages": [
+        508,
+        509
+      ],
+      "title": "原発性と続発性の肺高血圧",
+      "category": "原因別分類",
+      "textbook_context": "原本は特発性肺動脈性肺高血圧症を扱う。",
+      "icd_practice_comment": "原発性肺高血圧症はI27.0、その他の続発性肺高血圧症はI27.2に分類する。肺高血圧の血行動態だけで原発性と判断せず、心疾患や肺疾患などの原因診断を確認する。",
+      "codes": [
+        "I27.0",
+        "I27.2"
+      ],
+      "practice_point": "I27.2では必要に応じ原疾患の追加分類を検討する。現代の肺高血圧症の臨床群分類と単純な一対一対応ではない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.13 I27",
+          "region": "日本"
+        }
+      ],
+      "comment": "原発性肺高血圧症はI27.0、その他の続発性肺高血圧症はI27.2に分類する。肺高血圧の血行動態だけで原発性と判断せず、心疾患や肺疾患などの原因診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "I27.2では必要に応じ原疾患の追加分類を検討する。現代の肺高血圧症の臨床群分類と単純な一対一対応ではない。"
+    },
+    {
+      "question_id": "08-511-01",
+      "chapter": 8,
+      "reference_pages": [
+        511
+      ],
+      "title": "急性心膜炎の病因別分類",
+      "category": "病因別分類",
+      "textbook_context": "原本は急性心膜炎の検査を説明する。",
+      "icd_practice_comment": "急性非特異性特発性心膜炎はI30.0、感染性心膜炎はI30.1、詳細不明の急性心膜炎はI30.9となる。原因の記載がないだけでは、特発性心膜炎と確定してはならない。",
+      "codes": [
+        "I30.0",
+        "I30.1",
+        "I30.9"
+      ],
+      "practice_point": "病因の確定状況を確認する。急性リウマチ性心膜炎はI01.0、特定の原疾患に伴う心膜炎ではI32系も確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.13–15 I30・I32、p.2 I01.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性非特異性特発性心膜炎はI30.0、感染性心膜炎はI30.1、詳細不明の急性心膜炎はI30.9となる。原因の記載がないだけでは、特発性心膜炎と確定してはならない。",
+      "display_title": "ICD 2026",
+      "point": "病因の確定状況を確認する。急性リウマチ性心膜炎はI01.0、特定の原疾患に伴う心膜炎ではI32系も確認する。"
+    },
+    {
+      "question_id": "08-511-02",
+      "chapter": 8,
+      "reference_pages": [
+        511,
+        512
+      ],
+      "title": "慢性収縮性心膜炎と癒着性心膜炎",
+      "category": "病型別分類",
+      "textbook_context": "原本は慢性収縮性心膜炎の病態と治療を扱う。",
+      "icd_practice_comment": "慢性癒着性心膜炎はI31.0、慢性収縮性心膜炎はI31.1である。心膜の肥厚・癒着・石灰化が画像で認められても、収縮性心膜炎という診断の有無を確認して分類する。",
+      "codes": [
+        "I31.0",
+        "I31.1"
+      ],
+      "practice_point": "画像所見と血行動態に基づく臨床診断を区別する。リウマチ性と明示される場合はI09.2を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.14 I31、p.5 I09.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "慢性癒着性心膜炎はI31.0、慢性収縮性心膜炎はI31.1である。心膜の肥厚・癒着・石灰化が画像で認められても、収縮性心膜炎という診断の有無を確認して分類する。",
+      "display_title": "ICD 2026",
+      "point": "画像所見と血行動態に基づく臨床診断を区別する。リウマチ性と明示される場合はI09.2を確認する。"
+    },
+    {
+      "question_id": "08-511-04",
+      "chapter": 8,
+      "reference_pages": [
+        512,
+        513
+      ],
+      "title": "心タンポナーデと心膜液貯留",
+      "category": "版の違い・病態の区別",
+      "textbook_context": "原本は心膜液による心臓の圧迫と循環障害を扱う。",
+      "icd_practice_comment": "日本のICD-10（2013年版）では心タンポナーデはI31.9に含まれる。非炎症性心膜液貯留はI31.3であり、液体が貯留しているという画像所見だけでタンポナーデとは判断しない。",
+      "codes": [
+        "I31.9",
+        "I31.3"
+      ],
+      "practice_point": "海外の派生分類のコードを国内分類へ転記しない。急性心筋梗塞後の心膜血腫など原因が特定される場合は除外規定を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.14 I31",
+          "region": "日本"
+        }
+      ],
+      "comment": "日本のICD-10（2013年版）では心タンポナーデはI31.9に含まれる。非炎症性心膜液貯留はI31.3であり、液体が貯留しているという画像所見だけでタンポナーデとは判断しない。",
+      "display_title": "ICD 2026",
+      "point": "海外の派生分類のコードを国内分類へ転記しない。急性心筋梗塞後の心膜血腫など原因が特定される場合は除外規定を確認する。"
+    },
+    {
+      "question_id": "08-513-02",
+      "chapter": 8,
+      "reference_pages": [
+        514
+      ],
+      "title": "感染性心内膜炎と病原体情報",
+      "category": "追加コード",
+      "textbook_context": "原本は感染性心内膜炎の起因菌を扱う。",
+      "icd_practice_comment": "急性・亜急性の感染性心内膜炎はI33.0が基本となる。病原体の分類が必要な場合はB95～B97の追加コードを検討する。血液培養で検出された菌が起因菌かどうかを確認する。",
+      "codes": [
+        "I33.0",
+        "B95–B97"
+      ],
+      "practice_point": "培養報告と最終診断を照合する。単なる菌検出を起因菌と断定しない。特定感染症の剣印・星印分類は別途確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.15 I33.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性・亜急性の感染性心内膜炎はI33.0が基本となる。病原体の分類が必要な場合はB95～B97の追加コードを検討する。血液培養で検出された菌が起因菌かどうかを確認する。",
+      "display_title": "ICD 2026",
+      "point": "培養報告と最終診断を照合する。単なる菌検出を起因菌と断定しない。特定感染症の剣印・星印分類は別途確認する。"
+    },
+    {
+      "question_id": "08-513-01",
+      "chapter": 8,
+      "reference_pages": [
+        513
+      ],
+      "title": "カンジダ性心内膜炎と剣印・星印",
+      "category": "剣印・星印分類",
+      "textbook_context": "原本は感染性心内膜炎の病変形成を扱う。",
+      "icd_practice_comment": "カンジダ性心内膜炎ではB37.6†が原因疾患の分類となり、I39系＊で心内膜・心弁膜の障害を表す。星印コードだけでは原因疾患が表現されないため、両者の関係を確認する。",
+      "codes": [
+        "B37.6†",
+        "I39*"
+      ],
+      "practice_point": "罹患弁が特定されていれば対応するI39細分類を確認する。星印を単独で使用しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.18 I39",
+          "region": "日本"
+        }
+      ],
+      "comment": "カンジダ性心内膜炎ではB37.6†が原因疾患の分類となり、I39系＊で心内膜・心弁膜の障害を表す。星印コードだけでは原因疾患が表現されないため、両者の関係を確認する。",
+      "display_title": "ICD 2026",
+      "point": "罹患弁が特定されていれば対応するI39細分類を確認する。星印を単独で使用しない。"
+    },
+    {
+      "question_id": "08-515-01",
+      "chapter": 8,
+      "reference_pages": [
+        515
+      ],
+      "title": "原疾患に伴う心筋炎の分類",
+      "category": "剣印・星印分類",
+      "textbook_context": "原本は急性心筋炎の原因を扱う。",
+      "icd_practice_comment": "ムンプス心筋炎はB26.8†とI41.1＊の組合せで原因と心筋炎を表す。感染性心筋炎I40.0と区別し、特定の感染症に伴う心筋炎と診断されているかを確認する。",
+      "codes": [
+        "B26.8†",
+        "I41.1*",
+        "I40.0"
+      ],
+      "practice_point": "ウイルス感染の既往だけから因果関係を推定しない。病原体が不明の感染性心筋炎との違いを確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.18–19 I40・I41",
+          "region": "日本"
+        }
+      ],
+      "comment": "ムンプス心筋炎はB26.8†とI41.1＊の組合せで原因と心筋炎を表す。感染性心筋炎I40.0と区別し、特定の感染症に伴う心筋炎と診断されているかを確認する。",
+      "display_title": "ICD 2026",
+      "point": "ウイルス感染の既往だけから因果関係を推定しない。病原体が不明の感染性心筋炎との違いを確認する。"
+    },
+    {
+      "question_id": "08-515-05",
+      "chapter": 8,
+      "reference_pages": [
+        516,
+        517,
+        518,
+        519
+      ],
+      "title": "心筋症の形態と原因別分類",
+      "category": "病因別分類",
+      "textbook_context": "原本は心筋症の病型と二次性心筋疾患を扱う。",
+      "icd_practice_comment": "拡張型心筋症はI42.0、アルコール性心筋症はI42.6、虚血性心筋症はI25.5である。心室拡大や収縮低下という共通所見だけで拡張型心筋症に分類しない。",
+      "codes": [
+        "I42.0",
+        "I42.6",
+        "I25.5"
+      ],
+      "practice_point": "画像上の表現型と原因に基づく確定診断を区別する。飲酒歴や冠動脈病変の存在だけで原因を決めない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.19–20 I42、p.12 I25.5",
+          "region": "日本"
+        }
+      ],
+      "comment": "拡張型心筋症はI42.0、アルコール性心筋症はI42.6、虚血性心筋症はI25.5である。心室拡大や収縮低下という共通所見だけで拡張型心筋症に分類しない。",
+      "display_title": "ICD 2026",
+      "point": "画像上の表現型と原因に基づく確定診断を区別する。飲酒歴や冠動脈病変の存在だけで原因を決めない。"
+    },
+    {
+      "question_id": "08-517-03",
+      "chapter": 8,
+      "reference_pages": [
+        517,
+        518
+      ],
+      "title": "閉塞性と非閉塞性の肥大型心筋症",
+      "category": "病型別分類",
+      "textbook_context": "原本は肥大型心筋症の病態と病型を扱う。",
+      "icd_practice_comment": "閉塞性肥大型心筋症（HOCM）はI42.1、非閉塞性肥大型心筋症はI42.2に分類する。左室壁の肥厚だけで閉塞性と判断せず、流出路閉塞の評価と病型診断を確認する。",
+      "codes": [
+        "I42.1",
+        "I42.2"
+      ],
+      "practice_point": "安静時または誘発時の評価と医師の最終診断を参照する。大動脈弁狭窄による左室肥大とも区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.19 I42.1・I42.2、p.16 I35",
+          "region": "日本"
+        }
+      ],
+      "comment": "閉塞性肥大型心筋症（HOCM）はI42.1、非閉塞性肥大型心筋症はI42.2に分類する。左室壁の肥厚だけで閉塞性と判断せず、流出路閉塞の評価と病型診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "安静時または誘発時の評価と医師の最終診断を参照する。大動脈弁狭窄による左室肥大とも区別する。"
+    },
+    {
+      "question_id": "08-519-01",
+      "chapter": 8,
+      "reference_pages": [
+        519
+      ],
+      "title": "拘束型心筋症と心アミロイドーシス",
+      "category": "原因疾患・剣印星印",
+      "textbook_context": "原本は心室の拡張が障害される拘束型心筋症を扱う。",
+      "icd_practice_comment": "拘束型心筋症の詳細不明例はI42.5に含まれる。心アミロイドーシスと診断されていればE85系†とI43.1＊による分類を確認する。拘束性の血行動態だけで原因を決めない。",
+      "codes": [
+        "I42.5",
+        "E85.-†",
+        "I43.1*"
+      ],
+      "practice_point": "病理・画像などを踏まえた原因診断、アミロイドの型を確認する。E85系の細分類は確定診断に応じて選ぶ。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.19–20 I42.5・I43.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "拘束型心筋症の詳細不明例はI42.5に含まれる。心アミロイドーシスと診断されていればE85系†とI43.1＊による分類を確認する。拘束性の血行動態だけで原因を決めない。",
+      "display_title": "ICD 2026",
+      "point": "病理・画像などを踏まえた原因診断、アミロイドの型を確認する。E85系の細分類は確定診断に応じて選ぶ。"
+    },
+    {
+      "question_id": "08-519-04",
+      "chapter": 8,
+      "reference_pages": [
+        520
+      ],
+      "title": "左心不全の駆出率別分類とICD-11",
+      "category": "分類版の比較",
+      "textbook_context": "原本は左心不全の循環動態を示す。",
+      "icd_practice_comment": "ICD-10では左心不全はI50.1に含まれる。ICD-11 MMS 2023年版ではBD11.0～BD11.2で駆出率保持・中間域・低下を区別する。心不全の診断と左室駆出率の記載が重要になる。",
+      "codes": [
+        "I50.1",
+        "BD11.0",
+        "BD11.1",
+        "BD11.2"
+      ],
+      "practice_point": "日本の統計分類の移行予定は2027年1月1日。ICD-11の最終国内表と運用を確認し、駆出率だけで心不全の診断を付けない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.24 I50.1",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD専門委員会 ICD-11（2023年1月版）分類用語和訳案",
+          "classification_version": "ICD-11 MMS 2023（和訳案）",
+          "url": "https://www.mhlw.go.jp/content/10701000/001278085.pdf#page=77",
+          "locator": "PDF p.77 BD10–BD1Z（公開抽出表）",
+          "region": "日本・WHO"
+        },
+        {
+          "name": "厚生労働省 ICD-11準拠統計分類",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "国内施行日",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-10では左心不全はI50.1に含まれる。ICD-11 MMS 2023年版ではBD11.0～BD11.2で駆出率保持・中間域・低下を区別する。心不全の診断と左室駆出率の記載が重要になる。",
+      "display_title": "ICD 2026",
+      "point": "日本の統計分類の移行予定は2027年1月1日。ICD-11の最終国内表と運用を確認し、駆出率だけで心不全の診断を付けない。"
+    },
+    {
+      "question_id": "08-519-05",
+      "chapter": 8,
+      "reference_pages": [
+        520
+      ],
+      "title": "右心不全とうっ血性心不全",
+      "category": "病型・原因の記載",
+      "textbook_context": "原本は右心不全の循環動態を示す。",
+      "icd_practice_comment": "ICD-10（2013年版）のI50.0には左心不全に続発する右室不全が含まれる。ICD-11 MMS 2023年版では右心不全BD13、両心室不全BD14が設けられ、病型をより明示できる。",
+      "codes": [
+        "I50.0",
+        "BD13",
+        "BD14"
+      ],
+      "practice_point": "右心不全の原因と左心不全の有無を確認する。すべての右心不全をI50.0に分類できるわけではない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.24 I50.0",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD専門委員会 ICD-11（2023年1月版）分類用語和訳案",
+          "classification_version": "ICD-11 MMS 2023（和訳案）",
+          "url": "https://www.mhlw.go.jp/content/10701000/001278085.pdf#page=77",
+          "locator": "PDF p.77 BD10–BD1Z（公開抽出表）",
+          "region": "日本・WHO"
+        },
+        {
+          "name": "厚生労働省 ICD-11準拠統計分類",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "国内施行日",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-10（2013年版）のI50.0には左心不全に続発する右室不全が含まれる。ICD-11 MMS 2023年版では右心不全BD13、両心室不全BD14が設けられ、病型をより明示できる。",
+      "display_title": "ICD 2026",
+      "point": "右心不全の原因と左心不全の有無を確認する。すべての右心不全をI50.0に分類できるわけではない。"
+    },
+    {
+      "question_id": "08-523-03",
+      "chapter": 8,
+      "reference_pages": [
+        524
+      ],
+      "title": "期外収縮の発生部位と分類",
+      "category": "病型別分類",
+      "textbook_context": "原本は期外収縮の発生部位別分類を扱う。",
+      "icd_practice_comment": "心房性期外収縮はI49.1、房室接合部の早期脱分極はI49.2、心室性期外収縮はI49.3である。単に期外収縮と記載され発生部位が不明ならI49.4を検討する。",
+      "codes": [
+        "I49.1",
+        "I49.2",
+        "I49.3",
+        "I49.4"
+      ],
+      "practice_point": "心電図報告のPAC・PVCなどの略語は、確定診断と照合して部位を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.23 I49",
+          "region": "日本"
+        }
+      ],
+      "comment": "心房性期外収縮はI49.1、房室接合部の早期脱分極はI49.2、心室性期外収縮はI49.3である。単に期外収縮と記載され発生部位が不明ならI49.4を検討する。",
+      "display_title": "ICD 2026",
+      "point": "心電図報告のPAC・PVCなどの略語は、確定診断と照合して部位を確認する。"
+    },
+    {
+      "question_id": "08-523-04",
+      "chapter": 8,
+      "reference_pages": [
+        524
+      ],
+      "title": "房室ブロックの程度と病型",
+      "category": "病型別分類",
+      "textbook_context": "原本の不整脈分類表は第1～3度と第2度の病型を扱う。",
+      "icd_practice_comment": "第1度房室ブロックはI44.0、第2度はI44.1、完全房室ブロックはI44.2である。第2度のウェンケバッハ型とモビッツII型は臨床上異なるが、ICD-10では同じI44.1に分類される。",
+      "codes": [
+        "I44.0",
+        "I44.1",
+        "I44.2",
+        "I44.3"
+      ],
+      "practice_point": "病型の記載は同じコードでも保存する。程度不明の房室ブロックはI44.3を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.20 I44",
+          "region": "日本"
+        }
+      ],
+      "comment": "第1度房室ブロックはI44.0、第2度はI44.1、完全房室ブロックはI44.2である。第2度のウェンケバッハ型とモビッツII型は臨床上異なるが、ICD-10では同じI44.1に分類される。",
+      "display_title": "ICD 2026",
+      "point": "病型の記載は同じコードでも保存する。程度不明の房室ブロックはI44.3を確認する。"
+    },
+    {
+      "question_id": "08-525-01",
+      "chapter": 8,
+      "reference_pages": [
+        524,
+        525
+      ],
+      "title": "心房細動・粗動の病型別コード",
+      "category": "病型別分類",
+      "textbook_context": "原本は心房細動・粗動などの不整脈を扱う。",
+      "icd_practice_comment": "発作性心房細動はI48.0、持続性はI48.1、慢性はI48.2である。定型心房粗動はI48.3、非定型はI48.4となる。心房細動の病型が未記載ならI48.9を検討する。",
+      "codes": [
+        "I48.0",
+        "I48.1",
+        "I48.2",
+        "I48.3",
+        "I48.4",
+        "I48.9"
+      ],
+      "practice_point": "抗凝固薬やアブレーションの有無から病型を推測せず、診療録に明示された病型を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.22–23 I48",
+          "region": "日本"
+        }
+      ],
+      "comment": "発作性心房細動はI48.0、持続性はI48.1、慢性はI48.2である。定型心房粗動はI48.3、非定型はI48.4となる。心房細動の病型が未記載ならI48.9を検討する。",
+      "display_title": "ICD 2026",
+      "point": "抗凝固薬やアブレーションの有無から病型を推測せず、診療録に明示された病型を確認する。"
+    },
+    {
+      "question_id": "08-525-03",
+      "chapter": 8,
+      "reference_pages": [
+        524,
+        525
+      ],
+      "title": "WPW症候群と発作性頻拍",
+      "category": "病態別分類",
+      "textbook_context": "原本は副伝導路によるWPW症候群を扱う。",
+      "icd_practice_comment": "WPW症候群はI45.6の早期興奮症候群に含まれる。房室回帰性頻拍（AVRT）はI47.1の上室性頻拍に含まれる。副伝導路の病態と実際に発生した頻拍の診断を区別して確認する。",
+      "codes": [
+        "I45.6",
+        "I47.1"
+      ],
+      "practice_point": "両者は比較候補であり、常に二つのコードを同時付与するという意味ではない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.21–22 I45.6・I47.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "WPW症候群はI45.6の早期興奮症候群に含まれる。房室回帰性頻拍（AVRT）はI47.1の上室性頻拍に含まれる。副伝導路の病態と実際に発生した頻拍の診断を区別して確認する。",
+      "display_title": "ICD 2026",
+      "point": "両者は比較候補であり、常に二つのコードを同時付与するという意味ではない。"
+    },
+    {
+      "question_id": "08-527-01",
+      "chapter": 8,
+      "reference_pages": [
+        527,
+        528
+      ],
+      "title": "くも膜下出血の出血源と外傷性",
+      "category": "部位・原因別分類",
+      "textbook_context": "原本は脳動脈瘤破裂などによるくも膜下出血を説明する。",
+      "icd_practice_comment": "前交通動脈からのくも膜下出血はI60.2、後交通動脈からはI60.3となる。非外傷性の後天性未破裂脳動脈瘤はI67.1、外傷性くも膜下出血はS06.6であり、別の分類である。",
+      "codes": [
+        "I60.2",
+        "I60.3",
+        "I67.1",
+        "S06.6"
+      ],
+      "practice_point": "画像報告・手術記録で責任動脈と破裂の有無を、受傷歴と医師の診断で外傷性を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.26 I60、p.29 I67.1",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XIX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou19.pdf",
+          "locator": "p.11 S06.6",
+          "region": "日本"
+        }
+      ],
+      "comment": "前交通動脈からのくも膜下出血はI60.2、後交通動脈からはI60.3となる。非外傷性の後天性未破裂脳動脈瘤はI67.1、外傷性くも膜下出血はS06.6であり、別の分類である。",
+      "display_title": "ICD 2026",
+      "point": "画像報告・手術記録で責任動脈と破裂の有無を、受傷歴と医師の診断で外傷性を確認する。"
+    },
+    {
+      "question_id": "08-527-04",
+      "chapter": 8,
+      "reference_pages": [
+        528
+      ],
+      "title": "脳内出血の部位別分類",
+      "category": "部位別分類",
+      "textbook_context": "原本は被殻・視床・橋・小脳などの出血部位と症状を扱う。",
+      "icd_practice_comment": "非外傷性脳内出血はI61系で、深部の大脳半球出血はI61.0、皮質出血はI61.1、脳幹出血はI61.3、小脳出血はI61.4となる。部位が不明ならI61.9を検討する。",
+      "codes": [
+        "I61.0",
+        "I61.1",
+        "I61.3",
+        "I61.4",
+        "I61.9"
+      ],
+      "practice_point": "片麻痺や意識障害だけから出血部位を推定しない。CT・MRIの所見と確定診断を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.27 I61",
+          "region": "日本"
+        }
+      ],
+      "comment": "非外傷性脳内出血はI61系で、深部の大脳半球出血はI61.0、皮質出血はI61.1、脳幹出血はI61.3、小脳出血はI61.4となる。部位が不明ならI61.9を検討する。",
+      "display_title": "ICD 2026",
+      "point": "片麻痺や意識障害だけから出血部位を推定しない。CT・MRIの所見と確定診断を確認する。"
+    },
+    {
+      "question_id": "08-529-02",
+      "chapter": 8,
+      "reference_pages": [
+        529
+      ],
+      "title": "外傷性と非外傷性の硬膜下血腫",
+      "category": "外因の有無",
+      "textbook_context": "原本は急性・慢性硬膜下血腫と外傷歴を扱う。",
+      "icd_practice_comment": "外傷性硬膜下出血はS06.5、非外傷性硬膜下出血はI62.0に分類する。急性か慢性かだけで両者を分けることはできない。転倒歴と血腫との因果関係を医師の診断で確認する。",
+      "codes": [
+        "S06.5",
+        "I62.0"
+      ],
+      "practice_point": "受傷日、発症日、医師が判断した外傷との関連を確認する。外傷性では適用される外因分類の規則も確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.27 I62.0",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XIX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou19.pdf",
+          "locator": "p.11 S06.5",
+          "region": "日本"
+        }
+      ],
+      "comment": "外傷性硬膜下出血はS06.5、非外傷性硬膜下出血はI62.0に分類する。急性か慢性かだけで両者を分けることはできない。転倒歴と血腫との因果関係を医師の診断で確認する。",
+      "display_title": "ICD 2026",
+      "point": "受傷日、発症日、医師が判断した外傷との関連を確認する。外傷性では適用される外因分類の規則も確認する。"
+    },
+    {
+      "question_id": "08-529-03",
+      "chapter": 8,
+      "reference_pages": [
+        530
+      ],
+      "title": "脳梗塞の責任血管と閉塞機序",
+      "category": "病因・部位別分類",
+      "textbook_context": "原本は脳血栓・脳塞栓とラクナ梗塞などを扱う。",
+      "icd_practice_comment": "脳実質外動脈の血栓性梗塞はI63.0、塞栓性はI63.1である。脳動脈ではそれぞれI63.3、I63.4となる。病型名だけで責任血管が特定できない場合は、診療録で確認する。",
+      "codes": [
+        "I63.0",
+        "I63.1",
+        "I63.2",
+        "I63.3",
+        "I63.4",
+        "I63.5",
+        "I63.9"
+      ],
+      "practice_point": "血栓・塞栓・機序不明の区別と責任血管を確認する。脳実質外動脈は本分類で頚・椎骨・脳底動脈を含む。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.27–28 I63",
+          "region": "日本"
+        }
+      ],
+      "comment": "脳実質外動脈の血栓性梗塞はI63.0、塞栓性はI63.1である。脳動脈ではそれぞれI63.3、I63.4となる。病型名だけで責任血管が特定できない場合は、診療録で確認する。",
+      "display_title": "ICD 2026",
+      "point": "血栓・塞栓・機序不明の区別と責任血管を確認する。脳実質外動脈は本分類で頚・椎骨・脳底動脈を含む。"
+    },
+    {
+      "question_id": "08-529-04",
+      "chapter": 8,
+      "reference_pages": [
+        530
+      ],
+      "title": "血管狭窄と脳梗塞の区別",
+      "category": "梗塞の有無",
+      "textbook_context": "原本は脳梗塞の血管支配領域と症状を説明する。",
+      "icd_practice_comment": "脳梗塞を生じていない頚動脈狭窄はI65.2、中大脳動脈狭窄はI66.0である。これらが脳梗塞の原因となった場合はI63系を検討する。血管の狭窄だけで脳梗塞と分類しない。",
+      "codes": [
+        "I65.2",
+        "I66.0",
+        "I63"
+      ],
+      "practice_point": "血管画像の狭窄所見と脳実質の梗塞の診断、両者の因果関係を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.28–29 I63・I65・I66",
+          "region": "日本"
+        }
+      ],
+      "comment": "脳梗塞を生じていない頚動脈狭窄はI65.2、中大脳動脈狭窄はI66.0である。これらが脳梗塞の原因となった場合はI63系を検討する。血管の狭窄だけで脳梗塞と分類しない。",
+      "display_title": "ICD 2026",
+      "point": "血管画像の狭窄所見と脳実質の梗塞の診断、両者の因果関係を確認する。"
+    },
+    {
+      "question_id": "08-529-05",
+      "chapter": 8,
+      "reference_pages": [
+        530
+      ],
+      "title": "ICD-11での虚血性脳卒中の病因分類",
+      "category": "ICD-11との比較",
+      "textbook_context": "原本は脳梗塞の発症機序を説明する。",
+      "icd_practice_comment": "ICD-11では脳血管疾患が神経系の第8章へ移る。2023年版では心原性塞栓による虚血性脳卒中は8B11.20、小動脈閉塞によるものは8B11.3で、病因がより直接的に表される。",
+      "codes": [
+        "8B11.20",
+        "8B11.3",
+        "I63"
+      ],
+      "practice_point": "ICD-11の例はWHO 2023年版和訳案による。臨床病型や診療録の原因診断を確認する。国内統計施行は2027年1月1日予定であり、診療報酬の切替とは区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD-11（2023年1月版）の分類の表記に用いる用語の和訳案",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/content/10701000/001278085.pdf#page=57",
+          "locator": "p.57 8B11",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 ICD-10からICD-11へ（脳血管疾患の移動）",
+          "classification_version": "ICD-11 概要",
+          "url": "https://www.mhlw.go.jp/content/10701000/001249919.pdf#page=14",
+          "locator": "p.14",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類（ICD-11準拠）",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "第1節・施行予定",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-11では脳血管疾患が神経系の第8章へ移る。2023年版では心原性塞栓による虚血性脳卒中は8B11.20、小動脈閉塞によるものは8B11.3で、病因がより直接的に表される。",
+      "display_title": "ICD 2026",
+      "point": "ICD-11の例はWHO 2023年版和訳案による。臨床病型や診療録の原因診断を確認する。国内統計施行は2027年1月1日予定であり、診療報酬の切替とは区別する。"
+    },
+    {
+      "question_id": "08-531-01",
+      "chapter": 8,
+      "reference_pages": [
+        531
+      ],
+      "title": "脳卒中後遺症と急性期疾患の区別",
+      "category": "続発・後遺症",
+      "textbook_context": "原本は脳梗塞の急性期治療と慢性期の管理を扱う。",
+      "icd_practice_comment": "脳梗塞の後遺症はI69.3、脳内出血の後遺症はI69.1で原因を表す。後遺症と明記されれば発症1年未満でも対象となり得る。発症からの期間だけで慢性脳血管疾患をI69系にしない。",
+      "codes": [
+        "I69.3",
+        "I69.1",
+        "I63",
+        "I61"
+      ],
+      "practice_point": "残存する麻痺・失語などの病態と原因疾患、現在の治療対象を確認する。I69は原因を示す分類で、主傷病の選定は適用する規則に従う。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.30 I69 注記",
+          "region": "日本"
+        }
+      ],
+      "comment": "脳梗塞の後遺症はI69.3、脳内出血の後遺症はI69.1で原因を表す。後遺症と明記されれば発症1年未満でも対象となり得る。発症からの期間だけで慢性脳血管疾患をI69系にしない。",
+      "display_title": "ICD 2026",
+      "point": "残存する麻痺・失語などの病態と原因疾患、現在の治療対象を確認する。I69は原因を示す分類で、主傷病の選定は適用する規則に従う。"
+    },
+    {
+      "question_id": "08-531-02",
+      "chapter": 8,
+      "reference_pages": [
+        531
+      ],
+      "title": "高血圧性脳症と高血圧性脳出血",
+      "category": "病態の区別",
+      "textbook_context": "原本は高血圧性脳症を脳梗塞と区別して扱う。",
+      "icd_practice_comment": "高血圧性脳症はI67.4であり、高血圧に伴う脳内出血はI61系である。血圧が高い患者の意識障害を一律に高血圧性脳症と扱わず、画像所見と確定診断を確認する。",
+      "codes": [
+        "I67.4",
+        "I61"
+      ],
+      "practice_point": "高血圧の存在を別途表す必要がある場合はI60–I69冒頭の追加分類の注記を参照する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.26 I60–I69 注記、p.27 I61、p.29 I67.4",
+          "region": "日本"
+        }
+      ],
+      "comment": "高血圧性脳症はI67.4であり、高血圧に伴う脳内出血はI61系である。血圧が高い患者の意識障害を一律に高血圧性脳症と扱わず、画像所見と確定診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "高血圧の存在を別途表す必要がある場合はI60–I69冒頭の追加分類の注記を参照する。"
+    },
+    {
+      "question_id": "08-531-04",
+      "chapter": 8,
+      "reference_pages": [
+        532
+      ],
+      "title": "粥状硬化の部位による分類",
+      "category": "部位別分類・除外",
+      "textbook_context": "原本は動脈硬化の病態を扱う。",
+      "icd_practice_comment": "大動脈の粥状硬化はI70.0、四肢動脈はI70.2である。冠動脈の粥状硬化はI25.1、脳動脈はI67.2に分類される。同じ動脈硬化でも病変部位によって別の分類に属する。",
+      "codes": [
+        "I70.0",
+        "I70.2",
+        "I25.1",
+        "I67.2"
+      ],
+      "practice_point": "病変部位を確認する。四肢動脈では壊疽の有無を示す任意の補足分類も内容例示表にある。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.31 I70 の除外・補足分類",
+          "region": "日本"
+        }
+      ],
+      "comment": "大動脈の粥状硬化はI70.0、四肢動脈はI70.2である。冠動脈の粥状硬化はI25.1、脳動脈はI67.2に分類される。同じ動脈硬化でも病変部位によって別の分類に属する。",
+      "display_title": "ICD 2026",
+      "point": "病変部位を確認する。四肢動脈では壊疽の有無を示す任意の補足分類も内容例示表にある。"
+    },
+    {
+      "question_id": "08-533-02",
+      "chapter": 8,
+      "reference_pages": [
+        533
+      ],
+      "title": "大動脈解離の臨床分類とICD",
+      "category": "臨床分類との違い",
+      "textbook_context": "原本はStanford分類とDeBakey分類を説明する。",
+      "icd_practice_comment": "国内ICD-10（2013年版）では大動脈解離は各部位ともI71.0であり、Stanford A型とB型でコードは分かれない。臨床的な病型の違いは治療に重要なので、診療録に残す。",
+      "codes": [
+        "I71.0"
+      ],
+      "practice_point": "解離性大動脈瘤の破裂もI71.0の包含。海外の派生版にある細分コードを国内分類に転記しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.32 I71.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "国内ICD-10（2013年版）では大動脈解離は各部位ともI71.0であり、Stanford A型とB型でコードは分かれない。臨床的な病型の違いは治療に重要なので、診療録に残す。",
+      "display_title": "ICD 2026",
+      "point": "解離性大動脈瘤の破裂もI71.0の包含。海外の派生版にある細分コードを国内分類に転記しない。"
+    },
+    {
+      "question_id": "08-535-01",
+      "chapter": 8,
+      "reference_pages": [
+        534,
+        535
+      ],
+      "title": "大動脈瘤の部位と破裂の記載",
+      "category": "部位・破裂別分類",
+      "textbook_context": "原本は胸部・腹部大動脈瘤の検査と治療を扱う。",
+      "icd_practice_comment": "胸部大動脈瘤は破裂性I71.1、破裂の記載がなければI71.2である。腹部はそれぞれI71.3、I71.4となる。破裂の記載がないコードは、未破裂が確認されたことと同義ではない。",
+      "codes": [
+        "I71.1",
+        "I71.2",
+        "I71.3",
+        "I71.4"
+      ],
+      "practice_point": "部位と破裂の記載を確認する。胸腹部に及ぶ場合はI71.5・I71.6も確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.32 I71",
+          "region": "日本"
+        }
+      ],
+      "comment": "胸部大動脈瘤は破裂性I71.1、破裂の記載がなければI71.2である。腹部はそれぞれI71.3、I71.4となる。破裂の記載がないコードは、未破裂が確認されたことと同義ではない。",
+      "display_title": "ICD 2026",
+      "point": "部位と破裂の記載を確認する。胸腹部に及ぶ場合はI71.5・I71.6も確認する。"
+    },
+    {
+      "question_id": "08-535-02",
+      "chapter": 8,
+      "reference_pages": [
+        535,
+        536
+      ],
+      "title": "レイノー病とレイノー現象",
+      "category": "病因と分類の違い",
+      "textbook_context": "原本はレイノー病の症状とバージャー病を説明する。",
+      "icd_practice_comment": "ICD-10のI73.0にはレイノー病と続発性レイノー現象の両方が含まれる。バージャー病はI73.1である。レイノー現象の分類だけでは背景疾患がないことを意味しない。",
+      "codes": [
+        "I73.0",
+        "I73.1"
+      ],
+      "practice_point": "原発性か続発性か、膠原病などの背景疾患が診断されているかを確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.33 I73",
+          "region": "日本"
+        }
+      ],
+      "comment": "ICD-10のI73.0にはレイノー病と続発性レイノー現象の両方が含まれる。バージャー病はI73.1である。レイノー現象の分類だけでは背景疾患がないことを意味しない。",
+      "display_title": "ICD 2026",
+      "point": "原発性か続発性か、膠原病などの背景疾患が診断されているかを確認する。"
+    },
+    {
+      "question_id": "08-535-05",
+      "chapter": 8,
+      "reference_pages": [
+        536,
+        537
+      ],
+      "title": "動脈塞栓症と閉塞部位",
+      "category": "部位別分類・除外",
+      "textbook_context": "原本は動脈塞栓症・血栓症の病態と検査を扱う。",
+      "icd_practice_comment": "上肢動脈の塞栓・血栓症はI74.2、下肢はI74.3、腸骨動脈はI74.5となる。一方、肺動脈や脳動脈などの塞栓症はI74系の除外対象である。閉塞した動脈を確認する。",
+      "codes": [
+        "I74.2",
+        "I74.3",
+        "I74.5",
+        "I26",
+        "I63",
+        "I66"
+      ],
+      "practice_point": "塞栓源ではなく、塞栓が生じた部位と臓器障害の診断を確認する。脳血管では梗塞の有無も必要。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.34 I74",
+          "region": "日本"
+        }
+      ],
+      "comment": "上肢動脈の塞栓・血栓症はI74.2、下肢はI74.3、腸骨動脈はI74.5となる。一方、肺動脈や脳動脈などの塞栓症はI74系の除外対象である。閉塞した動脈を確認する。",
+      "display_title": "ICD 2026",
+      "point": "塞栓源ではなく、塞栓が生じた部位と臓器障害の診断を確認する。脳血管では梗塞の有無も必要。"
+    },
+    {
+      "question_id": "08-537-03",
+      "chapter": 8,
+      "reference_pages": [
+        537,
+        538
+      ],
+      "title": "血栓性静脈炎と深部静脈血栓症",
+      "category": "病変部位",
+      "textbook_context": "原本は血栓性静脈炎と静脈血栓症の病態を扱う。",
+      "icd_practice_comment": "下肢表在静脈の血栓性静脈炎はI80.0、大腿静脈はI80.1、その他の下肢深部静脈はI80.2に分類する。単に下肢静脈血栓症と記載され部位が不明ならI80.3を検討する。",
+      "codes": [
+        "I80.0",
+        "I80.1",
+        "I80.2",
+        "I80.3"
+      ],
+      "practice_point": "超音波報告と確定病名を照合して表在・深部、具体的な血管を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.37 I80",
+          "region": "日本"
+        }
+      ],
+      "comment": "下肢表在静脈の血栓性静脈炎はI80.0、大腿静脈はI80.1、その他の下肢深部静脈はI80.2に分類する。単に下肢静脈血栓症と記載され部位が不明ならI80.3を検討する。",
+      "display_title": "ICD 2026",
+      "point": "超音波報告と確定病名を照合して表在・深部、具体的な血管を確認する。"
+    },
+    {
+      "question_id": "08-537-04",
+      "chapter": 8,
+      "reference_pages": [
+        538
+      ],
+      "title": "門脈血栓症と門脈炎",
+      "category": "病態の区別",
+      "textbook_context": "原本は門脈血栓症の背景疾患を説明する。",
+      "icd_practice_comment": "門脈血栓症はI81で、門脈閉塞も含まれる。一方、門脈の静脈炎はK75.1に分類される。門脈に病変があるという共通点だけではコードを決定できない。炎症性病変か血栓性閉塞かを確認する。",
+      "codes": [
+        "I81",
+        "K75.1"
+      ],
+      "practice_point": "感染性病変を伴う場合は診断名と病態を照会し、除外規則を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.37 I81",
+          "region": "日本"
+        }
+      ],
+      "comment": "門脈血栓症はI81で、門脈閉塞も含まれる。一方、門脈の静脈炎はK75.1に分類される。門脈に病変があるという共通点だけではコードを決定できない。炎症性病変か血栓性閉塞かを確認する。",
+      "display_title": "ICD 2026",
+      "point": "感染性病変を伴う場合は診断名と病態を照会し、除外規則を確認する。"
+    },
+    {
+      "question_id": "08-537-05",
+      "chapter": 8,
+      "reference_pages": [
+        538
+      ],
+      "title": "肝臓の流入血管と流出血管",
+      "category": "病変部位",
+      "textbook_context": "原本はバッド・キアリ症候群の肝静脈流出障害を説明する。",
+      "icd_practice_comment": "バッド・キアリ症候群はI82.0、門脈血栓症はI81に分類される。肝臓の静脈系の病変でも、肝静脈流出障害と門脈の閉塞は異なる。腹水や門脈圧亢進のみで両者を区別しない。",
+      "codes": [
+        "I82.0",
+        "I81"
+      ],
+      "practice_point": "画像報告と医師の診断から障害血管を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "pp.37–38 I81・I82.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "バッド・キアリ症候群はI82.0、門脈血栓症はI81に分類される。肝臓の静脈系の病変でも、肝静脈流出障害と門脈の閉塞は異なる。腹水や門脈圧亢進のみで両者を区別しない。",
+      "display_title": "ICD 2026",
+      "point": "画像報告と医師の診断から障害血管を確認する。"
+    },
+    {
+      "question_id": "08-539-02",
+      "chapter": 8,
+      "reference_pages": [
+        539,
+        540
+      ],
+      "title": "下肢静脈瘤と潰瘍・炎症",
+      "category": "合併症",
+      "textbook_context": "原本は下肢静脈瘤の静脈弁不全と皮膚症状を扱う。",
+      "icd_practice_comment": "下肢静脈瘤は潰瘍合併がI83.0、炎症合併がI83.1、両者の合併がI83.2、いずれも伴わないものがI83.9となる。皮膚の潰瘍や炎症が静脈瘤に関連するか、診断記載を確認する。",
+      "codes": [
+        "I83.0",
+        "I83.1",
+        "I83.2",
+        "I83.9"
+      ],
+      "practice_point": "潰瘍の原因を糖尿病性・動脈性などと区別する。妊娠・産褥に伴うものは別分類。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.38 I83",
+          "region": "日本"
+        }
+      ],
+      "comment": "下肢静脈瘤は潰瘍合併がI83.0、炎症合併がI83.1、両者の合併がI83.2、いずれも伴わないものがI83.9となる。皮膚の潰瘍や炎症が静脈瘤に関連するか、診断記載を確認する。",
+      "display_title": "ICD 2026",
+      "point": "潰瘍の原因を糖尿病性・動脈性などと区別する。妊娠・産褥に伴うものは別分類。"
+    },
+    {
+      "question_id": "08-539-05",
+      "chapter": 8,
+      "reference_pages": [
+        540
+      ],
+      "title": "痔核は循環器系から消化器系へ",
+      "category": "分類改訂",
+      "textbook_context": "原本P540では痔核をI84として扱う。",
+      "icd_practice_comment": "原本の痔核はI84だが、国内で2017年に適用されたICD-10（2013年版）ではK64へ移った。第1～4度はK64.0～K64.3で、脱肛の有無や還納の状態によって区別する。",
+      "codes": [
+        "K64.0",
+        "K64.1",
+        "K64.2",
+        "K64.3",
+        "K64.5",
+        "K64.9"
+      ],
+      "practice_point": "病期や肛門周囲静脈血栓症の診断を確認する。旧I84を現行コードとして使わない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XI章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou11.pdf",
+          "locator": "K64（痔核及び肛門周囲静脈血栓症）",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 第4回疾病、傷害及び死因分類部会議事録（2014年3月24日）",
+          "classification_version": "ICD-10 2013 改訂説明",
+          "url": "https://www.mhlw.go.jp/stf/shingi/0000044446.html",
+          "locator": "No.195 K64",
+          "region": "日本"
+        }
+      ],
+      "comment": "原本の痔核はI84だが、国内で2017年に適用されたICD-10（2013年版）ではK64へ移った。第1～4度はK64.0～K64.3で、脱肛の有無や還納の状態によって区別する。",
+      "display_title": "ICD 2026",
+      "point": "病期や肛門周囲静脈血栓症の診断を確認する。旧I84を現行コードとして使わない。"
+    },
+    {
+      "question_id": "08-541-01",
+      "chapter": 8,
+      "reference_pages": [
+        541
+      ],
+      "title": "肝疾患に伴う食道静脈瘤と二重分類",
+      "category": "剣印・星印",
+      "textbook_context": "原本は肝硬変に伴う門脈圧亢進と食道静脈瘤を説明する。",
+      "icd_practice_comment": "食道静脈瘤は出血の有無でI85.0とI85.9に分かれる。肝硬変などに伴う場合は原因疾患の剣印コードと、非出血性I98.2＊または出血性I98.3＊の組合せを確認する。",
+      "codes": [
+        "I85.0",
+        "I85.9",
+        "I98.2*",
+        "I98.3*",
+        "K74.-†"
+      ],
+      "practice_point": "肝疾患との因果関係と、静脈瘤自体からの出血かどうかを確認する。比較コードをすべて同時に付与するわけではない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "pp.39,42 I85・I98.2・I98.3",
+          "region": "日本"
+        }
+      ],
+      "comment": "食道静脈瘤は出血の有無でI85.0とI85.9に分かれる。肝硬変などに伴う場合は原因疾患の剣印コードと、非出血性I98.2＊または出血性I98.3＊の組合せを確認する。",
+      "display_title": "ICD 2026",
+      "point": "肝疾患との因果関係と、静脈瘤自体からの出血かどうかを確認する。比較コードをすべて同時に付与するわけではない。"
+    },
+    {
+      "question_id": "08-541-04",
+      "chapter": 8,
+      "reference_pages": [
+        542
+      ],
+      "title": "上大静脈症候群と大静脈血栓症",
+      "category": "病態・原因",
+      "textbook_context": "原本は上大静脈の圧迫・閉塞に伴う症状を扱う。",
+      "icd_practice_comment": "上大静脈症候群はI87.1に含まれ、大静脈の血栓症はI82.2に分類される。症候群の名称だけでは腫瘍による圧迫か血栓による閉塞かを特定できない。原因疾患と血管病変を確認する。",
+      "codes": [
+        "I87.1",
+        "I82.2"
+      ],
+      "practice_point": "腫瘍やカテーテル関連血栓など、原因の診断記録を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "pp.38–39 I82.2・I87.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "上大静脈症候群はI87.1に含まれ、大静脈の血栓症はI82.2に分類される。症候群の名称だけでは腫瘍による圧迫か血栓による閉塞かを特定できない。原因疾患と血管病変を確認する。",
+      "display_title": "ICD 2026",
+      "point": "腫瘍やカテーテル関連血栓など、原因の診断記録を確認する。"
+    },
+    {
+      "question_id": "08-547-05",
+      "chapter": 8,
+      "reference_pages": [
+        548
+      ],
+      "title": "副鼻腔炎の急性・慢性と部位",
+      "category": "病変部位・病期",
+      "textbook_context": "原本は急性副鼻腔炎の症状と病変部位を扱う。",
+      "icd_practice_comment": "急性上顎洞炎はJ01.0、前頭洞炎はJ01.1、篩骨洞炎はJ01.2、蝶形骨洞炎はJ01.3となる。慢性副鼻腔炎はJ32系であり、部位に加え急性・慢性の診断記載が分類に関わる。",
+      "codes": [
+        "J01.0",
+        "J01.1",
+        "J01.2",
+        "J01.3",
+        "J32.-"
+      ],
+      "practice_point": "複数洞の病変は汎副鼻腔炎J01.4とその他の複数洞病変J01.8を区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.2–3 J01、J32への除外",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性上顎洞炎はJ01.0、前頭洞炎はJ01.1、篩骨洞炎はJ01.2、蝶形骨洞炎はJ01.3となる。慢性副鼻腔炎はJ32系であり、部位に加え急性・慢性の診断記載が分類に関わる。",
+      "display_title": "ICD 2026",
+      "point": "複数洞の病変は汎副鼻腔炎J01.4とその他の複数洞病変J01.8を区別する。"
+    },
+    {
+      "question_id": "08-549-02",
+      "chapter": 8,
+      "reference_pages": [
+        549
+      ],
+      "title": "インフルエンザウイルスとインフルエンザ菌",
+      "category": "病原体・合併症",
+      "textbook_context": "原本はインフルエンザウイルスによる感染症を説明する。",
+      "icd_practice_comment": "インフルエンザに伴う肺炎はウイルス同定状況によりJ10.0やJ11.0を検討する。J09に該当する特定ウイルスは別扱いである。インフルエンザ菌による肺炎は細菌感染症のJ14となる。",
+      "codes": [
+        "J09",
+        "J10.0",
+        "J11.0",
+        "J14"
+      ],
+      "practice_point": "ウイルスと細菌を混同せず、検査結果と医師の診断、肺炎との関係を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.6–8 J09・J10・J11・J14",
+          "region": "日本"
+        }
+      ],
+      "comment": "インフルエンザに伴う肺炎はウイルス同定状況によりJ10.0やJ11.0を検討する。J09に該当する特定ウイルスは別扱いである。インフルエンザ菌による肺炎は細菌感染症のJ14となる。",
+      "display_title": "ICD 2026",
+      "point": "ウイルスと細菌を混同せず、検査結果と医師の診断、肺炎との関係を確認する。"
+    },
+    {
+      "question_id": "08-549-05",
+      "chapter": 8,
+      "reference_pages": [
+        550
+      ],
+      "title": "誤嚥性肺炎は外的因子による肺疾患",
+      "category": "発症機序",
+      "textbook_context": "原本は誤嚥性肺炎を肺炎の発症機序の一つとして扱う。",
+      "icd_practice_comment": "誤嚥性肺炎はJ69.0に含まれ、病原体不詳の肺炎J18.9とは分類が異なる。食物や胃内容物の誤嚥に伴う肺障害が対象となる。嚥下障害があるという所見だけで誤嚥性肺炎と推定しない。",
+      "codes": [
+        "J69.0",
+        "J18.9"
+      ],
+      "practice_point": "誤嚥と肺炎の因果関係を確認する。新生児吸引や麻酔関連の病態には別分類がある。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.10–11,26–27 J18・J69",
+          "region": "日本"
+        }
+      ],
+      "comment": "誤嚥性肺炎はJ69.0に含まれ、病原体不詳の肺炎J18.9とは分類が異なる。食物や胃内容物の誤嚥に伴う肺障害が対象となる。嚥下障害があるという所見だけで誤嚥性肺炎と推定しない。",
+      "display_title": "ICD 2026",
+      "point": "誤嚥と肺炎の因果関係を確認する。新生児吸引や麻酔関連の病態には別分類がある。"
+    },
+    {
+      "question_id": "08-551-03",
+      "chapter": 8,
+      "reference_pages": [
+        551,
+        552
+      ],
+      "title": "ウイルス性肺炎と原因ウイルス",
+      "category": "病原体",
+      "textbook_context": "原本はウイルス肺炎の特徴と検査を説明する。",
+      "icd_practice_comment": "RSウイルス肺炎はJ12.1、アデノウイルス肺炎はJ12.0、ウイルス性と診断され種類が不明ならJ12.9となる。インフルエンザに伴う肺炎はJ12系から除外され、J09～J11を確認する。",
+      "codes": [
+        "J12.0",
+        "J12.1",
+        "J12.9",
+        "J09",
+        "J10.0",
+        "J11.0"
+      ],
+      "practice_point": "ウイルス検出と肺炎の原因診断を区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.6–8 J09–J12",
+          "region": "日本"
+        }
+      ],
+      "comment": "RSウイルス肺炎はJ12.1、アデノウイルス肺炎はJ12.0、ウイルス性と診断され種類が不明ならJ12.9となる。インフルエンザに伴う肺炎はJ12系から除外され、J09～J11を確認する。",
+      "display_title": "ICD 2026",
+      "point": "ウイルス検出と肺炎の原因診断を区別する。"
+    },
+    {
+      "question_id": "08-551-04",
+      "chapter": 8,
+      "reference_pages": [
+        550,
+        552
+      ],
+      "title": "細菌性肺炎と病原体不詳の肺炎",
+      "category": "病原体・診断の詳細度",
+      "textbook_context": "原本は細菌性肺炎の臨床症状を扱う。",
+      "icd_practice_comment": "肺炎球菌性肺炎はJ13、細菌性肺炎で菌種不明ならJ15.9、病原体も細菌性かどうかも不明の肺炎はJ18系となる。肺炎とだけ記載され、病型も不明ならJ18.9を検討する。",
+      "codes": [
+        "J13",
+        "J15.9",
+        "J18.9"
+      ],
+      "practice_point": "抗菌薬の使用だけで細菌性肺炎と判断せず、診断名と微生物検査を照合する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.8–11 J13・J15・J18",
+          "region": "日本"
+        }
+      ],
+      "comment": "肺炎球菌性肺炎はJ13、細菌性肺炎で菌種不明ならJ15.9、病原体も細菌性かどうかも不明の肺炎はJ18系となる。肺炎とだけ記載され、病型も不明ならJ18.9を検討する。",
+      "display_title": "ICD 2026",
+      "point": "抗菌薬の使用だけで細菌性肺炎と判断せず、診断名と微生物検査を照合する。"
+    },
+    {
+      "question_id": "08-553-01",
+      "chapter": 8,
+      "reference_pages": [
+        553
+      ],
+      "title": "MRSA肺炎と薬剤耐性の追加コード",
+      "category": "追加コード",
+      "textbook_context": "原本はMRSA肺炎の耐性と治療を扱う。",
+      "icd_practice_comment": "MRSA肺炎はブドウ球菌による肺炎J15.2を基礎とし、耐性情報を表す必要がある場合はU82.1を追加する。U82.1は耐性の補助コードであり、肺炎の診断コードに代えて使用しない。",
+      "codes": [
+        "J15.2",
+        "U82.1"
+      ],
+      "practice_point": "培養での菌の検出、耐性判定、医師による肺炎の原因菌の確定を区別する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.9 J15.2",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XXII章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou22.pdf",
+          "locator": "p.24 U82–U85、U82.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "MRSA肺炎はブドウ球菌による肺炎J15.2を基礎とし、耐性情報を表す必要がある場合はU82.1を追加する。U82.1は耐性の補助コードであり、肺炎の診断コードに代えて使用しない。",
+      "display_title": "ICD 2026",
+      "point": "培養での菌の検出、耐性判定、医師による肺炎の原因菌の確定を区別する。"
+    },
+    {
+      "question_id": "08-555-01",
+      "chapter": 8,
+      "reference_pages": [
+        554,
+        555
+      ],
+      "title": "非定型肺炎と病原体別分類",
+      "category": "病原体",
+      "textbook_context": "原本はマイコプラズマ肺炎とクラミジア肺炎を別項目で扱う。",
+      "icd_practice_comment": "マイコプラズマ肺炎はJ15.7、クラミジア肺炎はJ16.0に分類される。臨床上は非定型肺炎としてまとめられることがあるが、疾病分類では別項目となる。症状だけで原因菌を推定しない。",
+      "codes": [
+        "J15.7",
+        "J16.0"
+      ],
+      "practice_point": "オウム病はA70で、J16の除外項目であることにも注意する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.9 J15.7、J16.0、J16の除外",
+          "region": "日本"
+        }
+      ],
+      "comment": "マイコプラズマ肺炎はJ15.7、クラミジア肺炎はJ16.0に分類される。臨床上は非定型肺炎としてまとめられることがあるが、疾病分類では別項目となる。症状だけで原因菌を推定しない。",
+      "display_title": "ICD 2026",
+      "point": "オウム病はA70で、J16の除外項目であることにも注意する。"
+    },
+    {
+      "question_id": "08-555-04",
+      "chapter": 8,
+      "reference_pages": [
+        556,
+        557
+      ],
+      "title": "肺アスペルギルス症の病型と二重分類",
+      "category": "病型・剣印星印",
+      "textbook_context": "原本は肺炎様病変型、菌球型、アレルギー型を説明する。",
+      "icd_practice_comment": "侵襲性肺アスペルギルス症はB44.0、その他の肺アスペルギルス症はB44.1である。アスペルギルスによる肺炎にはJ17.2＊の対応がある。菌球やアレルギー病変を一律に肺炎として扱わない。",
+      "codes": [
+        "B44.0",
+        "B44.1",
+        "J17.2*"
+      ],
+      "practice_point": "侵襲性か、肺炎を呈するかを確定診断で確認する。J17.2＊を単独の原因疾患コードとして使用しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第I章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou01.pdf",
+          "locator": "p.61 B44.0–B44.1",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.10 J17.2＊",
+          "region": "日本"
+        }
+      ],
+      "comment": "侵襲性肺アスペルギルス症はB44.0、その他の肺アスペルギルス症はB44.1である。アスペルギルスによる肺炎にはJ17.2＊の対応がある。菌球やアレルギー病変を一律に肺炎として扱わない。",
+      "display_title": "ICD 2026",
+      "point": "侵襲性か、肺炎を呈するかを確定診断で確認する。J17.2＊を単独の原因疾患コードとして使用しない。"
+    },
+    {
+      "question_id": "08-557-03",
+      "chapter": 8,
+      "reference_pages": [
+        558
+      ],
+      "title": "クリプトコックス症の病変部位",
+      "category": "病変部位・剣印星印",
+      "textbook_context": "原本は肺病変と髄膜炎の合併を扱う。",
+      "icd_practice_comment": "肺クリプトコックス症はB45.0、脳クリプトコックス症はB45.1、播種性はB45.7となる。クリプトコックス性髄膜炎にはB45.1†とG02.1＊の対応がある。肺病変だけから播種性と推定しない。",
+      "codes": [
+        "B45.0",
+        "B45.1",
+        "B45.7",
+        "B45.1†",
+        "G02.1*"
+      ],
+      "practice_point": "髄液検査結果、感染部位、播種性との診断記載を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第I章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou01.pdf",
+          "locator": "p.61 B45",
+          "region": "日本"
+        }
+      ],
+      "comment": "肺クリプトコックス症はB45.0、脳クリプトコックス症はB45.1、播種性はB45.7となる。クリプトコックス性髄膜炎にはB45.1†とG02.1＊の対応がある。肺病変だけから播種性と推定しない。",
+      "display_title": "ICD 2026",
+      "point": "髄液検査結果、感染部位、播種性との診断記載を確認する。"
+    },
+    {
+      "question_id": "08-557-05",
+      "chapter": 8,
+      "reference_pages": [
+        558
+      ],
+      "title": "カンジダ検出と肺カンジダ症",
+      "category": "確定診断・剣印星印",
+      "textbook_context": "原本は肺カンジダ症を内因性真菌症として扱う。",
+      "icd_practice_comment": "肺カンジダ症はB37.1で、カンジダによる肺炎にはJ17.2＊の対応がある。ただし喀痰からのカンジダ検出は気道定着を示すことが多い。培養陽性だけで肺カンジダ症の確定病名を登録しない。",
+      "codes": [
+        "B37.1",
+        "J17.2*"
+      ],
+      "practice_point": "感染と定着を区別した医師の判断、病理所見などを確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第I章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou01.pdf",
+          "locator": "p.58 B37.1",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.10 J17.2＊",
+          "region": "日本"
+        },
+        {
+          "name": "IDSA Clinical Practice Guideline for the Management of Candidiasis 2016",
+          "classification_version": "臨床指針2016（分類表ではない）",
+          "url": "https://www.idsociety.org/practice-guideline/candidiasis/",
+          "locator": "Section IX, recommendation 58",
+          "region": "米国"
+        }
+      ],
+      "comment": "肺カンジダ症はB37.1で、カンジダによる肺炎にはJ17.2＊の対応がある。ただし喀痰からのカンジダ検出は気道定着を示すことが多い。培養陽性だけで肺カンジダ症の確定病名を登録しない。",
+      "display_title": "ICD 2026",
+      "point": "感染と定着を区別した医師の判断、病理所見などを確認する。"
+    },
+    {
+      "question_id": "08-559-02",
+      "chapter": 8,
+      "reference_pages": [
+        559
+      ],
+      "title": "RSウイルス感染と病変部位",
+      "category": "病変部位",
+      "textbook_context": "原本は急性気管支炎と急性細気管支炎を区別する。",
+      "icd_practice_comment": "RSウイルスによる急性気管支炎はJ20.5、急性細気管支炎はJ21.0である。急性細気管支炎でもヒト・メタニューモウイルスならJ21.1となる。病原体と炎症部位の両方が分類に必要となる。",
+      "codes": [
+        "J20.5",
+        "J21.0",
+        "J21.1"
+      ],
+      "practice_point": "ウイルス検査結果と確定診断を照合する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.12 J20.5、J21.0–J21.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "RSウイルスによる急性気管支炎はJ20.5、急性細気管支炎はJ21.0である。急性細気管支炎でもヒト・メタニューモウイルスならJ21.1となる。病原体と炎症部位の両方が分類に必要となる。",
+      "display_title": "ICD 2026",
+      "point": "ウイルス検査結果と確定診断を照合する。"
+    },
+    {
+      "question_id": "08-561-02",
+      "chapter": 8,
+      "reference_pages": [
+        561,
+        562
+      ],
+      "title": "COPDの急性増悪と下気道感染",
+      "category": "合併症",
+      "textbook_context": "原本はCOPDの病態と慢性気管支炎を扱う。",
+      "icd_practice_comment": "COPDに急性下気道感染症を伴う場合はJ44.0、詳細不明の急性増悪はJ44.1、詳細不明のCOPDはJ44.9である。抗菌薬の使用だけから感染症合併と判断しない。",
+      "codes": [
+        "J44.0",
+        "J44.1",
+        "J44.9"
+      ],
+      "practice_point": "感染症名と増悪の診断を確認する。J44.0にはインフルエンザ合併の除外規定がある。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.22 J44.0–J44.9",
+          "region": "日本"
+        }
+      ],
+      "comment": "COPDに急性下気道感染症を伴う場合はJ44.0、詳細不明の急性増悪はJ44.1、詳細不明のCOPDはJ44.9である。抗菌薬の使用だけから感染症合併と判断しない。",
+      "display_title": "ICD 2026",
+      "point": "感染症名と増悪の診断を確認する。J44.0にはインフルエンザ合併の除外規定がある。"
+    },
+    {
+      "question_id": "08-561-03",
+      "chapter": 8,
+      "reference_pages": [
+        562
+      ],
+      "title": "慢性気管支炎と閉塞性気道疾患",
+      "category": "病型",
+      "textbook_context": "原本は慢性気管支炎の症状による定義を示す。",
+      "icd_practice_comment": "単純性慢性気管支炎はJ41.0、粘液膿性はJ41.1、詳細不明はJ42に分類する。閉塞性慢性気管支炎はJ44系に含まれる。長期間の咳や痰だけで閉塞性の病型を確定しない。",
+      "codes": [
+        "J41.0",
+        "J41.1",
+        "J42",
+        "J44.-"
+      ],
+      "practice_point": "気道閉塞の評価と医師の診断名を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.20–22 J41–J44",
+          "region": "日本"
+        }
+      ],
+      "comment": "単純性慢性気管支炎はJ41.0、粘液膿性はJ41.1、詳細不明はJ42に分類する。閉塞性慢性気管支炎はJ44系に含まれる。長期間の咳や痰だけで閉塞性の病型を確定しない。",
+      "display_title": "ICD 2026",
+      "point": "気道閉塞の評価と医師の診断名を確認する。"
+    },
+    {
+      "question_id": "08-563-02",
+      "chapter": 8,
+      "reference_pages": [
+        563
+      ],
+      "title": "肺気腫の病型と分類",
+      "category": "病型",
+      "textbook_context": "原本は肺気腫の画像所見を説明する。",
+      "icd_practice_comment": "汎小葉性肺気腫はJ43.1、中心小葉性はJ43.2、詳細不明はJ43.9である。慢性閉塞性気管支炎を伴う肺気腫はJ44系の対象となる。CTの低吸収域だけで病型を決定しない。",
+      "codes": [
+        "J43.1",
+        "J43.2",
+        "J43.9",
+        "J44.-"
+      ],
+      "practice_point": "CTの病型記載と確定診断、慢性閉塞性気管支炎の合併を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.20–21 J43、J44",
+          "region": "日本"
+        }
+      ],
+      "comment": "汎小葉性肺気腫はJ43.1、中心小葉性はJ43.2、詳細不明はJ43.9である。慢性閉塞性気管支炎を伴う肺気腫はJ44系の対象となる。CTの低吸収域だけで病型を決定しない。",
+      "display_title": "ICD 2026",
+      "point": "CTの病型記載と確定診断、慢性閉塞性気管支炎の合併を確認する。"
+    },
+    {
+      "question_id": "08-565-02",
+      "chapter": 8,
+      "reference_pages": [
+        565
+      ],
+      "title": "喘息のアレルギー性と病型別分類",
+      "category": "病型",
+      "textbook_context": "原本はアトピー型・感染型・混合型を扱う。",
+      "icd_practice_comment": "アレルギー性喘息はJ45.0、非アレルギー性喘息はJ45.1、混合型はJ45.8、詳細不明はJ45.9となる。感染を契機に発作を起こしたという情報だけで非アレルギー性とは判断しない。",
+      "codes": [
+        "J45.0",
+        "J45.1",
+        "J45.8",
+        "J45.9"
+      ],
+      "practice_point": "病型の確定診断とアレルギー評価を確認し、旧版の感染型と機械的に対応させない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.22–23 J45",
+          "region": "日本"
+        }
+      ],
+      "comment": "アレルギー性喘息はJ45.0、非アレルギー性喘息はJ45.1、混合型はJ45.8、詳細不明はJ45.9となる。感染を契機に発作を起こしたという情報だけで非アレルギー性とは判断しない。",
+      "display_title": "ICD 2026",
+      "point": "病型の確定診断とアレルギー評価を確認し、旧版の感染型と機械的に対応させない。"
+    },
+    {
+      "question_id": "08-565-03",
+      "chapter": 8,
+      "reference_pages": [
+        565
+      ],
+      "title": "喘息発作と喘息発作重積状態",
+      "category": "重症度・急性病態",
+      "textbook_context": "原本は喘息発作と重積発作を扱う。",
+      "icd_practice_comment": "喘息発作重積状態はJ46に分類され、急性重症喘息も含まれる。一般の喘息はJ45系であり、喘鳴や吸入薬の使用だけではJ46の根拠にならない。急性期の診断記載を確認する。",
+      "codes": [
+        "J45.-",
+        "J46"
+      ],
+      "practice_point": "重症度や重積状態について医師の診断を確認し、長期管理上の重症喘息と混同しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.22–23 J45除外、J46",
+          "region": "日本"
+        }
+      ],
+      "comment": "喘息発作重積状態はJ46に分類され、急性重症喘息も含まれる。一般の喘息はJ45系であり、喘鳴や吸入薬の使用だけではJ46の根拠にならない。急性期の診断記載を確認する。",
+      "display_title": "ICD 2026",
+      "point": "重症度や重積状態について医師の診断を確認し、長期管理上の重症喘息と混同しない。"
+    },
+    {
+      "question_id": "08-567-01",
+      "chapter": 8,
+      "reference_pages": [
+        567
+      ],
+      "title": "気管支拡張症の先天性・結核性",
+      "category": "原因・除外規則",
+      "textbook_context": "原本は気管支拡張症の原因を分類する。",
+      "icd_practice_comment": "気管支拡張症はJ47が基本だが、先天性気管支拡張症はQ33.4に分類される。活動性結核による気管支拡張症はA15–A16の対象である。画像で拡張を認めても原因の診断を確認する。",
+      "codes": [
+        "J47",
+        "Q33.4",
+        "A15–A16"
+      ],
+      "practice_point": "結核の既往と活動性結核を区別し、先天性かどうかを医師の診断で確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.23 J47の除外",
+          "region": "日本"
+        }
+      ],
+      "comment": "気管支拡張症はJ47が基本だが、先天性気管支拡張症はQ33.4に分類される。活動性結核による気管支拡張症はA15–A16の対象である。画像で拡張を認めても原因の診断を確認する。",
+      "display_title": "ICD 2026",
+      "point": "結核の既往と活動性結核を区別し、先天性かどうかを医師の診断で確認する。"
+    },
+    {
+      "question_id": "08-567-04",
+      "chapter": 8,
+      "reference_pages": [
+        568
+      ],
+      "title": "じん肺の原因粉じんと結核合併",
+      "category": "原因・合併症",
+      "textbook_context": "原本は粉じん吸入による肺線維化を説明する。",
+      "icd_practice_comment": "炭坑夫じん肺はJ60、石綿肺はJ61、珪肺はJ62.8、原因不明のじん肺はJ64が候補となる。J60–J64のじん肺に活動性結核を伴う場合はJ65の分類を検討する。",
+      "codes": [
+        "J60",
+        "J61",
+        "J62.8",
+        "J64",
+        "J65"
+      ],
+      "practice_point": "職業・粉じん曝露歴と原因の確定診断、活動性結核の有無を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.23–24 J60–J65",
+          "region": "日本"
+        }
+      ],
+      "comment": "炭坑夫じん肺はJ60、石綿肺はJ61、珪肺はJ62.8、原因不明のじん肺はJ64が候補となる。J60–J64のじん肺に活動性結核を伴う場合はJ65の分類を検討する。",
+      "display_title": "ICD 2026",
+      "point": "職業・粉じん曝露歴と原因の確定診断、活動性結核の有無を確認する。"
+    },
+    {
+      "question_id": "08-567-05",
+      "chapter": 8,
+      "reference_pages": [
+        568,
+        569
+      ],
+      "title": "石綿肺と胸膜プラーク",
+      "category": "病変部位・除外規則",
+      "textbook_context": "原本は石綿肺の肺線維化と胸膜肥厚・石灰化を扱う。",
+      "icd_practice_comment": "石綿肺はJ61、石綿を含む胸膜プラークはJ92.0である。国内内容例示表では石綿肺を伴う胸膜プラークもJ61の除外項目としてJ92.0を示す。曝露歴だけで石綿肺を診断しない。",
+      "codes": [
+        "J61",
+        "J92.0"
+      ],
+      "practice_point": "肺実質の線維化か胸膜病変かを確認し、両病変が記載されたときは分類表の除外規則と運用を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "pp.23–24 J61、p.30 J92.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "石綿肺はJ61、石綿を含む胸膜プラークはJ92.0である。国内内容例示表では石綿肺を伴う胸膜プラークもJ61の除外項目としてJ92.0を示す。曝露歴だけで石綿肺を診断しない。",
+      "display_title": "ICD 2026",
+      "point": "肺実質の線維化か胸膜病変かを確認し、両病変が記載されたときは分類表の除外規則と運用を確認する。"
+    },
+    {
+      "question_id": "08-569-03",
+      "chapter": 8,
+      "reference_pages": [
+        569
+      ],
+      "title": "過敏性肺炎の原因抗原別分類",
+      "category": "原因別分類",
+      "textbook_context": "原本は農夫肺・鳥飼病・空調機肺などの原因抗原を扱う。",
+      "icd_practice_comment": "農夫肺はJ67.0、鳥飼病はJ67.2、空調機肺・加湿器肺はJ67.7に分類される。原因となる曝露が特定できない過敏性肺炎ではJ67.9を検討する。単に間質性肺炎と記録するより原因情報が重要となる。",
+      "codes": [
+        "J67.0",
+        "J67.2",
+        "J67.7",
+        "J67.9"
+      ],
+      "practice_point": "職業・飼鳥・住環境の曝露歴と原因抗原に関する確定診断を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.25–26 J67",
+          "region": "日本"
+        }
+      ],
+      "comment": "農夫肺はJ67.0、鳥飼病はJ67.2、空調機肺・加湿器肺はJ67.7に分類される。原因となる曝露が特定できない過敏性肺炎ではJ67.9を検討する。単に間質性肺炎と記録するより原因情報が重要となる。",
+      "display_title": "ICD 2026",
+      "point": "職業・飼鳥・住環境の曝露歴と原因抗原に関する確定診断を確認する。"
+    },
+    {
+      "question_id": "08-569-05",
+      "chapter": 8,
+      "reference_pages": [
+        570,
+        571
+      ],
+      "title": "ARDSと一般の呼吸不全の区別",
+      "category": "包含・除外",
+      "textbook_context": "原本はARDSの病態と呼吸障害を説明する。",
+      "icd_practice_comment": "急性呼吸窮迫症候群（ARDS）はJ80で、一般的な呼吸不全J96の除外項目である。低酸素血症や人工呼吸器の使用だけではARDSと確定できないため、診療録の診断名を確認する。",
+      "codes": [
+        "J80",
+        "J96"
+      ],
+      "practice_point": "ARDSそのものをJ96で代用しない。独立した併存病態の登録は用途別の規則を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.27 J80、p.31–32 J96の除外",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性呼吸窮迫症候群（ARDS）はJ80で、一般的な呼吸不全J96の除外項目である。低酸素血症や人工呼吸器の使用だけではARDSと確定できないため、診療録の診断名を確認する。",
+      "display_title": "ICD 2026",
+      "point": "ARDSそのものをJ96で代用しない。独立した併存病態の登録は用途別の規則を確認する。"
+    },
+    {
+      "question_id": "08-571-02",
+      "chapter": 8,
+      "reference_pages": [
+        571,
+        572
+      ],
+      "title": "肺水腫は原因で分類が変わる",
+      "category": "原因別分類",
+      "textbook_context": "原本は肺水腫の原因と心原性肺水腫の機序を扱う。",
+      "icd_practice_comment": "肺水腫はJ81だが、心疾患の詳細不明の記載や心不全の記載がある肺水腫はI50.1に含まれる。化学物質の吸入による肺水腫はJ68.1である。原因の記載が分類を左右する。",
+      "codes": [
+        "J81",
+        "I50.1",
+        "J68.1"
+      ],
+      "practice_point": "心不全の診断、曝露歴、原因疾患との関係を確認し、他の特定病態の除外規定にも注意する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.26 J68.1、p.27–28 J81",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第IX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou09.pdf",
+          "locator": "p.24 I50.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "肺水腫はJ81だが、心疾患の詳細不明の記載や心不全の記載がある肺水腫はI50.1に含まれる。化学物質の吸入による肺水腫はJ68.1である。原因の記載が分類を左右する。",
+      "display_title": "ICD 2026",
+      "point": "心不全の診断、曝露歴、原因疾患との関係を確認し、他の特定病態の除外規定にも注意する。"
+    },
+    {
+      "question_id": "08-571-05",
+      "chapter": 8,
+      "reference_pages": [
+        572,
+        573
+      ],
+      "title": "異なる疾患が同じ分類コードになる例",
+      "category": "分類粒度",
+      "textbook_context": "原本は肺胞たんぱく症と肺胞微石症を別疾患として説明する。",
+      "icd_practice_comment": "肺胞たんぱく症と肺胞微石症は病態が異なるが、ICD-10ではいずれもJ84.0に含まれる。コードだけでは二つの疾患を識別できないため、診療情報管理では元の確定病名も保持する。",
+      "codes": [
+        "J84.0"
+      ],
+      "practice_point": "病名とコードを一対一の関係とみなさない。希少疾患の集計では病名文字列も確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.28 J84.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "肺胞たんぱく症と肺胞微石症は病態が異なるが、ICD-10ではいずれもJ84.0に含まれる。コードだけでは二つの疾患を識別できないため、診療情報管理では元の確定病名も保持する。",
+      "display_title": "ICD 2026",
+      "point": "病名とコードを一対一の関係とみなさない。希少疾患の集計では病名文字列も確認する。"
+    },
+    {
+      "question_id": "08-573-02",
+      "chapter": 8,
+      "reference_pages": [
+        573,
+        574
+      ],
+      "title": "膠原病に伴う肺病変の二重分類",
+      "category": "剣印・星印",
+      "textbook_context": "原本は間質性肺疾患の原因として膠原病を挙げる。",
+      "icd_practice_comment": "関節リウマチに伴う肺疾患はM05.1†とJ99.0＊の対応がある。肺線維化があっても一律に特発性肺線維症とせず、原因疾患と肺病変の関連が診断として記載されているかを確認する。",
+      "codes": [
+        "M05.1†",
+        "J99.0*"
+      ],
+      "practice_point": "リウマチ性肺疾患の診断を確認する。単に関節リウマチと肺疾患が併存するだけでは因果関係を推定しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.33 J99.0＊、M05.1†の対応",
+          "region": "日本"
+        }
+      ],
+      "comment": "関節リウマチに伴う肺疾患はM05.1†とJ99.0＊の対応がある。肺線維化があっても一律に特発性肺線維症とせず、原因疾患と肺病変の関連が診断として記載されているかを確認する。",
+      "display_title": "ICD 2026",
+      "point": "リウマチ性肺疾患の診断を確認する。単に関節リウマチと肺疾患が併存するだけでは因果関係を推定しない。"
+    },
+    {
+      "question_id": "08-573-04",
+      "chapter": 8,
+      "reference_pages": [
+        574
+      ],
+      "title": "間質性肺炎と肺線維症の詳細度",
+      "category": "病型・詳細度",
+      "textbook_context": "原本は特発性間質性肺炎をJ84.1と記載する。",
+      "icd_practice_comment": "特発性肺線維症や通常型間質性肺炎はJ84.1に含まれる。一方、病型が不明な間質性肺炎はJ84.9に含まれる。特発性間質性肺炎という疾患群の名称だけで、すべてをJ84.1と判断しない。",
+      "codes": [
+        "J84.1",
+        "J84.9"
+      ],
+      "practice_point": "病型、肺線維化の有無、原因の記載を確認し、必要に応じて索引表で照合する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.28 J84.1、J84.9",
+          "region": "日本"
+        }
+      ],
+      "comment": "特発性肺線維症や通常型間質性肺炎はJ84.1に含まれる。一方、病型が不明な間質性肺炎はJ84.9に含まれる。特発性間質性肺炎という疾患群の名称だけで、すべてをJ84.1と判断しない。",
+      "display_title": "ICD 2026",
+      "point": "病型、肺線維化の有無、原因の記載を確認し、必要に応じて索引表で照合する。"
+    },
+    {
+      "question_id": "08-573-05",
+      "chapter": 8,
+      "reference_pages": [
+        574
+      ],
+      "title": "薬剤性間質性肺障害の急性・慢性",
+      "category": "病因・経過",
+      "textbook_context": "原本は薬剤性肺炎と原因薬剤について扱う。",
+      "icd_practice_comment": "薬剤性間質性肺障害は急性がJ70.2、慢性がJ70.3、経過の詳細不明がJ70.4となる。一般の間質性肺疾患J84の除外項目である。原因薬と肺障害の関連を診療録で確認する。",
+      "codes": [
+        "J70.2",
+        "J70.3",
+        "J70.4"
+      ],
+      "practice_point": "原因薬、投与開始日、発症日、薬剤との因果関係を確認する。必要時の追加外因コードは用途別の規則に従う。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.27 J70、p.28 J84除外",
+          "region": "日本"
+        }
+      ],
+      "comment": "薬剤性間質性肺障害は急性がJ70.2、慢性がJ70.3、経過の詳細不明がJ70.4となる。一般の間質性肺疾患J84の除外項目である。原因薬と肺障害の関連を診療録で確認する。",
+      "display_title": "ICD 2026",
+      "point": "原因薬、投与開始日、発症日、薬剤との因果関係を確認する。必要時の追加外因コードは用途別の規則に従う。"
+    },
+    {
+      "question_id": "08-575-01",
+      "chapter": 8,
+      "reference_pages": [
+        575
+      ],
+      "title": "放射線肺臓炎と放射線後肺線維症",
+      "category": "病期別分類",
+      "textbook_context": "原本は胸部放射線照射に伴う肺炎を扱う。",
+      "icd_practice_comment": "放射線による急性肺障害はJ70.0、慢性肺障害や照射後の肺線維症はJ70.1に含まれる。放射線治療歴だけで分類を決めず、急性の炎症か慢性の線維化かを確定診断で確認する。",
+      "codes": [
+        "J70.0",
+        "J70.1"
+      ],
+      "practice_point": "照射時期と肺障害の経過、放射線との因果関係を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.27 J70.0–J70.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "放射線による急性肺障害はJ70.0、慢性肺障害や照射後の肺線維症はJ70.1に含まれる。放射線治療歴だけで分類を決めず、急性の炎症か慢性の線維化かを確定診断で確認する。",
+      "display_title": "ICD 2026",
+      "point": "照射時期と肺障害の経過、放射線との因果関係を確認する。"
+    },
+    {
+      "question_id": "08-575-02",
+      "chapter": 8,
+      "reference_pages": [
+        575
+      ],
+      "title": "膿胸は瘻孔の有無で分類する",
+      "category": "合併病態",
+      "textbook_context": "原本は急性膿胸と慢性膿胸を説明する。",
+      "icd_practice_comment": "膿胸は瘻孔を伴う場合がJ86.0、伴わない場合がJ86.9である。急性・慢性の区別がそのままコードの違いになるわけではない。結核性膿胸はA15～A16の分類を確認する。",
+      "codes": [
+        "J86.0",
+        "J86.9"
+      ],
+      "practice_point": "気管支胸膜瘻の診断記載や手術所見を確認する。ドレーン留置自体を瘻孔とみなさない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.29 J86",
+          "region": "日本"
+        }
+      ],
+      "comment": "膿胸は瘻孔を伴う場合がJ86.0、伴わない場合がJ86.9である。急性・慢性の区別がそのままコードの違いになるわけではない。結核性膿胸はA15～A16の分類を確認する。",
+      "display_title": "ICD 2026",
+      "point": "気管支胸膜瘻の診断記載や手術所見を確認する。ドレーン留置自体を瘻孔とみなさない。"
+    },
+    {
+      "question_id": "08-575-04",
+      "chapter": 8,
+      "reference_pages": [
+        576
+      ],
+      "title": "肺膿瘍と肺炎の合併",
+      "category": "包含・除外",
+      "textbook_context": "原本は肺実質に膿瘍を形成する病態を扱う。",
+      "icd_practice_comment": "肺炎を伴う肺膿瘍はJ85.1、肺炎を伴わない肺膿瘍はJ85.2に分類される。ただしJ85.1には原因病原体が明示された肺炎の除外規定がある。肺炎の合併と病原体の記載を確認する。",
+      "codes": [
+        "J85.1",
+        "J85.2"
+      ],
+      "practice_point": "肺膿瘍の診断、合併肺炎、原因微生物を確認し、明示病原体のある肺炎はJ09～J16の規定を照合する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.29 J85.1–J85.2",
+          "region": "日本"
+        }
+      ],
+      "comment": "肺炎を伴う肺膿瘍はJ85.1、肺炎を伴わない肺膿瘍はJ85.2に分類される。ただしJ85.1には原因病原体が明示された肺炎の除外規定がある。肺炎の合併と病原体の記載を確認する。",
+      "display_title": "ICD 2026",
+      "point": "肺膿瘍の診断、合併肺炎、原因微生物を確認し、明示病原体のある肺炎はJ09～J16の規定を照合する。"
+    },
+    {
+      "question_id": "08-575-05",
+      "chapter": 8,
+      "reference_pages": [
+        576
+      ],
+      "title": "胸水の原因と星印分類",
+      "category": "剣印・星印",
+      "textbook_context": "原本は胸水の原因と漏出液・滲出液を扱う。",
+      "icd_practice_comment": "他に分類されない胸水はJ90、他疾患に伴う胸水にはJ91＊がある。結核性胸水や乳び胸には別の分類がある。漏出液・滲出液という性状だけでコードを決めず、原因疾患を確認する。",
+      "codes": [
+        "J90",
+        "J91*",
+        "J94.0"
+      ],
+      "practice_point": "J91＊は単独の原因疾患コードではない。索引・内容例示表で原因疾患との対応を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.29–30 J90、J91＊、J94.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "他に分類されない胸水はJ90、他疾患に伴う胸水にはJ91＊がある。結核性胸水や乳び胸には別の分類がある。漏出液・滲出液という性状だけでコードを決めず、原因疾患を確認する。",
+      "display_title": "ICD 2026",
+      "point": "J91＊は単独の原因疾患コードではない。索引・内容例示表で原因疾患との対応を確認する。"
+    },
+    {
+      "question_id": "08-577-01",
+      "chapter": 8,
+      "reference_pages": [
+        577
+      ],
+      "title": "気胸は発生原因と緊張性で分類する",
+      "category": "原因・病型別分類",
+      "textbook_context": "原本は自然気胸・外傷性気胸・緊張性気胸を扱う。",
+      "icd_practice_comment": "緊張性自然気胸はJ93.0、その他の自然気胸はJ93.1、外傷性気胸はS27.0である。外傷の有無により分類する章も変わる。緊張性という記載だけで自然気胸とは判断しない。",
+      "codes": [
+        "J93.0",
+        "J93.1",
+        "S27.0"
+      ],
+      "practice_point": "受傷歴、処置との関連、自然発症かどうか、緊張性の確定診断を確認する。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.30 J93",
+          "region": "日本"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第XIX章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou19.pdf",
+          "locator": "p.20 S27.0",
+          "region": "日本"
+        }
+      ],
+      "comment": "緊張性自然気胸はJ93.0、その他の自然気胸はJ93.1、外傷性気胸はS27.0である。外傷の有無により分類する章も変わる。緊張性という記載だけで自然気胸とは判断しない。",
+      "display_title": "ICD 2026",
+      "point": "受傷歴、処置との関連、自然発症かどうか、緊張性の確定診断を確認する。"
+    },
+    {
+      "question_id": "08-577-03",
+      "chapter": 8,
+      "reference_pages": [
+        578
+      ],
+      "title": "結核性胸膜炎と病原体の確認",
+      "category": "確定診断・検査",
+      "textbook_context": "原本は結核性胸膜炎の胸水ADAなどの検査を説明する。",
+      "icd_practice_comment": "結核性胸膜炎では細菌学的又は組織学的に確認された場合はA15.6、確認の記載がない場合はA16.5となる。胸水ADA高値だけでは前者の確認を満たさない。結核の診断と確認方法を区別する。",
+      "codes": [
+        "A15.6",
+        "A16.5"
+      ],
+      "practice_point": "培養・病理等の結果と医師の結核性胸膜炎の診断を照合する。A16.5は単なる疑い病名を意味しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第I章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou01.pdf",
+          "locator": "p.8–9 A15.6、A16.5",
+          "region": "日本"
+        }
+      ],
+      "comment": "結核性胸膜炎では細菌学的又は組織学的に確認された場合はA15.6、確認の記載がない場合はA16.5となる。胸水ADA高値だけでは前者の確認を満たさない。結核の診断と確認方法を区別する。",
+      "display_title": "ICD 2026",
+      "point": "培養・病理等の結果と医師の結核性胸膜炎の診断を照合する。A16.5は単なる疑い病名を意味しない。"
+    },
+    {
+      "question_id": "08-577-05",
+      "chapter": 8,
+      "reference_pages": [
+        578,
+        579
+      ],
+      "title": "呼吸不全の急性・慢性と補足細分類",
+      "category": "病期・病型別分類",
+      "textbook_context": "原本は血液ガスによるⅠ型・Ⅱ型呼吸不全を説明する。",
+      "icd_practice_comment": "急性呼吸不全はJ96.0、慢性呼吸不全はJ96.1である。国内ICD-10（2013年版）ではⅠ型を0、Ⅱ型を1、型不詳を9とする任意の補足細分類もある。急性・慢性と病型は別の情報である。",
+      "codes": [
+        "J96.0",
+        "J96.1",
+        "J96.9"
+      ],
+      "practice_point": "発症経過、動脈血ガス、確定診断を確認する。補足細分類の実際の入力形式は使用システムに従う。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.31–32 J96と任意の補足細分類",
+          "region": "日本"
+        }
+      ],
+      "comment": "急性呼吸不全はJ96.0、慢性呼吸不全はJ96.1である。国内ICD-10（2013年版）ではⅠ型を0、Ⅱ型を1、型不詳を9とする任意の補足細分類もある。急性・慢性と病型は別の情報である。",
+      "display_title": "ICD 2026",
+      "point": "発症経過、動脈血ガス、確定診断を確認する。補足細分類の実際の入力形式は使用システムに従う。"
+    },
+    {
+      "question_id": "08-579-01",
+      "chapter": 8,
+      "reference_pages": [
+        578,
+        579
+      ],
+      "title": "ICD-11での呼吸不全の病型別分類",
+      "category": "ICD-11移行",
+      "textbook_context": "原本はⅡ型呼吸不全の病態を扱う。",
+      "icd_practice_comment": "2027年施行予定の国内ICD-11準拠基本分類では急性Ⅰ型がCB41.00、急性Ⅱ型がCB41.01、慢性Ⅰ型がCB41.10、慢性Ⅱ型がCB41.11となる。病型が分類コードに明示される。",
+      "codes": [
+        "CB41.00",
+        "CB41.01",
+        "CB41.10",
+        "CB41.11"
+      ],
+      "practice_point": "これはICD-11準拠統計分類の比較であり、現行ICD-10や診療報酬のコードとして使用しない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 ICD-11準拠統計分類 基本分類表",
+          "classification_version": "ICD-11 MMS 2023準拠国内統計分類",
+          "url": "https://www.mhlw.go.jp/content/10701000/001656566.pdf",
+          "locator": "第12章 CB41",
+          "region": "日本（2027年1月1日施行予定）"
+        },
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類（ICD-11準拠）",
+          "classification_version": "ICD-11 MMS 2023",
+          "url": "https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html",
+          "locator": "施行予定日・国内適用版",
+          "region": "日本"
+        }
+      ],
+      "comment": "2027年施行予定の国内ICD-11準拠基本分類では急性Ⅰ型がCB41.00、急性Ⅱ型がCB41.01、慢性Ⅰ型がCB41.10、慢性Ⅱ型がCB41.11となる。病型が分類コードに明示される。",
+      "display_title": "ICD 2026",
+      "point": "これはICD-11準拠統計分類の比較であり、現行ICD-10や診療報酬のコードとして使用しない。"
+    },
+    {
+      "question_id": "08-579-02",
+      "chapter": 8,
+      "reference_pages": [
+        579
+      ],
+      "title": "術後無気肺と処置後肺機能不全",
+      "category": "処置後障害",
+      "textbook_context": "原本は術後の気道分泌物による無気肺を扱う。",
+      "icd_practice_comment": "無気肺はJ98.1に含まれる。胸部手術に続発する急性肺機能不全はJ95.1、胸部以外の手術ではJ95.2である。術後の無気肺だけで急性肺機能不全と判断せず、確定診断と手術との関係を確認する。",
+      "codes": [
+        "J98.1",
+        "J95.1",
+        "J95.2"
+      ],
+      "practice_point": "処置後障害としての診断があるかを確認する。術後という時間関係のみで合併症コードを決めない。",
+      "checked_on": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚生労働省 疾病、傷害及び死因の統計分類提要 内容例示 第X章",
+          "classification_version": "ICD-10 2013",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou10.pdf",
+          "locator": "p.31 J95.1–J95.2、p.32 J98.1",
+          "region": "日本"
+        }
+      ],
+      "comment": "無気肺はJ98.1に含まれる。胸部手術に続発する急性肺機能不全はJ95.1、胸部以外の手術ではJ95.2である。術後の無気肺だけで急性肺機能不全と判断せず、確定診断と手術との関係を確認する。",
+      "display_title": "ICD 2026",
+      "point": "処置後障害としての診断があるかを確認する。術後という時間関係のみで合併症コードを決めない。"
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest / MedicalQuiz",
+    "chapter": 8,
+    "stage": "D",
+    "batch": "D01-D07",
+    "version": "V001",
+    "status": "draft_for_review",
+    "source_problem_bank": "MJQuest_C08_B_P473-581_270Q_V010.json",
+    "source_problem_bank_sha256": "908ec6ae1b5e1c6f079aecba46f721f45fb2858c2fd2351e4524f79b64c04849",
+    "source_pages": [
+      473,
+      581
+    ],
+    "source_question_count": 270,
+    "comment_count": 96,
+    "checked_on": "2026-12-12",
+    "schema_status": "HQ正式仕様未確認の暫定スキーマ",
+    "notes": [
+      "国内統計分類はICD-10（2013年版）を基準。ICD-11はMMS 2023年版を比較対象とした。",
+      "ICD-11国内統計施行とDPC・レセプトの切替は同一とみなさない。",
+      "工程Bの最終承認は未実施。V010を参照する独立データ。HQ正式Dスキーマ未確認。",
+      "厚労省PDFは本文を参照したがページ画像取得に失敗。ICD-11国内告示の基本分類表（xlsx）は取得できず、LA88.4配下はWHO 2023年版掲載の委員会資料で確認。",
+      "アイゼンメンゲル症候群のコードは公開資料間に差異があり、採用保留。D02で使用分類版と包含・除外を再確認する。",
+      "個別のDPC・レセプト登録規則、標準病名マスターとの照合は未実施。症状・所見のコメントはコード候補の説明であって確定コードの指示ではない。",
+      "国内統計分類はICD-10（2013年版）を基本とし、ICD-11 MMS 2023年版は比較用。2027-01-01国内施行予定。DPC・レセプト切替と区別する。",
+      "原本の該当見開き画像とV010の40設問を参照して候補選定。問題本体・工程C・D01は変更しない。",
+      "厚生労働省第IX章p.6–9、13のページ画像を確認。第XVII章とICD-11和訳案のページ画像取得は失敗し、抽出本文・公開検索抜粋を使用。",
+      "アイゼンメンゲル症候群は国内内容例示表の不整合により確定コードを保留。比較候補はpractice_pointに記載し、codesは空欄。",
+      "ICD-11の詳細は委員会和訳案で比較した。最終告示表・標準病名マスター・DPC・レセプト個別運用は未照合。",
+      "工程B最終承認・HQ正式Dスキーマ未確認。全選択肢のコード照合を意味しない。",
+      "国内統計分類はICD-10（2013年版）を基準とし、ICD-11 MMS 2023年版は比較用。国内統計施行予定2027-01-01とDPC・レセプトの切替を区別する。",
+      "原本PDFの該当見開き9枚とV010の40設問・主題・参照ページを確認し、14件を選定。個々の全200選択肢のコーディング審査ではない。",
+      "厚労省第IX章p.10–11、13、19–20、24のページ画像を確認。p.14–15、18は画像取得失敗のため抽出本文で確認。ICD-11和訳案は公開抽出表を確認し、画像取得は失敗。",
+      "ICD-11最終国内基本分類表、標準病名マスター、DPC・レセプト個別運用は未照合。",
+      "工程B最終承認・HQ正式Dスキーマは未確認。codesには比較候補・追加コード群を含むため、全コードを同時付与する指示ではない。",
+      "既存D01–D02の内容および出典は今回再審査していない。",
+      "国内統計分類はICD-10（2013年版）基準。ICD-11 MMS 2023は比較用。国内統計分類の施行予定2027-01-01とDPC・レセプトの切替を区別する。",
+      "原本PDF該当見開き9枚およびV010の40設問・参照ページを確認。17件を選定した。全200選択肢の医学的再審査ではない。",
+      "厚労省第IX章p.20、22–23、26–34（p.21は画像取得失敗、本文で確認）、第XIX章p.11を確認。ICD-11和訳案・章移動資料は本文抽出を確認、ページ画像取得は失敗。",
+      "ICD-11の国内最終基本分類表、標準病名マスター、DPC・レセプトの個別規則は未照合。codesは比較候補を含み全コードを同時付与する指示ではない。",
+      "工程B最終承認・HQ正式Dスキーマは未確認。既存D01–D03の内容・出典は今回再審査しない。",
+      "原本PDFの該当見開き9枚およびV010の対象40問の設問・主題・参照ページを確認し12件を選定。全200選択肢の再審査ではない。",
+      "国内ICD-10（2013年版）を基準とした。ICD-11 MMS 2023年版の国内統計施行予定は2027-01-01。今回の個別ICD-11コードは未調査。",
+      "厚労省第IX章p.37–38、第X章p.6,8,9,11,26は画像確認済み。第IX章p.39,42、第X章p.7、第XI章K64は画像取得失敗のため抽出本文で確認。その他は本文抜粋で確認。",
+      "標準病名マスター、DPC・レセプト個別運用、工程B最終承認、HQ正式Dスキーマは未確認。codesは比較候補であり同時付与指示ではない。",
+      "既存D01–D04のコメント・出典は今回再審査せず、変更しない。",
+      "原本PDF 41–49枚目（印刷p.553–568を含む）とV010の対象40問の設問・選択肢・主題・参照ページを確認。医学的品質の再審査ではない。",
+      "国内ICD-10（2013年版）を基準。ICD-11 MMS 2023年版の国内統計施行予定は2027-01-01（厚労省 https://www.mhlw.go.jp/stf/toukei/goriyou/sippei.html ）。今回の個別ICD-11コードは未調査。",
+      "厚労省第X章p.9、12、21–23、第I章p.58、第XXII章p.24は画像確認。第X章p.10、20、24、30、第I章p.61は画像取得失敗のため抽出本文で確認。",
+      "B44/B37の第I章見出しに剣印が付いていない一方、第X章J17.2＊に対応する剣印コードとして掲載される。肺炎の記載がある場合の対応として説明した。",
+      "標準病名マスター、DPC・レセプト個別運用、工程B最終承認、HQ正式Dスキーマは未確認。codesは比較候補であり同時付与指示ではない。",
+      "既存D01–D05のコメント・出典は今回再審査せず、変更しない。ABPAの個別コード、びまん性汎細気管支炎とカルタゲナー症候群の索引・標準病名は今回保留。",
+      "原本PDF 49–55枚目（印刷p.569–581を含む）とV010の対象30問の設問・主題・参照ページを確認し選定。全選択肢の医学的再審査ではない。",
+      "国内ICD-10（2013年版）を基準。ICD-11は厚労省基本分類表と施行予定日を確認し、呼吸不全のみ比較を収録。国内統計施行とDPC・レセプト切替は区別する。",
+      "厚労省第IX章p.24の画像確認済み。第X章p.25、27–32、第I章p.8–9、第XIX章p.20、ICD-11基本分類表の画像取得は失敗し、抽出本文を使用。第X章p.26なども抽出本文を使用。",
+      "癌性胸膜炎の詳細なコード組合せ、術後無気肺の個別コーディング規則、急性増悪を伴う慢性呼吸不全の個別運用は保留。標準病名マスター、DPC・レセプト個別運用は未照合。",
+      "工程B最終承認・HQ正式Dスキーマは未確認。codesは比較候補を含むため同時付与の指示ではない。",
+      "既存D01–D06の80コメントとレビュー状態は再審査・変更しない。"
+    ],
+    "question_review_status": [
+      {
+        "question_id": "08-473-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-473-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-473-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-473-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-473-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-475-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-475-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-475-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-475-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-475-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-477-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-477-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-477-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-477-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-477-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-479-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-479-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-479-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-479-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-479-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-481-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-481-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-481-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-481-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-481-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-483-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-483-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-483-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-483-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-483-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-485-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-485-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-485-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-485-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-485-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-487-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-487-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-487-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-487-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-487-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-489-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-489-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-489-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-489-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-489-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-491-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-491-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-491-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-491-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-491-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-493-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-493-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-493-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-493-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-493-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-495-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-495-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-495-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-495-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-495-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-497-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-497-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-497-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-497-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-497-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-499-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-499-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-499-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-499-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-499-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-501-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-501-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-501-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-501-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-501-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-503-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-503-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-503-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-503-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-503-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-505-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-505-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-505-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-505-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-505-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-507-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-507-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-507-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-507-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-507-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-509-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-509-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-509-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-509-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-509-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-511-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-511-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-511-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-511-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-511-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-513-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-513-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-513-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-513-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-513-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-515-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-515-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-515-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-515-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-515-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-517-01",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-517-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-517-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-517-04",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-517-05",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-519-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-519-02",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-519-03",
+        "status": "no_comment_this_pass",
+        "reason": "基本知識、関連問題での補足、または追加調査対象"
+      },
+      {
+        "question_id": "08-519-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-519-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-521-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-521-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-521-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-521-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-521-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-523-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-523-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-523-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-523-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-523-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-525-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-525-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-525-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-525-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-525-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-527-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-527-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-527-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-527-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-527-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-529-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-529-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-529-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-529-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-529-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-531-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-531-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-531-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-531-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-531-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-533-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-533-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-533-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-533-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-533-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-535-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-535-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-535-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-535-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-535-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-537-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-537-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-537-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-537-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-537-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-539-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-539-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-539-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-539-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-539-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-541-01",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-541-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-541-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-541-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-541-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-543-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-543-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-543-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-543-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-543-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-545-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-545-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-545-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-545-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-545-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-547-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-547-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-547-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-547-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-547-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-549-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-549-02",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-549-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-549-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-549-05",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-551-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-551-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-551-03",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-551-04",
+        "status": "comment_added",
+        "reason": "分類・実務上の独立した学習価値あり"
+      },
+      {
+        "question_id": "08-551-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-553-01",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-553-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-553-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-553-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-553-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-555-01",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-555-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-555-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-555-04",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-555-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-557-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-557-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-557-03",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-557-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-557-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-559-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-559-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-559-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-559-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-559-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-561-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-561-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-561-03",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-561-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-561-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-563-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-563-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-563-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-563-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-563-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-565-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-565-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-565-03",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-565-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-565-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-567-01",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-567-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-567-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題で補足済み、または今回は選定しない"
+      },
+      {
+        "question_id": "08-567-04",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-567-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-569-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-569-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-569-03",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-569-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-569-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-571-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-571-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-571-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-571-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-571-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-573-01",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-573-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-573-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-573-04",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-573-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-575-01",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-575-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-575-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-575-04",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-575-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-577-01",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-577-02",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-577-03",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-577-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-577-05",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-579-01",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-579-02",
+        "status": "comment_added",
+        "reason": "疾病分類・診療録確認の学習価値"
+      },
+      {
+        "question_id": "08-579-03",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-579-04",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      },
+      {
+        "question_id": "08-579-05",
+        "status": "no_comment_this_pass",
+        "reason": "基礎知識、関連問題での補足、または今回は選定しない"
+      }
+    ]
+  }
+}

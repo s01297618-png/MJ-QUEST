@@ -1,0 +1,2783 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 8,
+  "stage": "E",
+  "status": "pending_HQ_review",
+  "hints": [
+    {
+      "question_id": "08-473-01",
+      "chapter": 8,
+      "question_number": 1,
+      "reference_pages": [
+        473
+      ],
+      "hint": "血液が心腔を移動するときの弁と、心臓から出るときの弁を図に描いてみよう。"
+    },
+    {
+      "question_id": "08-473-02",
+      "chapter": 8,
+      "question_number": 2,
+      "reference_pages": [
+        473,
+        474
+      ],
+      "hint": "心筋を栄養する血管がどの血管から分かれ、どのように枝分かれするかを思い出そう。"
+    },
+    {
+      "question_id": "08-473-03",
+      "chapter": 8,
+      "question_number": 3,
+      "reference_pages": [
+        473
+      ],
+      "hint": "全身から戻った血液が再び全身へ出るまでの経路を順にたどろう。"
+    },
+    {
+      "question_id": "08-473-04",
+      "chapter": 8,
+      "question_number": 4,
+      "reference_pages": [
+        474
+      ],
+      "hint": "心筋への血液供給の異常、心臓の構造異常、末梢血管の異常を分けて考えよう。"
+    },
+    {
+      "question_id": "08-473-05",
+      "chapter": 8,
+      "question_number": 5,
+      "reference_pages": [
+        474
+      ],
+      "hint": "心雑音が生じる時期と、心雑音が発生する原因は別の分類軸であることに注意しよう。"
+    },
+    {
+      "question_id": "08-475-01",
+      "chapter": 8,
+      "question_number": 6,
+      "reference_pages": [
+        474,
+        475,
+        477,
+        479,
+        515
+      ],
+      "hint": "各検査が炎症、心筋傷害、心臓への負荷、凝固のどれを反映するか整理しよう。"
+    },
+    {
+      "question_id": "08-475-02",
+      "chapter": 8,
+      "question_number": 7,
+      "reference_pages": [
+        475,
+        476
+      ],
+      "hint": "心房と心室の電気的活動を、興奮と興奮からの回復に分けて考えよう。"
+    },
+    {
+      "question_id": "08-475-03",
+      "chapter": 8,
+      "question_number": 8,
+      "reference_pages": [
+        476
+      ],
+      "hint": "心電図を横軸に沿って読み、各時間間隔の始点と終点を確認しよう。"
+    },
+    {
+      "question_id": "08-475-04",
+      "chapter": 8,
+      "question_number": 9,
+      "reference_pages": [
+        476,
+        481,
+        482,
+        484,
+        485,
+        486
+      ],
+      "hint": "弁の動きを観察する方法と、移動する血液を評価する方法の違いを考えよう。"
+    },
+    {
+      "question_id": "08-475-05",
+      "chapter": 8,
+      "question_number": 10,
+      "reference_pages": [
+        476
+      ],
+      "hint": "安静時、日常生活中、運動時、心腔内の記録で得られる情報を区別しよう。"
+    },
+    {
+      "question_id": "08-477-01",
+      "chapter": 8,
+      "question_number": 11,
+      "reference_pages": [
+        477,
+        482
+      ],
+      "hint": "カテーテル先端が到達する場所と、そこで測定・観察できる情報を対応させよう。"
+    },
+    {
+      "question_id": "08-477-02",
+      "chapter": 8,
+      "question_number": 12,
+      "reference_pages": [
+        477,
+        481,
+        506
+      ],
+      "hint": "静脈から挿入したカテーテルが通る心腔と血管を順にたどろう。"
+    },
+    {
+      "question_id": "08-477-03",
+      "chapter": 8,
+      "question_number": 13,
+      "reference_pages": [
+        477
+      ],
+      "hint": "放射性医薬品の分布を調べる検査と、血液の移動を追う検査を区別しよう。"
+    },
+    {
+      "question_id": "08-477-04",
+      "chapter": 8,
+      "question_number": 14,
+      "reference_pages": [
+        477
+      ],
+      "hint": "X線と磁気を利用する検査の原理、および拍動する心臓を撮影する工夫を思い出そう。"
+    },
+    {
+      "question_id": "08-477-05",
+      "chapter": 8,
+      "question_number": 15,
+      "reference_pages": [
+        478
+      ],
+      "hint": "短絡した血液が本来とは異なる経路を通った後、どの循環に戻るかを追ってみよう。"
+    },
+    {
+      "question_id": "08-479-01",
+      "chapter": 8,
+      "question_number": 16,
+      "reference_pages": [
+        479
+      ],
+      "hint": "感染そのものによる臓器障害と、感染後に生じる炎症性疾患を区別しよう。"
+    },
+    {
+      "question_id": "08-479-02",
+      "chapter": 8,
+      "question_number": 17,
+      "reference_pages": [
+        479
+      ],
+      "hint": "関節だけでなく、循環器・神経・皮膚に現れる症状を整理しよう。"
+    },
+    {
+      "question_id": "08-479-03",
+      "chapter": 8,
+      "question_number": 18,
+      "reference_pages": [
+        479
+      ],
+      "hint": "先行感染の証拠、現在の炎症の程度、治療薬の目的を分けて考えよう。"
+    },
+    {
+      "question_id": "08-479-04",
+      "chapter": 8,
+      "question_number": 19,
+      "reference_pages": [
+        480,
+        482
+      ],
+      "hint": "狭くなった弁の手前と先で、血液の流れや圧がどう変化するか考えよう。"
+    },
+    {
+      "question_id": "08-479-05",
+      "chapter": 8,
+      "question_number": 20,
+      "reference_pages": [
+        480
+      ],
+      "hint": "弁の炎症が治った後の組織変化と、それに続く心腔の変化を思い出そう。"
+    },
+    {
+      "question_id": "08-481-01",
+      "chapter": 8,
+      "question_number": 21,
+      "reference_pages": [
+        481,
+        482
+      ],
+      "hint": "狭窄した弁を血液が通過する心周期と、血液が滞る心腔を考えよう。"
+    },
+    {
+      "question_id": "08-481-02",
+      "chapter": 8,
+      "question_number": 22,
+      "reference_pages": [
+        480,
+        481,
+        483
+      ],
+      "hint": "狭窄の解除を目的とする処置と、合併症を予防する治療を区別しよう。"
+    },
+    {
+      "question_id": "08-481-03",
+      "chapter": 8,
+      "question_number": 23,
+      "reference_pages": [
+        480,
+        482,
+        485
+      ],
+      "hint": "弁が閉じるべき時期に、弁の両側でどのような圧較差が生じるか考えよう。"
+    },
+    {
+      "question_id": "08-481-04",
+      "chapter": 8,
+      "question_number": 24,
+      "reference_pages": [
+        480,
+        482
+      ],
+      "hint": "弁尖、腱索、乳頭筋のどこが障害されると弁が閉じにくくなるか想像しよう。"
+    },
+    {
+      "question_id": "08-481-05",
+      "chapter": 8,
+      "question_number": 25,
+      "reference_pages": [
+        481,
+        482
+      ],
+      "hint": "逆流の方向と時期を思い浮かべ、画像や聴診の所見が一致するか確認しよう。"
+    },
+    {
+      "question_id": "08-483-01",
+      "chapter": 8,
+      "question_number": 26,
+      "reference_pages": [
+        481,
+        483
+      ],
+      "hint": "弁を残して機能を修復する治療と、弁そのものを交換する治療を分けよう。"
+    },
+    {
+      "question_id": "08-483-02",
+      "chapter": 8,
+      "question_number": 27,
+      "reference_pages": [
+        483,
+        484
+      ],
+      "hint": "心室が狭い出口から血液を送り出すために必要な力を考えよう。"
+    },
+    {
+      "question_id": "08-483-03",
+      "chapter": 8,
+      "question_number": 28,
+      "reference_pages": [
+        481,
+        484
+      ],
+      "hint": "運動時に全身が必要とする血流を十分に確保できるか考えてみよう。"
+    },
+    {
+      "question_id": "08-483-04",
+      "chapter": 8,
+      "question_number": 29,
+      "reference_pages": [
+        484
+      ],
+      "hint": "狭い弁口を通る血液の速度と、弁の前後で生じる圧較差に注目しよう。"
+    },
+    {
+      "question_id": "08-483-05",
+      "chapter": 8,
+      "question_number": 30,
+      "reference_pages": [
+        484
+      ],
+      "hint": "重症度の判定に使う測定値と、各治療法が弁に加える操作を区別しよう。"
+    },
+    {
+      "question_id": "08-485-01",
+      "chapter": 8,
+      "question_number": 31,
+      "reference_pages": [
+        485,
+        486
+      ],
+      "hint": "一度送り出された血液が心臓へ戻ると、次の拍動までの心室の負担はどうなるだろう。"
+    },
+    {
+      "question_id": "08-485-02",
+      "chapter": 8,
+      "question_number": 32,
+      "reference_pages": [
+        485
+      ],
+      "hint": "同じ量の逆流が急に起きた場合と、長期間続いた場合の心室の適応を比べよう。"
+    },
+    {
+      "question_id": "08-485-03",
+      "chapter": 8,
+      "question_number": 33,
+      "reference_pages": [
+        483,
+        485
+      ],
+      "hint": "弁尖そのものが傷む場合と、弁を支える周囲の構造が変形する場合を考えよう。"
+    },
+    {
+      "question_id": "08-485-04",
+      "chapter": 8,
+      "question_number": 34,
+      "reference_pages": [
+        486
+      ],
+      "hint": "逆流する血液が近くの弁や心腔に及ぼす影響を、心周期と関連づけよう。"
+    },
+    {
+      "question_id": "08-485-05",
+      "chapter": 8,
+      "question_number": 35,
+      "reference_pages": [
+        486
+      ],
+      "hint": "原因疾患に対する治療と、逆流や心不全に対する治療を分けて考えよう。"
+    },
+    {
+      "question_id": "08-487-01",
+      "chapter": 8,
+      "question_number": 36,
+      "reference_pages": [
+        487
+      ],
+      "hint": "各心奇形の模式図を思い浮かべ、血液が本来の経路から外れる方向を確認しよう。"
+    },
+    {
+      "question_id": "08-487-02",
+      "chapter": 8,
+      "question_number": 37,
+      "reference_pages": [
+        487
+      ],
+      "hint": "心室間の交通を通過した血液が、その後どの循環を通るかをたどろう。"
+    },
+    {
+      "question_id": "08-487-03",
+      "chapter": 8,
+      "question_number": 38,
+      "reference_pages": [
+        488
+      ],
+      "hint": "心室中隔を流出路側、膜性部周辺、流入路側、筋性部に分けて位置を整理しよう。"
+    },
+    {
+      "question_id": "08-487-04",
+      "chapter": 8,
+      "question_number": 39,
+      "reference_pages": [
+        487,
+        488
+      ],
+      "hint": "短絡の流入先と、その血液が混ざった直後の心腔で得られる検査情報を考えよう。"
+    },
+    {
+      "question_id": "08-487-05",
+      "chapter": 8,
+      "question_number": 40,
+      "reference_pages": [
+        487,
+        488
+      ],
+      "hint": "長期の短絡で肺血管抵抗が変わると、心腔間の圧の関係はどうなるだろう。"
+    },
+    {
+      "question_id": "08-489-01",
+      "chapter": 8,
+      "question_number": 41,
+      "reference_pages": [
+        489
+      ],
+      "hint": "心房間を通過した血液が次にどの心室に入るか、循環図で確認しよう。"
+    },
+    {
+      "question_id": "08-489-02",
+      "chapter": 8,
+      "question_number": 42,
+      "reference_pages": [
+        489
+      ],
+      "hint": "胎児期に心房中隔が形成される位置と、房室弁に近い部分を区別しよう。"
+    },
+    {
+      "question_id": "08-489-03",
+      "chapter": 8,
+      "question_number": 43,
+      "reference_pages": [
+        490
+      ],
+      "hint": "右心系を通る血液量の変化が、心音や心腔の大きさに及ぼす影響を考えよう。"
+    },
+    {
+      "question_id": "08-489-04",
+      "chapter": 8,
+      "question_number": 44,
+      "reference_pages": [
+        490
+      ],
+      "hint": "心房中隔・心室中隔・房室弁が接する領域の構造を思い浮かべよう。"
+    },
+    {
+      "question_id": "08-489-05",
+      "chapter": 8,
+      "question_number": 45,
+      "reference_pages": [
+        490
+      ],
+      "hint": "心房間の交通に別の弁病変や血管の形成異常が重なる場合を整理しよう。"
+    },
+    {
+      "question_id": "08-491-01",
+      "chapter": 8,
+      "question_number": 46,
+      "reference_pages": [
+        487,
+        491
+      ],
+      "hint": "胎児期に肺を迂回する血管が出生後も残った場合、両端の圧を比較しよう。"
+    },
+    {
+      "question_id": "08-491-02",
+      "chapter": 8,
+      "question_number": 47,
+      "reference_pages": [
+        491
+      ],
+      "hint": "心臓を出た血液が短絡血と混ざる場所と、短絡が続く心周期を考えよう。"
+    },
+    {
+      "question_id": "08-491-03",
+      "chapter": 8,
+      "question_number": 48,
+      "reference_pages": [
+        491,
+        492,
+        494
+      ],
+      "hint": "先天性心疾患の治療を、異常な交通の閉鎖と狭窄の解除に分けて考えよう。"
+    },
+    {
+      "question_id": "08-491-04",
+      "chapter": 8,
+      "question_number": 49,
+      "reference_pages": [
+        492
+      ],
+      "hint": "肺へ向かう血液が弁の手前で抵抗を受けると、どの心腔に負担がかかるだろう。"
+    },
+    {
+      "question_id": "08-491-05",
+      "chapter": 8,
+      "question_number": 50,
+      "reference_pages": [
+        492
+      ],
+      "hint": "肺循環への出口を評価する検査で、観察すべき心室と血管を確認しよう。"
+    },
+    {
+      "question_id": "08-493-01",
+      "chapter": 8,
+      "question_number": 51,
+      "reference_pages": [
+        493
+      ],
+      "hint": "心室間の交通、肺への出口、全身への出口、心室壁の関係を図に描こう。"
+    },
+    {
+      "question_id": "08-493-02",
+      "chapter": 8,
+      "question_number": 52,
+      "reference_pages": [
+        489,
+        493
+      ],
+      "hint": "動脈血の酸素化が長期間不十分なとき、血液や末梢組織がどう適応するか考えよう。"
+    },
+    {
+      "question_id": "08-493-03",
+      "chapter": 8,
+      "question_number": 53,
+      "reference_pages": [
+        481,
+        493
+      ],
+      "hint": "右心系の形態と肺へ流れる血液量が、心電図や胸部画像にどう反映されるか考えよう。"
+    },
+    {
+      "question_id": "08-493-04",
+      "chapter": 8,
+      "question_number": 54,
+      "reference_pages": [
+        494
+      ],
+      "hint": "心臓内の異常を修復する手術と、肺血流を補うための血管吻合術を分けよう。"
+    },
+    {
+      "question_id": "08-493-05",
+      "chapter": 8,
+      "question_number": 55,
+      "reference_pages": [
+        494,
+        495
+      ],
+      "hint": "肺血管の抵抗が左右の心腔の圧と短絡の方向に及ぼす影響を考えよう。"
+    },
+    {
+      "question_id": "08-495-01",
+      "chapter": 8,
+      "question_number": 56,
+      "reference_pages": [
+        495
+      ],
+      "hint": "血圧を決める因子を心拍出量と血管抵抗に分け、薬物や体液量の影響を整理しよう。"
+    },
+    {
+      "question_id": "08-495-02",
+      "chapter": 8,
+      "question_number": 57,
+      "reference_pages": [
+        495
+      ],
+      "hint": "心臓が血液を送り出していない時期にも動脈の圧が維持される仕組みを考えよう。"
+    },
+    {
+      "question_id": "08-495-03",
+      "chapter": 8,
+      "question_number": 58,
+      "reference_pages": [
+        496
+      ],
+      "hint": "血圧波形の最高点・最低点・時間平均を区別して、二つの測定値を使おう。"
+    },
+    {
+      "question_id": "08-495-04",
+      "chapter": 8,
+      "question_number": 59,
+      "reference_pages": [
+        473,
+        496
+      ],
+      "hint": "左右の心室が送り出す血液量と、全身・肺の血管の圧や抵抗を比較しよう。"
+    },
+    {
+      "question_id": "08-495-05",
+      "chapter": 8,
+      "question_number": 60,
+      "reference_pages": [
+        495,
+        496
+      ],
+      "hint": "全身の動脈圧が長期間高いとき、どの心室や臓器に負荷が及ぶか考えよう。"
+    },
+    {
+      "question_id": "08-497-01",
+      "chapter": 8,
+      "question_number": 61,
+      "reference_pages": [
+        497
+      ],
+      "hint": "腎臓の組織の障害と、腎臓へ流入する血管の障害を区別しよう。"
+    },
+    {
+      "question_id": "08-497-02",
+      "chapter": 8,
+      "question_number": 62,
+      "reference_pages": [
+        497
+      ],
+      "hint": "各内分泌疾患について、過剰になるホルモンとその分泌臓器を対応させよう。"
+    },
+    {
+      "question_id": "08-497-03",
+      "chapter": 8,
+      "question_number": 63,
+      "reference_pages": [
+        497,
+        498
+      ],
+      "hint": "原因となる単一の病変を特定できる高血圧と、そうでない高血圧を比較しよう。"
+    },
+    {
+      "question_id": "08-497-04",
+      "chapter": 8,
+      "question_number": 64,
+      "reference_pages": [
+        498
+      ],
+      "hint": "各薬剤が作用する受容体・酵素・イオンの移動・体液量を区別しよう。"
+    },
+    {
+      "question_id": "08-497-05",
+      "chapter": 8,
+      "question_number": 65,
+      "reference_pages": [
+        497,
+        498,
+        499
+      ],
+      "hint": "血圧の測定、標的臓器の評価、二次性高血圧の原因検索を分けよう。"
+    },
+    {
+      "question_id": "08-499-01",
+      "chapter": 8,
+      "question_number": 66,
+      "reference_pages": [
+        499
+      ],
+      "hint": "長期間の血圧上昇による血管変化と、急激な重症高血圧による障害を比較しよう。"
+    },
+    {
+      "question_id": "08-499-02",
+      "chapter": 8,
+      "question_number": 67,
+      "reference_pages": [
+        497,
+        499
+      ],
+      "hint": "腎臓への灌流圧が低下したとき、体液量や血圧を維持する反応を思い出そう。"
+    },
+    {
+      "question_id": "08-499-03",
+      "chapter": 8,
+      "question_number": 68,
+      "reference_pages": [
+        497,
+        499
+      ],
+      "hint": "血管壁の形成異常、炎症、動脈硬化の好発する患者層を比較しよう。"
+    },
+    {
+      "question_id": "08-499-04",
+      "chapter": 8,
+      "question_number": 69,
+      "reference_pages": [
+        498,
+        500
+      ],
+      "hint": "血管内腔を観察する検査と、その場で狭窄を解除する処置を区別しよう。"
+    },
+    {
+      "question_id": "08-499-05",
+      "chapter": 8,
+      "question_number": 70,
+      "reference_pages": [
+        500
+      ],
+      "hint": "低血圧を起こす背景疾患の有無と、体位の変化による症状を整理しよう。"
+    },
+    {
+      "question_id": "08-501-01",
+      "chapter": 8,
+      "question_number": 71,
+      "reference_pages": [
+        495,
+        498,
+        501
+      ],
+      "hint": "立位で血圧を保つために必要な血管の反応と、体液量の調節を考えよう。"
+    },
+    {
+      "question_id": "08-501-02",
+      "chapter": 8,
+      "question_number": 72,
+      "reference_pages": [
+        501,
+        502
+      ],
+      "hint": "冠動脈壁の病変がどのように変化すると、急に血流が途絶え得るか考えよう。"
+    },
+    {
+      "question_id": "08-501-03",
+      "chapter": 8,
+      "question_number": 73,
+      "reference_pages": [
+        501,
+        502
+      ],
+      "hint": "発作時の状況、冠動脈の変化、発作の安定性という三つの視点で整理しよう。"
+    },
+    {
+      "question_id": "08-501-04",
+      "chapter": 8,
+      "question_number": 74,
+      "reference_pages": [
+        476,
+        502,
+        503
+      ],
+      "hint": "狭心症の病型ごとに、発作の有無と心電図を記録するタイミングを考えよう。"
+    },
+    {
+      "question_id": "08-501-05",
+      "chapter": 8,
+      "question_number": 75,
+      "reference_pages": [
+        502,
+        504
+      ],
+      "hint": "一過性の心筋虚血と持続する心筋傷害で、痛みの経過がどう異なるか考えよう。"
+    },
+    {
+      "question_id": "08-503-01",
+      "chapter": 8,
+      "question_number": 76,
+      "reference_pages": [
+        477,
+        503
+      ],
+      "hint": "血管の内腔、心筋への血流分布、心室壁の動きのうち何を評価する検査か整理しよう。"
+    },
+    {
+      "question_id": "08-503-02",
+      "chapter": 8,
+      "question_number": 77,
+      "reference_pages": [
+        503,
+        504
+      ],
+      "hint": "心筋の酸素需要を減らす薬と、酸素供給や血栓形成に働く薬を区別しよう。"
+    },
+    {
+      "question_id": "08-503-03",
+      "chapter": 8,
+      "question_number": 78,
+      "reference_pages": [
+        504
+      ],
+      "hint": "狭窄部を内側から治療する方法と、別の血流経路を作る方法を比較しよう。"
+    },
+    {
+      "question_id": "08-503-04",
+      "chapter": 8,
+      "question_number": 79,
+      "reference_pages": [
+        501,
+        502,
+        504
+      ],
+      "hint": "冠血流が一時的に不足した場合と、長時間途絶した場合の心筋の変化を比べよう。"
+    },
+    {
+      "question_id": "08-503-05",
+      "chapter": 8,
+      "question_number": 80,
+      "reference_pages": [
+        504
+      ],
+      "hint": "虚血性胸痛が続く時間や薬剤への反応を、安定労作性狭心症と比較しよう。"
+    },
+    {
+      "question_id": "08-505-01",
+      "chapter": 8,
+      "question_number": 81,
+      "reference_pages": [
+        476,
+        505
+      ],
+      "hint": "心筋虚血から壊死に至る過程と、各段階で心電図に現れる変化を整理しよう。"
+    },
+    {
+      "question_id": "08-505-02",
+      "chapter": 8,
+      "question_number": 82,
+      "reference_pages": [
+        475,
+        505
+      ],
+      "hint": "傷害された心筋から血中に放出される物質と、炎症や凝固を示す物質を区別しよう。"
+    },
+    {
+      "question_id": "08-505-03",
+      "chapter": 8,
+      "question_number": 83,
+      "reference_pages": [
+        505,
+        506,
+        515,
+        520
+      ],
+      "hint": "梗塞後の合併症を、心臓の構造の破綻、電気的異常、ポンプ機能の低下に分けよう。"
+    },
+    {
+      "question_id": "08-505-04",
+      "chapter": 8,
+      "question_number": 84,
+      "reference_pages": [
+        504,
+        505,
+        506
+      ],
+      "hint": "閉塞した血管の血流を回復させる手技と、血栓に作用する薬剤の種類を整理しよう。"
+    },
+    {
+      "question_id": "08-505-05",
+      "chapter": 8,
+      "question_number": 85,
+      "reference_pages": [
+        506
+      ],
+      "hint": "肺うっ血の有無と全身への血液供給の良否を二つの軸にして、四つの群を考えよう。"
+    },
+    {
+      "question_id": "08-507-01",
+      "chapter": 8,
+      "question_number": 86,
+      "reference_pages": [
+        507,
+        530
+      ],
+      "hint": "血栓が形成された場所から血流に乗ってどこに到達するか、循環図をたどろう。"
+    },
+    {
+      "question_id": "08-507-02",
+      "chapter": 8,
+      "question_number": 87,
+      "reference_pages": [
+        507
+      ],
+      "hint": "原因疾患が肺循環の抵抗を高めるまでの時間と、心臓への負担を考えよう。"
+    },
+    {
+      "question_id": "08-507-03",
+      "chapter": 8,
+      "question_number": 88,
+      "reference_pages": [
+        507,
+        508,
+        510,
+        520
+      ],
+      "hint": "肺動脈の広い範囲が閉塞したとき、閉塞の手前と先で圧や血流がどう変わるか考えよう。"
+    },
+    {
+      "question_id": "08-507-04",
+      "chapter": 8,
+      "question_number": 89,
+      "reference_pages": [
+        508
+      ],
+      "hint": "肺血管の内腔を直接見る検査、血流の分布を見る検査、血栓形成を示唆する検査を分けよう。"
+    },
+    {
+      "question_id": "08-507-05",
+      "chapter": 8,
+      "question_number": 90,
+      "reference_pages": [
+        508
+      ],
+      "hint": "既存の血栓を除去する治療と、新たな血栓形成や進展を防ぐ治療を区別しよう。"
+    },
+    {
+      "question_id": "08-509-01",
+      "chapter": 8,
+      "question_number": 91,
+      "reference_pages": [
+        480,
+        507,
+        508,
+        509
+      ],
+      "hint": "肺動脈から左房までの血管経路をたどり、どの部分の抵抗増加が原因か考えよう。"
+    },
+    {
+      "question_id": "08-509-02",
+      "chapter": 8,
+      "question_number": 92,
+      "reference_pages": [
+        509
+      ],
+      "hint": "右心カテーテルの各測定値が肺循環のどの部分の圧を反映するか確認しよう。"
+    },
+    {
+      "question_id": "08-509-03",
+      "chapter": 8,
+      "question_number": 93,
+      "reference_pages": [
+        509
+      ],
+      "hint": "長期の肺疾患で生じる低酸素状態が肺血管と心臓に与える影響を考えよう。"
+    },
+    {
+      "question_id": "08-509-04",
+      "chapter": 8,
+      "question_number": 94,
+      "reference_pages": [
+        502,
+        510,
+        520
+      ],
+      "hint": "冠動脈の血流不足による痛みと、心臓を包む膜の炎症による痛みを比較しよう。"
+    },
+    {
+      "question_id": "08-509-05",
+      "chapter": 8,
+      "question_number": 95,
+      "reference_pages": [
+        509
+      ],
+      "hint": "肺の病変から心臓へ負担が及ぶ経路と、うっ血する血管系を整理しよう。"
+    },
+    {
+      "question_id": "08-511-01",
+      "chapter": 8,
+      "question_number": 96,
+      "reference_pages": [
+        505,
+        511
+      ],
+      "hint": "炎症が心臓表面に広がる場合と、特定の冠動脈領域に虚血が生じる場合を比べよう。"
+    },
+    {
+      "question_id": "08-511-02",
+      "chapter": 8,
+      "question_number": 97,
+      "reference_pages": [
+        511,
+        512,
+        518,
+        519
+      ],
+      "hint": "心臓の外側を包む組織が硬くなった場合、心周期のどの段階が妨げられるか考えよう。"
+    },
+    {
+      "question_id": "08-511-03",
+      "chapter": 8,
+      "question_number": 98,
+      "reference_pages": [
+        481,
+        511,
+        512,
+        513,
+        517,
+        518
+      ],
+      "hint": "心室への血液流入が途中で制限されるときの圧波形と、心臓の外側の画像所見を考えよう。"
+    },
+    {
+      "question_id": "08-511-04",
+      "chapter": 8,
+      "question_number": 99,
+      "reference_pages": [
+        512,
+        513,
+        520
+      ],
+      "hint": "心臓の周囲に液体が貯留して圧が上がると、心室に入る血液量はどうなるだろう。"
+    },
+    {
+      "question_id": "08-511-05",
+      "chapter": 8,
+      "question_number": 100,
+      "reference_pages": [
+        513
+      ],
+      "hint": "心膜液が増えることによる画像所見と電気信号への影響、排液の目的を整理しよう。"
+    },
+    {
+      "question_id": "08-513-01",
+      "chapter": 8,
+      "question_number": 101,
+      "reference_pages": [
+        513
+      ],
+      "hint": "心内膜・心筋・心膜の位置を区別し、感染巣が血流に接する場合の変化を考えよう。"
+    },
+    {
+      "question_id": "08-513-02",
+      "chapter": 8,
+      "question_number": 102,
+      "reference_pages": [
+        514
+      ],
+      "hint": "起因菌を染色性と球菌・桿菌の形態という二つの軸で分類しよう。"
+    },
+    {
+      "question_id": "08-513-03",
+      "chapter": 8,
+      "question_number": 103,
+      "reference_pages": [
+        508,
+        511,
+        514
+      ],
+      "hint": "末梢の皮膚、爪、眼底に現れる感染性心内膜炎の所見を区別しよう。"
+    },
+    {
+      "question_id": "08-513-04",
+      "chapter": 8,
+      "question_number": 104,
+      "reference_pages": [
+        511,
+        514,
+        516
+      ],
+      "hint": "病原体を同定する検査と、弁の病変や心機能を観察する検査を分けよう。"
+    },
+    {
+      "question_id": "08-513-05",
+      "chapter": 8,
+      "question_number": 105,
+      "reference_pages": [
+        507,
+        513,
+        514
+      ],
+      "hint": "弁に形成された病変が壊れたり脱落したりしたとき、血流に沿って影響が及ぶ場所を考えよう。"
+    },
+    {
+      "question_id": "08-515-01",
+      "chapter": 8,
+      "question_number": 106,
+      "reference_pages": [
+        513,
+        515
+      ],
+      "hint": "心筋に炎症を起こす原因を、感染、免疫反応、物質による傷害に分けよう。"
+    },
+    {
+      "question_id": "08-515-02",
+      "chapter": 8,
+      "question_number": 107,
+      "reference_pages": [
+        502,
+        512,
+        515,
+        518
+      ],
+      "hint": "心筋の炎症が収縮機能と刺激伝導系に及ぼす影響を、発症経過と関連づけよう。"
+    },
+    {
+      "question_id": "08-515-03",
+      "chapter": 8,
+      "question_number": 108,
+      "reference_pages": [
+        515,
+        516,
+        517,
+        518
+      ],
+      "hint": "組織を直接観察する検査と、傷害された心筋から放出される物質を測る検査を区別しよう。"
+    },
+    {
+      "question_id": "08-515-04",
+      "chapter": 8,
+      "question_number": 109,
+      "reference_pages": [
+        512,
+        516,
+        522,
+        526
+      ],
+      "hint": "循環を維持する治療、伝導障害に対する処置、原因そのものへの治療を分けよう。"
+    },
+    {
+      "question_id": "08-515-05",
+      "chapter": 8,
+      "question_number": 110,
+      "reference_pages": [
+        511,
+        516,
+        517,
+        518,
+        519
+      ],
+      "hint": "各病型の主病変と、収縮・拡張・駆出のどの機能が障害されるか整理しよう。"
+    },
+    {
+      "question_id": "08-517-01",
+      "chapter": 8,
+      "question_number": 111,
+      "reference_pages": [
+        511,
+        516,
+        517,
+        519
+      ],
+      "hint": "心室の形態と、血液を受け入れる機能・送り出す機能のどちらが主に障害されるか考えよう。"
+    },
+    {
+      "question_id": "08-517-02",
+      "chapter": 8,
+      "question_number": 112,
+      "reference_pages": [
+        511,
+        517,
+        518,
+        525
+      ],
+      "hint": "心室が全体として拡大した場合と、心筋の一部が肥厚した場合の画像所見を比較しよう。"
+    },
+    {
+      "question_id": "08-517-03",
+      "chapter": 8,
+      "question_number": 113,
+      "reference_pages": [
+        516,
+        517,
+        518
+      ],
+      "hint": "肥厚する部位によって、心室への流入と心室からの駆出にどんな影響が生じるか考えよう。"
+    },
+    {
+      "question_id": "08-517-04",
+      "chapter": 8,
+      "question_number": 114,
+      "reference_pages": [
+        481,
+        509,
+        518
+      ],
+      "hint": "肥厚した心筋と僧帽弁の位置関係を、心室が収縮する場面で想像しよう。"
+    },
+    {
+      "question_id": "08-517-05",
+      "chapter": 8,
+      "question_number": 115,
+      "reference_pages": [
+        518
+      ],
+      "hint": "薬で心機能を調整する治療と、流出路の形態を変える治療の対象を区別しよう。"
+    },
+    {
+      "question_id": "08-519-01",
+      "chapter": 8,
+      "question_number": 116,
+      "reference_pages": [
+        511,
+        516,
+        517,
+        518,
+        519
+      ],
+      "hint": "心臓の外側から制限される場合と、心室壁自体が硬くなる場合を比較しよう。"
+    },
+    {
+      "question_id": "08-519-02",
+      "chapter": 8,
+      "question_number": 117,
+      "reference_pages": [
+        511,
+        517,
+        518,
+        519
+      ],
+      "hint": "心室が硬くて広がりにくいとき、血液流入に伴う心室圧の変化を想像しよう。"
+    },
+    {
+      "question_id": "08-519-03",
+      "chapter": 8,
+      "question_number": 118,
+      "reference_pages": [
+        506,
+        519
+      ],
+      "hint": "心臓が血液を受け取る段階と送り出す段階に分け、各指標の意味を確認しよう。"
+    },
+    {
+      "question_id": "08-519-04",
+      "chapter": 8,
+      "question_number": 119,
+      "reference_pages": [
+        506,
+        520,
+        570,
+        571
+      ],
+      "hint": "左室のポンプ機能が低下したとき、その上流にある心腔と血管の圧を考えよう。"
+    },
+    {
+      "question_id": "08-519-05",
+      "chapter": 8,
+      "question_number": 120,
+      "reference_pages": [
+        520
+      ],
+      "hint": "右心系に血液が滞った場合、心臓に戻る血管の上流にどんな変化が起こるか考えよう。"
+    },
+    {
+      "question_id": "08-521-01",
+      "chapter": 8,
+      "question_number": 121,
+      "reference_pages": [
+        511,
+        520,
+        521
+      ],
+      "hint": "体循環と肺循環のうっ血所見、心拍出量低下に対する代償反応を分けよう。"
+    },
+    {
+      "question_id": "08-521-02",
+      "chapter": 8,
+      "question_number": 122,
+      "reference_pages": [
+        521
+      ],
+      "hint": "肺血管の拡張、間質の水分増加、肺胞内の水分貯留がX線像にどう現れるか考えよう。"
+    },
+    {
+      "question_id": "08-521-03",
+      "chapter": 8,
+      "question_number": 123,
+      "reference_pages": [
+        477,
+        505,
+        506,
+        513,
+        522
+      ],
+      "hint": "心臓への負荷を反映する血液検査と、画像・血行動態・重症度分類を区別しよう。"
+    },
+    {
+      "question_id": "08-521-04",
+      "chapter": 8,
+      "question_number": 124,
+      "reference_pages": [
+        522,
+        523
+      ],
+      "hint": "心不全の薬物療法を、心収縮力、血管の抵抗、静脈還流、体液量への作用で整理しよう。"
+    },
+    {
+      "question_id": "08-521-05",
+      "chapter": 8,
+      "question_number": 125,
+      "reference_pages": [
+        520,
+        521
+      ],
+      "hint": "心臓自体の機能低下に加え、全身の酸素需要が高まる病態でも心不全が起こり得ることを考えよう。"
+    },
+    {
+      "question_id": "08-523-01",
+      "chapter": 8,
+      "question_number": 126,
+      "reference_pages": [
+        523,
+        524,
+        525
+      ],
+      "hint": "刺激が生まれる異常、刺激が伝わる異常、興奮が繰り返される異常を区別しよう。"
+    },
+    {
+      "question_id": "08-523-02",
+      "chapter": 8,
+      "question_number": 127,
+      "reference_pages": [
+        524
+      ],
+      "hint": "心臓の拍動を始める部位と、そこから刺激が伝わる経路を分けて考えよう。"
+    },
+    {
+      "question_id": "08-523-03",
+      "chapter": 8,
+      "question_number": 128,
+      "reference_pages": [
+        524
+      ],
+      "hint": "予定より早く興奮が起きるとき、その発生源が刺激伝導系のどこにあるか整理しよう。"
+    },
+    {
+      "question_id": "08-523-04",
+      "chapter": 8,
+      "question_number": 129,
+      "reference_pages": [
+        524
+      ],
+      "hint": "房室伝導時間の変化、伝導の脱落、心房と心室の独立という観点から波形を比較しよう。"
+    },
+    {
+      "question_id": "08-523-05",
+      "chapter": 8,
+      "question_number": 130,
+      "reference_pages": [
+        524
+      ],
+      "hint": "左右の脚と左脚の各分枝の走行を思い出し、伝導が遅れた領域を考えよう。"
+    },
+    {
+      "question_id": "08-525-01",
+      "chapter": 8,
+      "question_number": 131,
+      "reference_pages": [
+        524,
+        525
+      ],
+      "hint": "心房内の興奮が乱れた場合、心房の波形と心室への伝導の規則性はどうなるだろう。"
+    },
+    {
+      "question_id": "08-525-02",
+      "chapter": 8,
+      "question_number": 132,
+      "reference_pages": [
+        524,
+        525
+      ],
+      "hint": "期外収縮の発生源の数、連続する拍数、先行する心拍との時間関係を整理しよう。"
+    },
+    {
+      "question_id": "08-525-03",
+      "chapter": 8,
+      "question_number": 133,
+      "reference_pages": [
+        524,
+        525
+      ],
+      "hint": "本来の房室伝導路とは別の経路を刺激が通ったとき、心室興奮の始まり方を考えよう。"
+    },
+    {
+      "question_id": "08-525-04",
+      "chapter": 8,
+      "question_number": 134,
+      "reference_pages": [
+        525,
+        526
+      ],
+      "hint": "異常な興奮回路を断つ治療と、不足した刺激を補う治療、頻拍を停止する治療を区別しよう。"
+    },
+    {
+      "question_id": "08-525-05",
+      "chapter": 8,
+      "question_number": 135,
+      "reference_pages": [
+        523,
+        525,
+        526
+      ],
+      "hint": "各不整脈に対して必要なのが記録、刺激の補助、異常回路の遮断、頻拍の停止のどれか考えよう。"
+    },
+    {
+      "question_id": "08-527-01",
+      "chapter": 8,
+      "question_number": 136,
+      "reference_pages": [
+        527,
+        528,
+        529,
+        530
+      ],
+      "hint": "脳を覆う三つの膜を外側から順に描き、出血が起きる空間と血管病変を確認しよう。"
+    },
+    {
+      "question_id": "08-527-02",
+      "chapter": 8,
+      "question_number": 137,
+      "reference_pages": [
+        527,
+        528,
+        530
+      ],
+      "hint": "髄膜が刺激されたときの症状と、脳実質の局所障害による症状を区別しよう。"
+    },
+    {
+      "question_id": "08-527-03",
+      "chapter": 8,
+      "question_number": 138,
+      "reference_pages": [
+        527,
+        528,
+        530
+      ],
+      "hint": "頭蓋内に出た血液を画像で見る方法と、髄液や血管から出血を調べる方法を区別しよう。"
+    },
+    {
+      "question_id": "08-527-04",
+      "chapter": 8,
+      "question_number": 139,
+      "reference_pages": [
+        528
+      ],
+      "hint": "被殻、視床、橋、小脳の位置と、それぞれの近くを通る神経経路を思い出そう。"
+    },
+    {
+      "question_id": "08-527-05",
+      "chapter": 8,
+      "question_number": 140,
+      "reference_pages": [
+        528,
+        530
+      ],
+      "hint": "各出血部位が担う運動・感覚・意識・協調運動の機能を比較しよう。"
+    },
+    {
+      "question_id": "08-529-01",
+      "chapter": 8,
+      "question_number": 141,
+      "reference_pages": [
+        527,
+        528,
+        529
+      ],
+      "hint": "単純CTで新しい血腫がどう見えるか、また出血の位置によって形がどう変わるか考えよう。"
+    },
+    {
+      "question_id": "08-529-02",
+      "chapter": 8,
+      "question_number": 142,
+      "reference_pages": [
+        527,
+        528,
+        529,
+        530
+      ],
+      "hint": "頭部外傷から症状が現れるまでの経過と、血腫が形成される膜の位置を考えよう。"
+    },
+    {
+      "question_id": "08-529-03",
+      "chapter": 8,
+      "question_number": 143,
+      "reference_pages": [
+        530
+      ],
+      "hint": "血栓がその場でできる場合、遠くから運ばれる場合、小血管が閉塞する場合を比較しよう。"
+    },
+    {
+      "question_id": "08-529-04",
+      "chapter": 8,
+      "question_number": 144,
+      "reference_pages": [
+        530
+      ],
+      "hint": "頸動脈系と椎骨脳底動脈系がそれぞれ栄養する脳の領域と機能を思い出そう。"
+    },
+    {
+      "question_id": "08-529-05",
+      "chapter": 8,
+      "question_number": 145,
+      "reference_pages": [
+        530
+      ],
+      "hint": "閉塞する血管の太さ、症状の完成までの時間、画像検査の時期を病型ごとに整理しよう。"
+    },
+    {
+      "question_id": "08-531-01",
+      "chapter": 8,
+      "question_number": 146,
+      "reference_pages": [
+        531
+      ],
+      "hint": "急性期に血流を回復する治療と、発症後に再発を防止する治療の目的を分けよう。"
+    },
+    {
+      "question_id": "08-531-02",
+      "chapter": 8,
+      "question_number": 147,
+      "reference_pages": [
+        530,
+        531
+      ],
+      "hint": "脳血流の自動調節が血圧の急上昇に対応できなくなる場合を考えよう。"
+    },
+    {
+      "question_id": "08-531-03",
+      "chapter": 8,
+      "question_number": 148,
+      "reference_pages": [
+        527,
+        532
+      ],
+      "hint": "主要な脳動脈が狭くなるとき、血流不足を補おうとする血管の変化に注目しよう。"
+    },
+    {
+      "question_id": "08-531-04",
+      "chapter": 8,
+      "question_number": 149,
+      "reference_pages": [
+        532,
+        533,
+        535,
+        536
+      ],
+      "hint": "動脈硬化の各型を、障害される血管の種類と血管壁の変化で整理しよう。"
+    },
+    {
+      "question_id": "08-531-05",
+      "chapter": 8,
+      "question_number": 150,
+      "reference_pages": [
+        532,
+        533
+      ],
+      "hint": "大動脈を胸部から腹部まで描き、主要な分枝と瘤の形態を区別しよう。"
+    },
+    {
+      "question_id": "08-533-01",
+      "chapter": 8,
+      "question_number": 151,
+      "reference_pages": [
+        512,
+        533
+      ],
+      "hint": "解離が大動脈の根元や各分枝へ広がった場合、障害される臓器や弁を考えよう。"
+    },
+    {
+      "question_id": "08-533-02",
+      "chapter": 8,
+      "question_number": 152,
+      "reference_pages": [
+        533
+      ],
+      "hint": "解離が始まる場所と広がる範囲を描き、二つの分類方式を対応させよう。"
+    },
+    {
+      "question_id": "08-533-03",
+      "chapter": 8,
+      "question_number": 153,
+      "reference_pages": [
+        521,
+        533
+      ],
+      "hint": "血管壁の内部に生じた異常な血液の通り道を描出できる検査を考えよう。"
+    },
+    {
+      "question_id": "08-533-04",
+      "chapter": 8,
+      "question_number": 154,
+      "reference_pages": [
+        521,
+        534
+      ],
+      "hint": "胸部大動脈の周囲にある神経、食道、気管支の位置関係を思い出そう。"
+    },
+    {
+      "question_id": "08-533-05",
+      "chapter": 8,
+      "question_number": 155,
+      "reference_pages": [
+        533,
+        534
+      ],
+      "hint": "心臓に近い大動脈に病変が及ぶ場合と、下行大動脈に限られる場合の危険性を考えよう。"
+    },
+    {
+      "question_id": "08-535-01",
+      "chapter": 8,
+      "question_number": 156,
+      "reference_pages": [
+        500,
+        533,
+        534,
+        535
+      ],
+      "hint": "瘤の外径、内腔、壁在血栓、石灰化を各画像検査でどう評価するか整理しよう。"
+    },
+    {
+      "question_id": "08-535-02",
+      "chapter": 8,
+      "question_number": 157,
+      "reference_pages": [
+        535,
+        536
+      ],
+      "hint": "寒冷時に起こる一過性の血流障害と、器質的な血管閉塞を区別しよう。"
+    },
+    {
+      "question_id": "08-535-03",
+      "chapter": 8,
+      "question_number": 158,
+      "reference_pages": [
+        535,
+        536
+      ],
+      "hint": "閉塞性の血管炎が起こる血管の太さや部位、患者の背景を思い出そう。"
+    },
+    {
+      "question_id": "08-535-04",
+      "chapter": 8,
+      "question_number": 159,
+      "reference_pages": [
+        520,
+        536
+      ],
+      "hint": "運動によって組織の酸素需要が増えると、血流の不足した四肢に何が起こるか考えよう。"
+    },
+    {
+      "question_id": "08-535-05",
+      "chapter": 8,
+      "question_number": 160,
+      "reference_pages": [
+        525,
+        536,
+        537
+      ],
+      "hint": "血栓が作られた場所と最終的に血管が閉塞した場所が同じかどうかを考えよう。"
+    },
+    {
+      "question_id": "08-537-01",
+      "chapter": 8,
+      "question_number": 161,
+      "reference_pages": [
+        536,
+        537,
+        538
+      ],
+      "hint": "血栓の形成場所から閉塞部位まで、心臓と肺を含む血流経路をたどろう。"
+    },
+    {
+      "question_id": "08-537-02",
+      "chapter": 8,
+      "question_number": 162,
+      "reference_pages": [
+        536,
+        537,
+        538
+      ],
+      "hint": "動脈血の供給が突然途絶えた場合、皮膚・筋肉・神経に現れる変化を考えよう。"
+    },
+    {
+      "question_id": "08-537-03",
+      "chapter": 8,
+      "question_number": 163,
+      "reference_pages": [
+        537,
+        538,
+        539
+      ],
+      "hint": "血管壁の炎症と、血管内に形成される血栓の関係に注目しよう。"
+    },
+    {
+      "question_id": "08-537-04",
+      "chapter": 8,
+      "question_number": 164,
+      "reference_pages": [
+        538,
+        541
+      ],
+      "hint": "腹腔内臓器から肝臓に至る血流経路を描き、周囲の炎症や手術の影響を考えよう。"
+    },
+    {
+      "question_id": "08-537-05",
+      "chapter": 8,
+      "question_number": 165,
+      "reference_pages": [
+        538,
+        541
+      ],
+      "hint": "肝臓に入る血管と肝臓から出る血管を区別し、閉塞した際のうっ血を考えよう。"
+    },
+    {
+      "question_id": "08-539-01",
+      "chapter": 8,
+      "question_number": 166,
+      "reference_pages": [
+        539,
+        540
+      ],
+      "hint": "下肢の静脈内に生じた血栓が肺に達するまでの経路と、各治療の目的を整理しよう。"
+    },
+    {
+      "question_id": "08-539-02",
+      "chapter": 8,
+      "question_number": 167,
+      "reference_pages": [
+        539,
+        540
+      ],
+      "hint": "立位で下肢から心臓へ血液を戻す仕組みと、それが障害された場合の血流を考えよう。"
+    },
+    {
+      "question_id": "08-539-03",
+      "chapter": 8,
+      "question_number": 168,
+      "reference_pages": [
+        538,
+        540
+      ],
+      "hint": "血流方向、深部静脈の開存性、静脈弁の機能を評価する検査を区別しよう。"
+    },
+    {
+      "question_id": "08-539-04",
+      "chapter": 8,
+      "question_number": 169,
+      "reference_pages": [
+        540
+      ],
+      "hint": "静脈瘤の治療で、血液の還流を助ける方法と異常な血管を処理する方法を比べよう。"
+    },
+    {
+      "question_id": "08-539-05",
+      "chapter": 8,
+      "question_number": 170,
+      "reference_pages": [
+        540
+      ],
+      "hint": "肛門管の部位による知覚の違いが、症状の違いにつながることを考えよう。"
+    },
+    {
+      "question_id": "08-541-01",
+      "chapter": 8,
+      "question_number": 171,
+      "reference_pages": [
+        541,
+        542
+      ],
+      "hint": "門脈の圧が上がったとき、血液が肝臓を迂回して体循環へ戻る経路をたどろう。"
+    },
+    {
+      "question_id": "08-541-02",
+      "chapter": 8,
+      "question_number": 172,
+      "reference_pages": [
+        505,
+        541
+      ],
+      "hint": "出血による循環への影響と、消化管に流れ込んだ血液が肝機能低下時に及ぼす影響を分けよう。"
+    },
+    {
+      "question_id": "08-541-03",
+      "chapter": 8,
+      "question_number": 173,
+      "reference_pages": [
+        541
+      ],
+      "hint": "静脈瘤への処置を、薬剤の注入、局所の結紮、外側からの圧迫に分けよう。"
+    },
+    {
+      "question_id": "08-541-04",
+      "chapter": 8,
+      "question_number": 174,
+      "reference_pages": [
+        538,
+        542
+      ],
+      "hint": "大静脈が閉塞したとき、その上流に位置する身体の領域を確認しよう。"
+    },
+    {
+      "question_id": "08-541-05",
+      "chapter": 8,
+      "question_number": 175,
+      "reference_pages": [
+        542
+      ],
+      "hint": "血栓による閉塞と腫瘍による圧迫・浸潤では、治療の標的がどう異なるか考えよう。"
+    },
+    {
+      "question_id": "08-543-01",
+      "chapter": 8,
+      "question_number": 176,
+      "reference_pages": [
+        543,
+        544
+      ],
+      "hint": "血液や造影剤が本来の血管内にある場合と、血管外に出た場合の画像の違いを考えよう。"
+    },
+    {
+      "question_id": "08-543-02",
+      "chapter": 8,
+      "question_number": 177,
+      "reference_pages": [
+        533,
+        534,
+        535,
+        543
+      ],
+      "hint": "大動脈壁の内部に生じる病変と、血管壁を越えて生じる変化を区別しよう。"
+    },
+    {
+      "question_id": "08-543-03",
+      "chapter": 8,
+      "question_number": 178,
+      "reference_pages": [
+        543,
+        544
+      ],
+      "hint": "原本の画像例で、臓器内にある病変と臓器の外側にある所見を区別してみよう。"
+    },
+    {
+      "question_id": "08-543-04",
+      "chapter": 8,
+      "question_number": 179,
+      "reference_pages": [
+        544
+      ],
+      "hint": "腹部横断像を足側から見た図として、左右と腹側・背側の位置関係を整理しよう。"
+    },
+    {
+      "question_id": "08-543-05",
+      "chapter": 8,
+      "question_number": 180,
+      "reference_pages": [
+        544
+      ],
+      "hint": "空気、液体、充実性組織のX線吸収や超音波反射の違いを思い出そう。"
+    },
+    {
+      "question_id": "08-545-01",
+      "chapter": 8,
+      "question_number": 181,
+      "reference_pages": [
+        545,
+        547
+      ],
+      "hint": "脳にある呼吸調節の仕組みと、動脈血の変化を感知する末梢の仕組みを分けよう。"
+    },
+    {
+      "question_id": "08-545-02",
+      "chapter": 8,
+      "question_number": 182,
+      "reference_pages": [
+        545,
+        546
+      ],
+      "hint": "呼吸器症状を、患者の自覚、分泌物、酸素化、身体の形態変化に分けて整理しよう。"
+    },
+    {
+      "question_id": "08-545-03",
+      "chapter": 8,
+      "question_number": 183,
+      "reference_pages": [
+        545,
+        546
+      ],
+      "hint": "異常呼吸音を連続音と断続音に分け、どのような気道の変化で生じるか考えよう。"
+    },
+    {
+      "question_id": "08-545-04",
+      "chapter": 8,
+      "question_number": 184,
+      "reference_pages": [
+        546,
+        552
+      ],
+      "hint": "微生物の検出、細胞の形態観察、組織の採取で、それぞれ必要な検体を確認しよう。"
+    },
+    {
+      "question_id": "08-545-05",
+      "chapter": 8,
+      "question_number": 185,
+      "reference_pages": [
+        546
+      ],
+      "hint": "気管支鏡や穿刺で採取される液体・細胞・組織と、画像で観察する対象を区別しよう。"
+    },
+    {
+      "question_id": "08-547-01",
+      "chapter": 8,
+      "question_number": 186,
+      "reference_pages": [
+        546,
+        547
+      ],
+      "hint": "最大吸気から勢いよく呼出する場面を想像し、量と割合を区別してみよう。"
+    },
+    {
+      "question_id": "08-547-02",
+      "chapter": 8,
+      "question_number": 187,
+      "reference_pages": [
+        546,
+        547
+      ],
+      "hint": "スパイログラムを描き、最大呼気後に肺内に残る空気も含めて各分画を整理しよう。"
+    },
+    {
+      "question_id": "08-547-03",
+      "chapter": 8,
+      "question_number": 188,
+      "reference_pages": [
+        547
+      ],
+      "hint": "肺を広げにくい状態と、空気を速く吐き出しにくい状態では測定値がどう違うか考えよう。"
+    },
+    {
+      "question_id": "08-547-04",
+      "chapter": 8,
+      "question_number": 189,
+      "reference_pages": [
+        547,
+        548
+      ],
+      "hint": "酸素の取り込みと二酸化炭素の排出を分け、それぞれの測定項目の意味を確認しよう。"
+    },
+    {
+      "question_id": "08-547-05",
+      "chapter": 8,
+      "question_number": 190,
+      "reference_pages": [
+        548
+      ],
+      "hint": "鼻腔の周囲にある各副鼻腔の位置を描き、痛みや炎症が及ぶ部位を考えよう。"
+    },
+    {
+      "question_id": "08-549-01",
+      "chapter": 8,
+      "question_number": 191,
+      "reference_pages": [
+        549
+      ],
+      "hint": "上気道が狭くなる病態を、原因微生物、発症年齢、呼吸音から整理しよう。"
+    },
+    {
+      "question_id": "08-549-02",
+      "chapter": 8,
+      "question_number": 192,
+      "reference_pages": [
+        549
+      ],
+      "hint": "ウイルスの型と亜型の違いを整理し、表面構造と流行の関係を思い出そう。"
+    },
+    {
+      "question_id": "08-549-03",
+      "chapter": 8,
+      "question_number": 193,
+      "reference_pages": [
+        549,
+        550
+      ],
+      "hint": "抗ウイルス薬の名前だけでなく、投与経路や治療を始める時期を整理しよう。"
+    },
+    {
+      "question_id": "08-549-04",
+      "chapter": 8,
+      "question_number": 194,
+      "reference_pages": [
+        550
+      ],
+      "hint": "肺炎の分類では画像だけでなく、発症した場所や医療・介護との関係も考えよう。"
+    },
+    {
+      "question_id": "08-549-05",
+      "chapter": 8,
+      "question_number": 195,
+      "reference_pages": [
+        550
+      ],
+      "hint": "誤嚥が起こりやすい背景疾患と、気道に入った内容物の影響を考えよう。"
+    },
+    {
+      "question_id": "08-551-01",
+      "chapter": 8,
+      "question_number": 196,
+      "reference_pages": [
+        551
+      ],
+      "hint": "検体の種類と、抗原・抗体・遺伝子・染色で調べる対象の違いを整理しよう。"
+    },
+    {
+      "question_id": "08-551-02",
+      "chapter": 8,
+      "question_number": 197,
+      "reference_pages": [
+        550,
+        551,
+        552
+      ],
+      "hint": "原因微生物が確定するまでに得られる情報と、確定後に得られる情報を分けよう。"
+    },
+    {
+      "question_id": "08-551-03",
+      "chapter": 8,
+      "question_number": 198,
+      "reference_pages": [
+        551,
+        552
+      ],
+      "hint": "ウイルスによる肺病変と細菌による肺病変の広がり方や炎症所見を比較しよう。"
+    },
+    {
+      "question_id": "08-551-04",
+      "chapter": 8,
+      "question_number": 199,
+      "reference_pages": [
+        550,
+        552
+      ],
+      "hint": "感染症の局所症状と全身症状を分け、症状が目立たない患者についても考えよう。"
+    },
+    {
+      "question_id": "08-551-05",
+      "chapter": 8,
+      "question_number": 200,
+      "reference_pages": [
+        552
+      ],
+      "hint": "細菌感染で主に反応する血球の種類と、肺胞内に生じる変化を思い出そう。"
+    },
+    {
+      "question_id": "08-553-01",
+      "chapter": 8,
+      "question_number": 201,
+      "reference_pages": [
+        553,
+        554,
+        555
+      ],
+      "hint": "各病原体の細胞壁や薬剤耐性の特徴を、抗菌薬の作用する標的と対応させよう。"
+    },
+    {
+      "question_id": "08-553-02",
+      "chapter": 8,
+      "question_number": 202,
+      "reference_pages": [
+        553,
+        554
+      ],
+      "hint": "緑膿菌が生存しやすい環境と、慢性感染が持続する仕組みを関連づけよう。"
+    },
+    {
+      "question_id": "08-553-03",
+      "chapter": 8,
+      "question_number": 203,
+      "reference_pages": [
+        554,
+        555
+      ],
+      "hint": "気道に入った内容物による直接の傷害と、その後の微生物による感染を区別しよう。"
+    },
+    {
+      "question_id": "08-553-04",
+      "chapter": 8,
+      "question_number": 204,
+      "reference_pages": [
+        552,
+        554
+      ],
+      "hint": "定型的な細菌性肺炎と比較して、咳の性状、好発年齢、検査所見を整理しよう。"
+    },
+    {
+      "question_id": "08-553-05",
+      "chapter": 8,
+      "question_number": 205,
+      "reference_pages": [
+        554
+      ],
+      "hint": "病原体が持つ構造を思い出し、抗菌薬がどの部分を標的とするか考えよう。"
+    },
+    {
+      "question_id": "08-555-01",
+      "chapter": 8,
+      "question_number": 206,
+      "reference_pages": [
+        554,
+        555,
+        558
+      ],
+      "hint": "非定型肺炎の病原体ごとに、患者の背景、感染経路、検査、薬剤を比較しよう。"
+    },
+    {
+      "question_id": "08-555-02",
+      "chapter": 8,
+      "question_number": 207,
+      "reference_pages": [
+        554,
+        555,
+        556,
+        557,
+        558
+      ],
+      "hint": "真菌の構成成分を検出する検査と、病原体に対する免疫反応を調べる検査を分けよう。"
+    },
+    {
+      "question_id": "08-555-03",
+      "chapter": 8,
+      "question_number": 208,
+      "reference_pages": [
+        556,
+        557,
+        558
+      ],
+      "hint": "真菌が体内へ入る経路と、宿主の状態によって異なる肺病変を整理しよう。"
+    },
+    {
+      "question_id": "08-555-04",
+      "chapter": 8,
+      "question_number": 209,
+      "reference_pages": [
+        554,
+        556,
+        557,
+        568
+      ],
+      "hint": "肺アスペルギルス症の各病型を、組織への侵入、空洞内での増殖、過敏反応に分けよう。"
+    },
+    {
+      "question_id": "08-555-05",
+      "chapter": 8,
+      "question_number": 210,
+      "reference_pages": [
+        556,
+        557
+      ],
+      "hint": "同じ真菌でも、増殖する場所や宿主の免疫反応によって病変が変わることを考えよう。"
+    },
+    {
+      "question_id": "08-557-01",
+      "chapter": 8,
+      "question_number": 211,
+      "reference_pages": [
+        557,
+        564
+      ],
+      "hint": "既存の肺病変と真菌の増殖部位との関係を、他のアスペルギルス症の病型と比較しよう。"
+    },
+    {
+      "question_id": "08-557-02",
+      "chapter": 8,
+      "question_number": 212,
+      "reference_pages": [
+        557,
+        568
+      ],
+      "hint": "真菌の組織侵入に対する反応と、抗原に対するアレルギー反応で異なる検査所見を考えよう。"
+    },
+    {
+      "question_id": "08-557-03",
+      "chapter": 8,
+      "question_number": 213,
+      "reference_pages": [
+        557,
+        558
+      ],
+      "hint": "吸入された病原体が肺から他の臓器へ広がる経路を考えよう。"
+    },
+    {
+      "question_id": "08-557-04",
+      "chapter": 8,
+      "question_number": 214,
+      "reference_pages": [
+        557,
+        558,
+        566
+      ],
+      "hint": "真菌そのものの成分を調べる検査と、宿主のアレルギー反応を調べる検査を区別しよう。"
+    },
+    {
+      "question_id": "08-557-05",
+      "chapter": 8,
+      "question_number": 215,
+      "reference_pages": [
+        558
+      ],
+      "hint": "体内に存在する真菌が感染を起こす場合と、環境中から新たに感染する場合を比較しよう。"
+    },
+    {
+      "question_id": "08-559-01",
+      "chapter": 8,
+      "question_number": 216,
+      "reference_pages": [
+        559,
+        560,
+        562,
+        567
+      ],
+      "hint": "気管支粘膜の急性の変化と、肺胞や気管支壁に生じる慢性の構造変化を区別しよう。"
+    },
+    {
+      "question_id": "08-559-02",
+      "chapter": 8,
+      "question_number": 217,
+      "reference_pages": [
+        559,
+        562,
+        564,
+        567
+      ],
+      "hint": "気管支から肺胞へ至る気道の構造を描き、末梢気道と周囲組織の関係を考えよう。"
+    },
+    {
+      "question_id": "08-559-03",
+      "chapter": 8,
+      "question_number": 218,
+      "reference_pages": [
+        560
+      ],
+      "hint": "アレルギー性の炎症と細菌性の炎症で、鼻汁の性状や集まる炎症細胞を比較しよう。"
+    },
+    {
+      "question_id": "08-559-04",
+      "chapter": 8,
+      "question_number": 219,
+      "reference_pages": [
+        560
+      ],
+      "hint": "即時型アレルギーに関与する抗体と、症状を抑える治療・感作に働く治療を分けよう。"
+    },
+    {
+      "question_id": "08-559-05",
+      "chapter": 8,
+      "question_number": 220,
+      "reference_pages": [
+        560
+      ],
+      "hint": "副鼻腔炎の慢性化に関わる複数の原因と、診断に必要な所見を区別しよう。"
+    },
+    {
+      "question_id": "08-561-01",
+      "chapter": 8,
+      "question_number": 221,
+      "reference_pages": [
+        560,
+        561
+      ],
+      "hint": "口蓋扁桃とその周囲の筋・軟口蓋の位置関係を考えよう。"
+    },
+    {
+      "question_id": "08-561-02",
+      "chapter": 8,
+      "question_number": 222,
+      "reference_pages": [
+        547,
+        561,
+        562,
+        563,
+        565,
+        568
+      ],
+      "hint": "持続する気流制限と発作性に変動する気流制限を、病変の構造と関連づけよう。"
+    },
+    {
+      "question_id": "08-561-03",
+      "chapter": 8,
+      "question_number": 223,
+      "reference_pages": [
+        554,
+        562,
+        567
+      ],
+      "hint": "症状の持続期間で定義する疾患と、画像や肺機能で定義する疾患を区別しよう。"
+    },
+    {
+      "question_id": "08-561-04",
+      "chapter": 8,
+      "question_number": 224,
+      "reference_pages": [
+        557,
+        562,
+        568
+      ],
+      "hint": "慢性的に気道が狭くなり、呼気が十分に行えなくなった場合の肺内の空気量を考えよう。"
+    },
+    {
+      "question_id": "08-561-05",
+      "chapter": 8,
+      "question_number": 225,
+      "reference_pages": [
+        562,
+        564
+      ],
+      "hint": "肺胞の構造が壊れる病態と、末梢気道に炎症が起こる病態を比較しよう。"
+    },
+    {
+      "question_id": "08-563-01",
+      "chapter": 8,
+      "question_number": 226,
+      "reference_pages": [
+        563
+      ],
+      "hint": "肺の弾性収縮力が弱くなったとき、吸気と呼気のどちらが特に難しくなるか考えよう。"
+    },
+    {
+      "question_id": "08-563-02",
+      "chapter": 8,
+      "question_number": 227,
+      "reference_pages": [
+        563,
+        564,
+        567
+      ],
+      "hint": "肺胞の壁が失われて空気の占める割合が増えると、胸部画像はどう変化するだろう。"
+    },
+    {
+      "question_id": "08-563-03",
+      "chapter": 8,
+      "question_number": 228,
+      "reference_pages": [
+        547,
+        563,
+        568
+      ],
+      "hint": "ガス交換の面積、肺の伸びやすさ、呼気のしやすさを別々に考えよう。"
+    },
+    {
+      "question_id": "08-563-04",
+      "chapter": 8,
+      "question_number": 229,
+      "reference_pages": [
+        562,
+        564,
+        565
+      ],
+      "hint": "終末細気管支、呼吸細気管支、肺胞の位置を整理し、炎症が生じる部位を考えよう。"
+    },
+    {
+      "question_id": "08-563-05",
+      "chapter": 8,
+      "question_number": 230,
+      "reference_pages": [
+        563,
+        564
+      ],
+      "hint": "慢性的な末梢気道の炎症と、肺胞の構造が壊れる疾患の画像所見を比較しよう。"
+    },
+    {
+      "question_id": "08-565-01",
+      "chapter": 8,
+      "question_number": 231,
+      "reference_pages": [
+        565,
+        566
+      ],
+      "hint": "慢性気道炎症に対する少量長期療法と、感染症に対する短期間の抗菌薬治療を区別しよう。"
+    },
+    {
+      "question_id": "08-565-02",
+      "chapter": 8,
+      "question_number": 232,
+      "reference_pages": [
+        562,
+        565
+      ],
+      "hint": "発作時の気道の変化と、アレルギー反応に関係する免疫学的な機序を整理しよう。"
+    },
+    {
+      "question_id": "08-565-03",
+      "chapter": 8,
+      "question_number": 233,
+      "reference_pages": [
+        565
+      ],
+      "hint": "気道の狭窄が極めて強い場合、空気の流れと呼吸音の関係はどうなるだろう。"
+    },
+    {
+      "question_id": "08-565-04",
+      "chapter": 8,
+      "question_number": 234,
+      "reference_pages": [
+        566
+      ],
+      "hint": "発作の初期に呼吸が促進される段階と、疲労で換気が維持できなくなる段階を考えよう。"
+    },
+    {
+      "question_id": "08-565-05",
+      "chapter": 8,
+      "question_number": 235,
+      "reference_pages": [
+        566
+      ],
+      "hint": "発作時に気道を広げる薬と、気道の炎症を抑える薬の作用を区別しよう。"
+    },
+    {
+      "question_id": "08-567-01",
+      "chapter": 8,
+      "question_number": 236,
+      "reference_pages": [
+        562,
+        564,
+        567
+      ],
+      "hint": "気管支の壁が傷害された場合と肺胞壁が傷害された場合の構造変化を比べよう。"
+    },
+    {
+      "question_id": "08-567-02",
+      "chapter": 8,
+      "question_number": 237,
+      "reference_pages": [
+        562,
+        567
+      ],
+      "hint": "気道に付着した異物や分泌物を排出する仕組みが障害されると何が起こるか考えよう。"
+    },
+    {
+      "question_id": "08-567-03",
+      "chapter": 8,
+      "question_number": 238,
+      "reference_pages": [
+        563,
+        567
+      ],
+      "hint": "気管支拡張症の病型ごとに分泌物の量や性状、炎症、出血との関係を整理しよう。"
+    },
+    {
+      "question_id": "08-567-04",
+      "chapter": 8,
+      "question_number": 239,
+      "reference_pages": [
+        557,
+        563,
+        568
+      ],
+      "hint": "肺に粉じんが蓄積し線維化が進むと、肺の伸びやすさやガス交換はどうなるだろう。"
+    },
+    {
+      "question_id": "08-567-05",
+      "chapter": 8,
+      "question_number": 240,
+      "reference_pages": [
+        568,
+        569
+      ],
+      "hint": "吸入された繊維による長期的な肺実質・胸膜の変化を整理しよう。"
+    },
+    {
+      "question_id": "08-569-01",
+      "chapter": 8,
+      "question_number": 241,
+      "reference_pages": [
+        568,
+        569,
+        576,
+        577,
+        581
+      ],
+      "hint": "粉じんへの曝露から症状や合併症が現れるまでの期間に注目しよう。"
+    },
+    {
+      "question_id": "08-569-02",
+      "chapter": 8,
+      "question_number": 242,
+      "reference_pages": [
+        565,
+        568,
+        569,
+        572
+      ],
+      "hint": "吸入する粉じんの種類と、それによって障害された肺の感染防御機能を考えよう。"
+    },
+    {
+      "question_id": "08-569-03",
+      "chapter": 8,
+      "question_number": 243,
+      "reference_pages": [
+        552,
+        569,
+        573
+      ],
+      "hint": "各過敏性肺炎の病型を、患者の生活環境や職業で接する抗原と対応させよう。"
+    },
+    {
+      "question_id": "08-569-04",
+      "chapter": 8,
+      "question_number": 244,
+      "reference_pages": [
+        569,
+        570,
+        572,
+        573
+      ],
+      "hint": "吸入抗原に対する免疫反応が起こる肺の部位と、洗浄液・画像・肺機能の所見を整理しよう。"
+    },
+    {
+      "question_id": "08-569-05",
+      "chapter": 8,
+      "question_number": 245,
+      "reference_pages": [
+        570,
+        571
+      ],
+      "hint": "肺胞に水分がたまる機序を、血管内の圧の上昇と血管壁の傷害に分けよう。"
+    },
+    {
+      "question_id": "08-571-01",
+      "chapter": 8,
+      "question_number": 246,
+      "reference_pages": [
+        565,
+        570,
+        571,
+        573,
+        580
+      ],
+      "hint": "肺胞内に液体がたまり、肺が硬くなると、肺機能や胸部画像はどう変化するだろう。"
+    },
+    {
+      "question_id": "08-571-02",
+      "chapter": 8,
+      "question_number": 247,
+      "reference_pages": [
+        563,
+        570,
+        571,
+        572
+      ],
+      "hint": "左心系の圧が肺循環へ伝わる経路と、肺毛細血管から水分が移動する仕組みを考えよう。"
+    },
+    {
+      "question_id": "08-571-03",
+      "chapter": 8,
+      "question_number": 248,
+      "reference_pages": [
+        563,
+        565,
+        571,
+        573,
+        576
+      ],
+      "hint": "肺胞に液体が貯留する病態と、感染で膿が生じる病態の症状を比較しよう。"
+    },
+    {
+      "question_id": "08-571-04",
+      "chapter": 8,
+      "question_number": 249,
+      "reference_pages": [
+        569,
+        572,
+        573
+      ],
+      "hint": "アレルギー性の肺病変で生じる炎症細胞の変化と、画像所見が続く期間に注目しよう。"
+    },
+    {
+      "question_id": "08-571-05",
+      "chapter": 8,
+      "question_number": 250,
+      "reference_pages": [
+        572,
+        573
+      ],
+      "hint": "肺胞表面の物質を産生・処理する細胞の働きと、無機物の沈着による病変を区別しよう。"
+    },
+    {
+      "question_id": "08-573-01",
+      "chapter": 8,
+      "question_number": 251,
+      "reference_pages": [
+        557,
+        570,
+        571,
+        572,
+        573
+      ],
+      "hint": "肺胞内に蓄積する物質の種類によって、病理所見や画像がどう変わるか考えよう。"
+    },
+    {
+      "question_id": "08-573-02",
+      "chapter": 8,
+      "question_number": 252,
+      "reference_pages": [
+        563,
+        572,
+        573,
+        574
+      ],
+      "hint": "肺胞を隔てる組織が厚く硬くなると、肺の膨張と酸素の移動はどう変わるだろう。"
+    },
+    {
+      "question_id": "08-573-03",
+      "chapter": 8,
+      "question_number": 253,
+      "reference_pages": [
+        565,
+        572,
+        574
+      ],
+      "hint": "肺が広がりにくい疾患と気道が狭くなる疾患で、肺機能や呼吸音を比較しよう。"
+    },
+    {
+      "question_id": "08-573-04",
+      "chapter": 8,
+      "question_number": 254,
+      "reference_pages": [
+        574
+      ],
+      "hint": "慢性の間質性肺病変の症状と、経過中に急に状態が悪化する場合を区別しよう。"
+    },
+    {
+      "question_id": "08-573-05",
+      "chapter": 8,
+      "question_number": 255,
+      "reference_pages": [
+        574
+      ],
+      "hint": "薬剤に起因する肺の炎症と、細菌感染による肺炎で、症状や検査の違いを考えよう。"
+    },
+    {
+      "question_id": "08-575-01",
+      "chapter": 8,
+      "question_number": 256,
+      "reference_pages": [
+        569,
+        575,
+        576,
+        577
+      ],
+      "hint": "放射線治療の前後で症状がどう変化するか、照射による組織障害と関連づけよう。"
+    },
+    {
+      "question_id": "08-575-02",
+      "chapter": 8,
+      "question_number": 257,
+      "reference_pages": [
+        575,
+        576
+      ],
+      "hint": "肺炎の炎症が胸膜腔に及んだ場合の液体の性状や、全身の炎症反応を考えよう。"
+    },
+    {
+      "question_id": "08-575-03",
+      "chapter": 8,
+      "question_number": 258,
+      "reference_pages": [
+        563,
+        573,
+        575,
+        576
+      ],
+      "hint": "胸膜腔の炎症が長引くと肺の周囲にどのような組織変化が生じるか考えよう。"
+    },
+    {
+      "question_id": "08-575-04",
+      "chapter": 8,
+      "question_number": 259,
+      "reference_pages": [
+        571,
+        572,
+        573,
+        575,
+        576
+      ],
+      "hint": "肺実質の内部に膿がたまる場合と、胸膜腔に膿がたまる場合を区別しよう。"
+    },
+    {
+      "question_id": "08-575-05",
+      "chapter": 8,
+      "question_number": 260,
+      "reference_pages": [
+        575,
+        576
+      ],
+      "hint": "体液の圧による液体の移動と、炎症・腫瘍による液体の貯留を比較しよう。"
+    },
+    {
+      "question_id": "08-577-01",
+      "chapter": 8,
+      "question_number": 261,
+      "reference_pages": [
+        571,
+        577,
+        579
+      ],
+      "hint": "肺に基礎疾患がある場合とない場合を区別し、発症経過と画像を整理しよう。"
+    },
+    {
+      "question_id": "08-577-02",
+      "chapter": 8,
+      "question_number": 262,
+      "reference_pages": [
+        572,
+        577,
+        580
+      ],
+      "hint": "胸膜腔の圧が上昇し続けたとき、肺と縦隔、心臓に戻る血液への影響を考えよう。"
+    },
+    {
+      "question_id": "08-577-03",
+      "chapter": 8,
+      "question_number": 263,
+      "reference_pages": [
+        576,
+        578
+      ],
+      "hint": "胸水を調べる検査のうち、感染による炎症と悪性腫瘍の評価に用いるものを区別しよう。"
+    },
+    {
+      "question_id": "08-577-04",
+      "chapter": 8,
+      "question_number": 264,
+      "reference_pages": [
+        575,
+        576,
+        578
+      ],
+      "hint": "胸水中の成分から病気を推定する検査と、病変の細胞や組織を確認する検査を分けよう。"
+    },
+    {
+      "question_id": "08-577-05",
+      "chapter": 8,
+      "question_number": 265,
+      "reference_pages": [
+        574,
+        578,
+        579
+      ],
+      "hint": "酸素化の程度と二酸化炭素の排出状態を別々に評価してから、呼吸不全の型を判断しよう。"
+    },
+    {
+      "question_id": "08-579-01",
+      "chapter": 8,
+      "question_number": 266,
+      "reference_pages": [
+        528,
+        530,
+        574,
+        578,
+        579
+      ],
+      "hint": "肺胞に空気を送り込む仕組みが障害される場合と、肺胞でのガス交換が障害される場合を比べよう。"
+    },
+    {
+      "question_id": "08-579-02",
+      "chapter": 8,
+      "question_number": 267,
+      "reference_pages": [
+        576,
+        579
+      ],
+      "hint": "気道の内側が閉塞する場合と、肺が外側から圧迫される場合の発症機序を区別しよう。"
+    },
+    {
+      "question_id": "08-579-03",
+      "chapter": 8,
+      "question_number": 268,
+      "reference_pages": [
+        577,
+        580
+      ],
+      "hint": "肺の一部の容積が減ったとき、周囲の構造の移動と気道閉塞を解除する方法を考えよう。"
+    },
+    {
+      "question_id": "08-579-04",
+      "chapter": 8,
+      "question_number": 269,
+      "reference_pages": [
+        572,
+        581
+      ],
+      "hint": "肺の表面と胸壁の内側を覆う膜を図に描き、神経支配と位置関係を確認しよう。"
+    },
+    {
+      "question_id": "08-579-05",
+      "chapter": 8,
+      "question_number": 270,
+      "reference_pages": [
+        563,
+        581
+      ],
+      "hint": "肺胞の隔壁が失われると、肺の伸びやすさとガス交換に使える面積がどう変わるか考えよう。"
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest",
+    "chapter": 8,
+    "stage": "E",
+    "batch": "E01-E07",
+    "version": "V001",
+    "status": "draft_complete_self_checked",
+    "source_problem_bank": "MJQuest_C08_B_P473-581_270Q_V010.json",
+    "source_problem_bank_sha256": "908ec6ae1b5e1c6f079aecba46f721f45fb2858c2fd2351e4524f79b64c04849",
+    "source_pages": [
+      473,
+      581
+    ],
+    "source_question_count": 270,
+    "hint_count": 270,
+    "created_on": "2026-12-12",
+    "schema_status": "暫定・HQ正式仕様未確認",
+    "notes": [
+      "V010の設問・選択肢・正誤を基に個別に制作。",
+      "正答番号の明示・選択肢全文の転記を避け、想起や比較の方向を示す。",
+      "問題本体と工程C・Dの既存データは変更しない。",
+      "工程B最終承認前の参照版。ヒントの教育効果・難易度は未実測。"
+    ]
+  }
+}

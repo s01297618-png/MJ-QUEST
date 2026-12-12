@@ -1,0 +1,6765 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 10,
+  "stage": "A",
+  "status": "pending_HQ_review",
+  "questions": [
+    {
+      "id": "10-690-01",
+      "chapter": 10,
+      "set_number": 1,
+      "question_number": 1,
+      "reference_pages": [
+        690
+      ],
+      "primary_page": 690,
+      "topic": "胎児発育",
+      "question_type": "correct",
+      "question": "妊娠各時期の胎児の特徴について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠11週末の胎児は身長約25cmに達する。",
+          "is_correct": false,
+          "explanation": "約9cmで、25cmは19週末の目安である。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠19週末には皮下血管が透見される半透明の皮膚が代表的である。",
+          "is_correct": false,
+          "explanation": "19週末には全身にうぶ毛が生じる。半透明の皮膚は11週末の特徴である。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠23週末には適切な新生児集中治療により生存できる可能性がある。",
+          "is_correct": true,
+          "explanation": "体重約650gの時期で、NICUでの管理により生存し得る。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠31週末の胎児の体重は約3,000gである。",
+          "is_correct": false,
+          "explanation": "約1,500gであり、3,000gは39週末の目安である。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠39週末では体表の外観は老人様顔貌が代表的である。",
+          "is_correct": false,
+          "explanation": "39週末は成熟児の時期で、老人様顔貌は31週末の記載である。",
+          "reference_pages": [
+            690
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 3
+    },
+    {
+      "id": "10-690-02",
+      "chapter": 10,
+      "set_number": 1,
+      "question_number": 2,
+      "reference_pages": [
+        690
+      ],
+      "primary_page": 690,
+      "topic": "妊娠による母体変化（循環・呼吸）",
+      "question_type": "correct",
+      "question": "妊娠に伴う母体の循環・呼吸の変化について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "心拍出量は妊娠28～32週頃に最大となる。",
+          "is_correct": true,
+          "explanation": "妊娠経過とともに増加し、この時期を過ぎると徐々に減少する。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠中は循環血液量が増加する一方、循環血漿量は減少する。",
+          "is_correct": false,
+          "explanation": "全循環血液量と循環血漿量はともに増加する。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠に伴う心臓への負荷では右室肥大が代表的とされる。",
+          "is_correct": false,
+          "explanation": "テキストでは循環負荷に伴う左心室肥大を挙げている。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 4,
+          "text": "循環血液量の増加に伴い、正常妊娠では動脈血圧が上昇する傾向にある。",
+          "is_correct": false,
+          "explanation": "循環量が増加しても動脈血圧は低下する傾向がある。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子宮の増大に伴い横隔膜が下がり、腹式呼吸が優位になる。",
+          "is_correct": false,
+          "explanation": "横隔膜は挙上し、胸式呼吸となる。",
+          "reference_pages": [
+            690
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-690-03",
+      "chapter": 10,
+      "set_number": 1,
+      "question_number": 3,
+      "reference_pages": [
+        690,
+        691
+      ],
+      "primary_page": 690,
+      "topic": "妊娠による母体変化（腎・性器・内分泌）",
+      "question_type": "correct",
+      "question": "妊娠に伴う母体の生理的変化について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠中は糸球体濾過量が減少し、腎血漿流量は増加する。",
+          "is_correct": false,
+          "explanation": "糸球体濾過量も腎血漿流量も増加する。",
+          "reference_pages": [
+            690
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠中の腟内はアルカリ性に傾き、細菌の繁殖が抑えられる。",
+          "is_correct": false,
+          "explanation": "腟内pHは低下し酸性に傾く。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠末期には子宮頸部が伸長して子宮下部を形成する。",
+          "is_correct": false,
+          "explanation": "伸長するのは子宮峡部で、分娩時に子宮下部となる。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠による下垂体の増大は主として後葉にみられる。",
+          "is_correct": false,
+          "explanation": "下垂体前葉が妊娠3か月頃から増大する。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠中の胎盤はhCGやプロゲステロンを分泌する。",
+          "is_correct": true,
+          "explanation": "胎盤は内分泌臓器として母体の妊娠変化にも関与する。",
+          "reference_pages": [
+            691
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-690-04",
+      "chapter": 10,
+      "set_number": 1,
+      "question_number": 4,
+      "reference_pages": [
+        691
+      ],
+      "primary_page": 691,
+      "topic": "正常分娩（娩出力）",
+      "question_type": "correct",
+      "question": "分娩時の娩出力について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "陣痛は主に腹筋の随意収縮により生じる。",
+          "is_correct": false,
+          "explanation": "陣痛は子宮平滑筋の不随意収縮である。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠陣痛は妊娠中にみられる不規則な子宮収縮である。",
+          "is_correct": true,
+          "explanation": "分娩時の陣痛とは発生時期と規則性が異なる。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 3,
+          "text": "後陣痛は胎児娩出前に始まる分娩第1期の陣痛を指す。",
+          "is_correct": false,
+          "explanation": "後陣痛は分娩後にみられる子宮収縮である。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 4,
+          "text": "腹圧は子宮平滑筋の不随意収縮による娩出力を指す。",
+          "is_correct": false,
+          "explanation": "腹筋、横隔膜、骨盤底の筋の収縮が腹圧に関与する。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 5,
+          "text": "分娩陣痛は妊娠中に散発する不規則な収縮を指す。",
+          "is_correct": false,
+          "explanation": "妊娠中の不規則な収縮は妊娠陣痛であり、分娩時の陣痛は分娩陣痛である。",
+          "reference_pages": [
+            691
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 2,
+      "importance": 4
+    },
+    {
+      "id": "10-690-05",
+      "chapter": 10,
+      "set_number": 1,
+      "question_number": 5,
+      "reference_pages": [
+        691,
+        692
+      ],
+      "primary_page": 691,
+      "topic": "正常分娩（三要素）",
+      "question_type": "incorrect",
+      "question": "分娩の三要素について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "娩出力には子宮収縮による陣痛が含まれる。",
+          "is_correct": true,
+          "explanation": "陣痛は胎児を産道へ押し出す力となる。",
+          "reference_pages": [
+            691
+          ]
+        },
+        {
+          "number": 2,
+          "text": "骨産道は胎児が通過する骨盤腔である。",
+          "is_correct": true,
+          "explanation": "産道は骨産道と軟産道に区別される。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 3,
+          "text": "子宮下部や腟は軟産道を構成する。",
+          "is_correct": true,
+          "explanation": "頸管や外陰までの軟部組織も通過経路となる。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎盤は軟産道を構成する組織の一つである。",
+          "is_correct": false,
+          "explanation": "胎盤は胎児とともに主な娩出物に分類される。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 5,
+          "text": "腹圧は娩出力を高める方向に働く。",
+          "is_correct": true,
+          "explanation": "腹筋などの収縮により娩出を助ける。",
+          "reference_pages": [
+            691
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-692-01",
+      "chapter": 10,
+      "set_number": 2,
+      "question_number": 6,
+      "reference_pages": [
+        692
+      ],
+      "primary_page": 692,
+      "topic": "正常分娩（分娩時期）",
+      "question_type": "correct",
+      "question": "正常分娩の各時期について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "前駆期は子宮口全開大から胎児娩出までの期間である。",
+          "is_correct": false,
+          "explanation": "血性分泌や前陣痛などがみられる分娩前の時期である。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 2,
+          "text": "分娩第1期は胎児娩出から胎盤娩出までの期間である。",
+          "is_correct": false,
+          "explanation": "陣痛開始から子宮口全開大までの開口期である。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 3,
+          "text": "分娩第2期は胎盤娩出を終点とする時期である。",
+          "is_correct": false,
+          "explanation": "第2期は胎児娩出までの娩出期である。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 4,
+          "text": "分娩第3期は胎児娩出から胎盤・臍帯の娩出までの期間である。",
+          "is_correct": true,
+          "explanation": "後産期とも呼ばれる。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 5,
+          "text": "分娩第1期は初産婦より経産婦で長い傾向にある。",
+          "is_correct": false,
+          "explanation": "一般に初産婦で長く、経産婦では短い。",
+          "reference_pages": [
+            692
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-692-02",
+      "chapter": 10,
+      "set_number": 2,
+      "question_number": 7,
+      "reference_pages": [
+        692
+      ],
+      "primary_page": 692,
+      "topic": "正常分娩（経過時間）",
+      "question_type": "correct",
+      "question": "正常分娩の経過について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "規則的な陣痛が10分間隔となるのは正常分娩の第1期が終了する目安である。",
+          "is_correct": false,
+          "explanation": "規則的な10分間隔の陣痛は分娩開始の目安である。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 2,
+          "text": "初産婦と経産婦では分娩第1期の所要時間に差がみられる。",
+          "is_correct": true,
+          "explanation": "テキストでは平均初産婦13～15時間、経産婦6～7時間としている。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 3,
+          "text": "正常分娩の開始を示す規則的な陣痛は、前駆期の血性分泌が消失した後の第2期に出現する。",
+          "is_correct": false,
+          "explanation": "規則的な陣痛は分娩第1期の開始を示す。血性分泌は前駆期の徴候である。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 4,
+          "text": "初産婦と経産婦で分娩所要時間の差が最も大きいのは後産期とされる。",
+          "is_correct": false,
+          "explanation": "原本では特に開口期である第1期の所要時間に差があるとしている。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 5,
+          "text": "前陣痛は規則的な10分間隔の分娩陣痛と同じ時期の徴候である。",
+          "is_correct": false,
+          "explanation": "前陣痛は前駆期にみられ、規則的な陣痛開始から分娩が始まる。",
+          "reference_pages": [
+            692
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 3
+    },
+    {
+      "id": "10-692-03",
+      "chapter": 10,
+      "set_number": 2,
+      "question_number": 8,
+      "reference_pages": [
+        692,
+        693
+      ],
+      "primary_page": 692,
+      "topic": "異所性妊娠（着床部位）",
+      "question_type": "correct",
+      "question": "異所性妊娠の着床部位について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "異所性妊娠のうち卵巣妊娠が最も多い。",
+          "is_correct": false,
+          "explanation": "大部分は卵管妊娠である。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 2,
+          "text": "子宮頸管への着床は腹腔妊娠に分類される。",
+          "is_correct": false,
+          "explanation": "頸管妊娠として区別する。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵管妊娠では卵管峡部が膨大部より好発部位となる。",
+          "is_correct": false,
+          "explanation": "卵管膨大部が最も多く、峡部はそれより少ない。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 4,
+          "text": "卵管間質部妊娠の頻度は卵管峡部妊娠より高い。",
+          "is_correct": false,
+          "explanation": "間質部は約2～5％、峡部は約10～20％と記載される。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子宮腔外への着床のうち最も多い部位は卵管である。",
+          "is_correct": true,
+          "explanation": "原本では異所性妊娠の約98％を卵管妊娠としている。",
+          "reference_pages": [
+            692
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-692-04",
+      "chapter": 10,
+      "set_number": 2,
+      "question_number": 9,
+      "reference_pages": [
+        693
+      ],
+      "primary_page": 693,
+      "topic": "卵管妊娠（原因）",
+      "question_type": "correct",
+      "question": "卵管妊娠の発生要因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "卵管上皮の線毛障害は受精卵の輸送を妨げる要因となる。",
+          "is_correct": true,
+          "explanation": "卵管炎などによる線毛損傷や運動障害が着床異常に関与する。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 2,
+          "text": "卵管妊娠の原因となる卵管の形態異常には過短が代表的である。",
+          "is_correct": false,
+          "explanation": "原本では過長や異常屈曲を挙げている。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵管周囲の癒着は卵管内腔を広げることで着床異常を起こす。",
+          "is_correct": false,
+          "explanation": "癒着による圧迫、屈曲や卵管腔の狭窄が輸送障害をもたらす。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 4,
+          "text": "卵管炎後の輸送障害は線毛運動が過剰になることによる。",
+          "is_correct": false,
+          "explanation": "線毛の損傷や運動不全が受精卵の輸送障害をもたらす。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 5,
+          "text": "卵管峡部のけいれんは卵管妊娠の防止因子として挙げられる。",
+          "is_correct": false,
+          "explanation": "峡部のけいれんも発生要因の一つとして挙げられる。",
+          "reference_pages": [
+            693
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-692-05",
+      "chapter": 10,
+      "set_number": 2,
+      "question_number": 10,
+      "reference_pages": [
+        693,
+        694
+      ],
+      "primary_page": 693,
+      "topic": "卵管妊娠（経過）",
+      "question_type": "incorrect",
+      "question": "卵管妊娠の経過について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "卵管内で受精卵が発育すると卵管は伸展する。",
+          "is_correct": true,
+          "explanation": "卵管は妊娠の進行に伴い伸展する。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 2,
+          "text": "着床部では卵管壁の破壊や侵食が起こり得る。",
+          "is_correct": true,
+          "explanation": "卵管の流産や破裂に至る機序の一つである。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵管妊娠の流産や破裂は主に妊娠後半期に起こる。",
+          "is_correct": false,
+          "explanation": "原本では多くが妊娠12週頃までに起こると記載される。",
+          "reference_pages": [
+            693
+          ]
+        },
+        {
+          "number": 4,
+          "text": "卵管流産では胎芽が卵管腹腔口を経て排出されることがある。",
+          "is_correct": true,
+          "explanation": "卵管壁を破って排出される卵管破裂とは区別される。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 5,
+          "text": "卵管破裂では腹腔内への出血が起こり得る。",
+          "is_correct": true,
+          "explanation": "破裂部からの出血により緊急治療が必要となる。",
+          "reference_pages": [
+            694
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-694-01",
+      "chapter": 10,
+      "set_number": 3,
+      "question_number": 11,
+      "reference_pages": [
+        694
+      ],
+      "primary_page": 694,
+      "topic": "卵管妊娠（流産・破裂）",
+      "question_type": "correct",
+      "question": "卵管妊娠の流産と破裂について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "卵管流産では卵管壁の穿孔部から胎芽が腹腔内に排出される。",
+          "is_correct": false,
+          "explanation": "穿孔部からの排出は卵管破裂であり、卵管流産では卵管腹腔口を経由する。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 2,
+          "text": "卵管破裂は卵管間質部妊娠や卵管峡部妊娠で起こりやすい。",
+          "is_correct": true,
+          "explanation": "原本ではこの2部位を破裂の主な発生部位として挙げている。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵管破裂時は腹腔内への出血より性器出血による失血が主体である。",
+          "is_correct": false,
+          "explanation": "破裂部から血液が腹腔内へ直接流出する。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 4,
+          "text": "卵管流産の際には卵管腹腔口ではなく子宮頸管を経て胎芽が排出される。",
+          "is_correct": false,
+          "explanation": "卵管腹腔口から腹腔内へ排出される病態である。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 5,
+          "text": "卵管破裂では自然止血を期待した経過観察が治療の基本となる。",
+          "is_correct": false,
+          "explanation": "自然止血は期待できず、速やかな外科治療が必要である。",
+          "reference_pages": [
+            694
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-694-02",
+      "chapter": 10,
+      "set_number": 3,
+      "question_number": 12,
+      "reference_pages": [
+        694
+      ],
+      "primary_page": 694,
+      "topic": "卵管妊娠（症状）",
+      "question_type": "correct",
+      "question": "卵管妊娠の臨床症状について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "卵管破裂前には強い腹膜刺激症状が持続することが典型的である。",
+          "is_correct": false,
+          "explanation": "破裂や流産前は特徴的症状に乏しく、軽い下腹部痛程度のことが多い。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 2,
+          "text": "卵管破裂による急性貧血では血圧上昇が代表的な徴候となる。",
+          "is_correct": false,
+          "explanation": "腹腔内出血による急性貧血では血圧低下や失神を生じ得る。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 3,
+          "text": "破裂前の下腹部痛は病変の対側の付属器周辺に出現しやすい。",
+          "is_correct": false,
+          "explanation": "軽度の痛みを病変側の付属器周辺に訴えることが多い。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 4,
+          "text": "卵管破裂に伴う悪心・嘔吐は慢性的な栄養障害の徴候として位置付けられる。",
+          "is_correct": false,
+          "explanation": "腹腔内出血に伴う腹膜刺激症状として出現し得る。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 5,
+          "text": "卵管妊娠では下腹部痛や性器出血に加え、腹腔内出血による失神を生じ得る。",
+          "is_correct": true,
+          "explanation": "大量出血に伴う急性貧血や虚脱の徴候である。",
+          "reference_pages": [
+            694
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-694-03",
+      "chapter": 10,
+      "set_number": 3,
+      "question_number": 13,
+      "reference_pages": [
+        694,
+        695
+      ],
+      "primary_page": 694,
+      "topic": "卵管妊娠（検査）",
+      "question_type": "correct",
+      "question": "卵管妊娠の診断に用いる検査について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "尿中hCGは一般に正常妊娠より高値となる傾向がある。",
+          "is_correct": false,
+          "explanation": "原本では正常妊娠に比べ低値をとることが多いとしている。単独では確定できない。",
+          "reference_pages": [
+            694
+          ]
+        },
+        {
+          "number": 2,
+          "text": "ダグラス窩穿刺は胎芽の着床部位を直接観察する検査である。",
+          "is_correct": false,
+          "explanation": "腹腔内出血を直接確認する方法で、着床部位の観察には腹腔鏡が用いられる。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 3,
+          "text": "経腟超音波は子宮腔内と付属器の観察に有用である。",
+          "is_correct": true,
+          "explanation": "子宮内胎嚢の有無や付属器の所見を調べる。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 4,
+          "text": "腹腔鏡検査では主として尿中hCGの経時変化を評価する。",
+          "is_correct": false,
+          "explanation": "腹腔鏡では着床部位を直接確認できる。hCGは尿や血液で測定する。",
+          "reference_pages": [
+            694,
+            695
+          ]
+        },
+        {
+          "number": 5,
+          "text": "尿中hCGの測定は主として腹腔内出血を直接証明するために行う。",
+          "is_correct": false,
+          "explanation": "妊娠の評価に用いる検査であり、腹腔内出血の直接確認とは異なる。",
+          "reference_pages": [
+            694,
+            695
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-694-04",
+      "chapter": 10,
+      "set_number": 3,
+      "question_number": 14,
+      "reference_pages": [
+        694,
+        695
+      ],
+      "primary_page": 695,
+      "topic": "卵管妊娠（治療）",
+      "question_type": "correct",
+      "question": "卵管妊娠の治療について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "卵管切開術は卵管を温存して妊娠組織を除去する方法である。",
+          "is_correct": true,
+          "explanation": "卵管を縦方向に切開し、内容を取り除いて卵管機能の温存を図る。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 2,
+          "text": "卵管摘出術は異所性妊娠の部位のみを切除して卵管を吻合する術式である。",
+          "is_correct": false,
+          "explanation": "部分切除術の説明であり、卵管摘出術は患側卵管を摘出する。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵管部分切除術では卵管を切開するだけで患部を残す。",
+          "is_correct": false,
+          "explanation": "妊娠部位を区域切除し、原本では卵管吻合術を挙げている。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 4,
+          "text": "メトトレキサートは卵管の収縮を促して妊娠組織を排出させる目的で用いる。",
+          "is_correct": false,
+          "explanation": "絨毛組織を障害する薬剤として、適応を選び使用する。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 5,
+          "text": "メトトレキサートによる保存療法は卵管破裂後の腹腔内出血に対する止血が主目的である。",
+          "is_correct": false,
+          "explanation": "原本では未破裂例の保存療法として扱い、破裂時には緊急外科治療が必要となる。",
+          "reference_pages": [
+            694,
+            695
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-694-05",
+      "chapter": 10,
+      "set_number": 3,
+      "question_number": 15,
+      "reference_pages": [
+        692,
+        695
+      ],
+      "primary_page": 695,
+      "topic": "卵巣妊娠",
+      "question_type": "incorrect",
+      "question": "卵巣妊娠について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "受精卵が卵巣に着床して発育する病態である。",
+          "is_correct": true,
+          "explanation": "着床部位により卵管妊娠などと区別する。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 2,
+          "text": "卵巣妊娠では卵管妊娠と類似した臨床症状がみられる。",
+          "is_correct": true,
+          "explanation": "症状のみでは着床部位を判定しにくい。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠初期に流産または破裂を起こすことがある。",
+          "is_correct": true,
+          "explanation": "原本では妊娠7～8週頃に起こるものが多いとしている。",
+          "reference_pages": [
+            695
+          ]
+        },
+        {
+          "number": 4,
+          "text": "卵巣妊娠は卵管妊娠より頻度の高い異所性妊娠である。",
+          "is_correct": false,
+          "explanation": "卵巣妊娠は約1％とされ、卵管妊娠よりまれである。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 5,
+          "text": "摘出した標本の組織所見が確定診断に役立つ。",
+          "is_correct": true,
+          "explanation": "画像や腹腔鏡で疑われ、組織所見で診断されることが多い。",
+          "reference_pages": [
+            695
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 3
+    },
+    {
+      "id": "10-696-01",
+      "chapter": 10,
+      "set_number": 4,
+      "question_number": 16,
+      "reference_pages": [
+        696
+      ],
+      "primary_page": 696,
+      "topic": "腹腔妊娠",
+      "question_type": "correct",
+      "question": "腹腔妊娠について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "原発性腹腔妊娠は卵管から排出された受精卵が腹膜に再着床する病態である。",
+          "is_correct": false,
+          "explanation": "最初から腹膜面に着床するものが原発性である。",
+          "reference_pages": [
+            696
+          ]
+        },
+        {
+          "number": 2,
+          "text": "続発性腹腔妊娠は最初から腹膜面に着床して発育する病態である。",
+          "is_correct": false,
+          "explanation": "卵管や卵巣から腹腔内へ排出された後も妊娠が継続するものをいう。",
+          "reference_pages": [
+            696
+          ]
+        },
+        {
+          "number": 3,
+          "text": "腹腔妊娠が継続した場合、胎動に伴う症状は子宮収縮が主な原因とされる。",
+          "is_correct": false,
+          "explanation": "胎動時の不快感や疼痛、着床位置に応じた隣接臓器の圧迫症状がみられる。",
+          "reference_pages": [
+            696
+          ]
+        },
+        {
+          "number": 4,
+          "text": "腹腔妊娠の画像診断では主として子宮腔内の胎嚢の発育を確認する。",
+          "is_correct": false,
+          "explanation": "超音波やMRIで腹腔内の胎児と着床位置を評価する。",
+          "reference_pages": [
+            696
+          ]
+        },
+        {
+          "number": 5,
+          "text": "腹腔妊娠の継続により膀胱や直腸の圧迫症状が現れることがある。",
+          "is_correct": true,
+          "explanation": "腹腔内の着床部位によって隣接臓器が圧迫される。",
+          "reference_pages": [
+            696
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 3
+    },
+    {
+      "id": "10-696-02",
+      "chapter": 10,
+      "set_number": 4,
+      "question_number": 17,
+      "reference_pages": [
+        692,
+        696,
+        697
+      ],
+      "primary_page": 696,
+      "topic": "頸管妊娠",
+      "question_type": "correct",
+      "question": "頸管妊娠について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "着床部位は内子宮口より上方の子宮体部粘膜である。",
+          "is_correct": false,
+          "explanation": "内子宮口を越えた頸管粘膜への着床である。",
+          "reference_pages": [
+            696
+          ]
+        },
+        {
+          "number": 2,
+          "text": "頸管妊娠は経産婦より初産婦に多いとされる。",
+          "is_correct": false,
+          "explanation": "流産や分娩、人工妊娠中絶の既往がある経産婦に多いと記載される。",
+          "reference_pages": [
+            696
+          ]
+        },
+        {
+          "number": 3,
+          "text": "頸管妊娠の治療では出血への対応として子宮動脈塞栓術が有用な場合がある。",
+          "is_correct": true,
+          "explanation": "病巣除去時などの大量出血に備えた治療選択肢である。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 4,
+          "text": "頸管妊娠は異所性妊娠の中で卵管妊娠に次ぐ主要な病型で、約10％を占める。",
+          "is_correct": false,
+          "explanation": "原本では頸管妊娠は約1％としている。",
+          "reference_pages": [
+            692
+          ]
+        },
+        {
+          "number": 5,
+          "text": "頸管妊娠の病巣除去では出血よりも卵管の温存が主な問題となる。",
+          "is_correct": false,
+          "explanation": "頸管粘膜への着床であり、大量出血が重要な問題となる。",
+          "reference_pages": [
+            696,
+            697
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-696-03",
+      "chapter": 10,
+      "set_number": 4,
+      "question_number": 18,
+      "reference_pages": [
+        697,
+        698
+      ],
+      "primary_page": 697,
+      "topic": "胞状奇胎（病理・分類）",
+      "question_type": "correct",
+      "question": "胞状奇胎の形態と分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胞状奇胎では胎盤絨毛の異常増殖と水腫状の嚢胞化がみられる。",
+          "is_correct": true,
+          "explanation": "絨毛の腫大がブドウ房状などの形態を生じる。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 2,
+          "text": "全胞状奇胎は正常な外観の絨毛と嚢胞化した絨毛が混在する病型である。",
+          "is_correct": false,
+          "explanation": "これは部分胞状奇胎の特徴である。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 3,
+          "text": "部分胞状奇胎では全絨毛が嚢胞化し、胎芽成分を認めない。",
+          "is_correct": false,
+          "explanation": "全胞状奇胎の説明であり、部分胞状奇胎の嚢胞化は部分的である。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 4,
+          "text": "全胞状奇胎では嚢胞化は胎盤の一部に限局する。",
+          "is_correct": false,
+          "explanation": "全絨毛が嚢胞化し、子宮腔を満たすことが特徴である。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 5,
+          "text": "全胞状奇胎と部分胞状奇胎は子宮筋層への浸潤の有無で分類する。",
+          "is_correct": false,
+          "explanation": "絨毛の嚢胞化の範囲などで区別する。筋層への侵入は侵入胞状奇胎の特徴である。",
+          "reference_pages": [
+            697,
+            698
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-696-04",
+      "chapter": 10,
+      "set_number": 4,
+      "question_number": 19,
+      "reference_pages": [
+        694,
+        697
+      ],
+      "primary_page": 697,
+      "topic": "胞状奇胎（症状）",
+      "question_type": "correct",
+      "question": "全胞状奇胎の臨床像について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮は妊娠週数に比較して小さく硬いことが代表的である。",
+          "is_correct": false,
+          "explanation": "妊娠週数に比して過度に増大し、軟化する場合がある。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 2,
+          "text": "全胞状奇胎の症状は部分胞状奇胎より乏しく、稽留流産に似る。",
+          "is_correct": false,
+          "explanation": "稽留流産に似て症状が乏しいのは部分胞状奇胎の特徴である。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵巣にみられるルテイン嚢胞は部分胞状奇胎の代表所見として挙げられている。",
+          "is_correct": false,
+          "explanation": "原本では全胞状奇胎の症状として片側または両側のルテイン嚢胞を挙げる。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 4,
+          "text": "全胞状奇胎では妊娠週数に比して子宮が過度に増大することがある。",
+          "is_correct": true,
+          "explanation": "絨毛の異常増殖と嚢胞化に伴う子宮腔内病変が関与する。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 5,
+          "text": "全胞状奇胎に伴う出血は主として卵管破裂による腹腔内出血である。",
+          "is_correct": false,
+          "explanation": "胞状奇胎では異常子宮出血がみられる。卵管破裂は別病態である。",
+          "reference_pages": [
+            694,
+            697
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-696-05",
+      "chapter": 10,
+      "set_number": 4,
+      "question_number": 20,
+      "reference_pages": [
+        697,
+        698
+      ],
+      "primary_page": 697,
+      "topic": "胞状奇胎（検査）",
+      "question_type": "incorrect",
+      "question": "胞状奇胎の検査所見について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "全胞状奇胎ではhCGが正常妊娠より高値を示すことが多い。",
+          "is_correct": true,
+          "explanation": "絨毛性病変によりhCGが著しく上昇する場合がある。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 2,
+          "text": "全胞状奇胎の超音波では正常な胎嚢像が代表的である。",
+          "is_correct": false,
+          "explanation": "原本では胎嚢像を認めず、子宮腔全体に特徴的な粒状陰影を認めるとしている。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 3,
+          "text": "部分胞状奇胎では特徴的なエコー所見が部分的にみられる。",
+          "is_correct": true,
+          "explanation": "全胞状奇胎ほど診断が容易でない場合がある。",
+          "reference_pages": [
+            697
+          ]
+        },
+        {
+          "number": 4,
+          "text": "侵入胞状奇胎を疑う場合、CTやMRIが検査に用いられることがある。",
+          "is_correct": true,
+          "explanation": "子宮内除去後の病変評価に画像検査を用いることがある。",
+          "reference_pages": [
+            697,
+            698
+          ]
+        },
+        {
+          "number": 5,
+          "text": "転移の評価では胸部画像検査が用いられる。",
+          "is_correct": true,
+          "explanation": "肺転移の検索が目的となる。",
+          "reference_pages": [
+            698
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-698-01",
+      "chapter": 10,
+      "set_number": 5,
+      "question_number": 21,
+      "reference_pages": [
+        698
+      ],
+      "primary_page": 698,
+      "topic": "胞状奇胎（経過管理）",
+      "question_type": "correct",
+      "question": "胞状奇胎の除去後の経過管理について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "除去後のhCG上昇は子宮内の奇胎組織が消失したことを示す。",
+          "is_correct": false,
+          "explanation": "反復測定で順調な低下を確認する。低下が遷延する場合は残存や侵入などを調べる。",
+          "reference_pages": [
+            698
+          ]
+        },
+        {
+          "number": 2,
+          "text": "除去後のhCG低下が遷延する場合は侵入胞状奇胎や絨毛癌との鑑別が必要となる。",
+          "is_correct": true,
+          "explanation": "超音波、CT、MRI、胸部画像検査なども病変評価に用いられる。",
+          "reference_pages": [
+            698
+          ]
+        },
+        {
+          "number": 3,
+          "text": "侵入胞状奇胎は嚢胞化した絨毛が子宮内膜内にとどまる病態である。",
+          "is_correct": false,
+          "explanation": "奇胎絨毛が子宮筋層にまで入り込む病態である。",
+          "reference_pages": [
+            698
+          ]
+        },
+        {
+          "number": 4,
+          "text": "転移性胞状奇胎の主な転移部位は卵巣である。",
+          "is_correct": false,
+          "explanation": "原本では肺への転移が大部分を占めるとしている。",
+          "reference_pages": [
+            698
+          ]
+        },
+        {
+          "number": 5,
+          "text": "転移性胞状奇胎では子宮内の奇胎組織の除去だけで治療を完結させる。",
+          "is_correct": false,
+          "explanation": "転移性病変は化学療法の対象となる。",
+          "reference_pages": [
+            698
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-698-02",
+      "chapter": 10,
+      "set_number": 5,
+      "question_number": 22,
+      "reference_pages": [
+        698,
+        699
+      ],
+      "primary_page": 698,
+      "topic": "自然流産（胎児側要因）",
+      "question_type": "correct",
+      "question": "自然流産の胎児側の要因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "自然流産の原因となる染色体異常では常染色体モノソミーが最も多い。",
+          "is_correct": false,
+          "explanation": "原本では常染色体トリソミーが最も多いとしている。",
+          "reference_pages": [
+            698,
+            699
+          ]
+        },
+        {
+          "number": 2,
+          "text": "三倍体とは相同染色体の一対のうち1本が欠失した状態を指す。",
+          "is_correct": false,
+          "explanation": "三倍体はゲノムが3セットある状態であり、1本の欠失はモノソミーである。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 3,
+          "text": "頸管無力症は胎児付属物の異常に分類される。",
+          "is_correct": false,
+          "explanation": "母体側の子宮の器質的異常に含まれる。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎盤の異常は自然流産の胎児付属物側の要因に含まれる。",
+          "is_correct": true,
+          "explanation": "前置胎盤、胎盤早期剝離、梗塞などが挙げられる。",
+          "reference_pages": [
+            698
+          ]
+        },
+        {
+          "number": 5,
+          "text": "常染色体トリソミーはゲノム全体が3セットある状態である。",
+          "is_correct": false,
+          "explanation": "特定の染色体が1本余分に存在する状態であり、三倍体とは区別する。",
+          "reference_pages": [
+            699
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-698-03",
+      "chapter": 10,
+      "set_number": 5,
+      "question_number": 23,
+      "reference_pages": [
+        698,
+        699
+      ],
+      "primary_page": 699,
+      "topic": "自然流産（母体側要因）",
+      "question_type": "correct",
+      "question": "自然流産の母体側の要因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮筋腫は母体側の器質的要因に分類される。",
+          "is_correct": true,
+          "explanation": "子宮奇形や頸管無力症などとともに挙げられている。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 2,
+          "text": "黄体機能異常は子宮奇形と同じく母体側の器質的異常に分類される。",
+          "is_correct": false,
+          "explanation": "黄体機能異常は母体側の内分泌異常の一つである。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 3,
+          "text": "母体の甲状腺機能異常は子宮の器質的異常に分類される。",
+          "is_correct": false,
+          "explanation": "内分泌異常として区別される。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 4,
+          "text": "子宮頸管の陳旧性裂傷は母体の内分泌異常に分類される。",
+          "is_correct": false,
+          "explanation": "子宮頸管の裂傷は子宮の器質的異常として挙げられている。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 5,
+          "text": "母体の糖尿病は胎盤や臍帯の異常と同じく胎児付属物側の原因に分類される。",
+          "is_correct": false,
+          "explanation": "糖尿病は母体の内分泌異常として挙げられている。",
+          "reference_pages": [
+            698,
+            699
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-698-04",
+      "chapter": 10,
+      "set_number": 5,
+      "question_number": 24,
+      "reference_pages": [
+        699
+      ],
+      "primary_page": 699,
+      "topic": "自然流産（切迫・進行）",
+      "question_type": "correct",
+      "question": "切迫流産と進行流産の鑑別について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "切迫流産では頸管の開大が診断の特徴となる。",
+          "is_correct": false,
+          "explanation": "切迫流産では頸管は開大していない。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 2,
+          "text": "進行流産では胎児付属物が完全に子宮外へ排出されている。",
+          "is_correct": false,
+          "explanation": "胎児や付属物が完全に排出された状態は完全流産である。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 3,
+          "text": "進行流産では少量の性器出血と軽度の腰痛だけで経過することが典型的である。",
+          "is_correct": false,
+          "explanation": "出血が増量し、疼痛が強く規則的となり頸管が開大する。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 4,
+          "text": "切迫流産では胎児死亡が確認され、妊娠継続が不可能な状態にある。",
+          "is_correct": false,
+          "explanation": "胎児の生存が確認され妊娠継続が可能な状態である。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 5,
+          "text": "進行流産では胎児付属物が子宮内にあっても流産は不可逆的に進行する。",
+          "is_correct": true,
+          "explanation": "子宮壁からの剝離が進み、やがて排出される。",
+          "reference_pages": [
+            699
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-698-05",
+      "chapter": 10,
+      "set_number": 5,
+      "question_number": 25,
+      "reference_pages": [
+        699
+      ],
+      "primary_page": 699,
+      "topic": "自然流産（完全・不全）",
+      "question_type": "incorrect",
+      "question": "完全流産と不全流産について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "完全流産では胎児とその付属物が子宮外に排出されている。",
+          "is_correct": true,
+          "explanation": "内容物の排出の程度による分類である。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 2,
+          "text": "不全流産では妊娠組織の一部が子宮内に残る。",
+          "is_correct": true,
+          "explanation": "胎児付属物などが残存している状態である。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 3,
+          "text": "不全流産では子宮は十分に収縮し、出血は通常速やかに止まる。",
+          "is_correct": false,
+          "explanation": "内容物の残存に伴い子宮の収縮が不十分となり、出血が続く。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 4,
+          "text": "不全流産では子宮口が開大していることがある。",
+          "is_correct": true,
+          "explanation": "進行した流産に伴う頸管所見である。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 5,
+          "text": "完全流産では通常、子宮内容除去術を必要としない。",
+          "is_correct": true,
+          "explanation": "妊娠組織がすでに完全に排出されているためである。",
+          "reference_pages": [
+            699
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-700-01",
+      "chapter": 10,
+      "set_number": 6,
+      "question_number": 26,
+      "reference_pages": [
+        699,
+        700
+      ],
+      "primary_page": 700,
+      "topic": "自然流産（稽留・遷延）",
+      "question_type": "correct",
+      "question": "稽留流産の病態について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎児が生存し、子宮頸管が閉じたまま少量の出血を認める病態である。",
+          "is_correct": false,
+          "explanation": "切迫流産の説明であり、稽留流産では胎児が死亡している。",
+          "reference_pages": [
+            699,
+            700
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎児死亡後に出血などの流産徴候がありながら内容物が排出されない病態である。",
+          "is_correct": false,
+          "explanation": "原本ではこの状態を遷延流産として区別している。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎児が死亡しても流産の徴候がなく子宮内にとどまる病態である。",
+          "is_correct": true,
+          "explanation": "診断時には自覚症状を欠くことがある。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎児付属物の一部が排出された後、残存組織のため出血が続く病態である。",
+          "is_correct": false,
+          "explanation": "不全流産の説明である。",
+          "reference_pages": [
+            699
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎児が死亡し、胎児付属物とともに完全に排出された病態である。",
+          "is_correct": false,
+          "explanation": "完全流産と異なり、稽留流産では子宮内に停滞する。",
+          "reference_pages": [
+            699,
+            700
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-700-02",
+      "chapter": 10,
+      "set_number": 6,
+      "question_number": 27,
+      "reference_pages": [
+        694,
+        700
+      ],
+      "primary_page": 700,
+      "topic": "自然流産（感染）",
+      "question_type": "correct",
+      "question": "感染流産について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "感染流産では細菌感染に伴う発熱や膿性分泌物がみられることがある。",
+          "is_correct": true,
+          "explanation": "流産経過中に感染が生じた病態である。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 2,
+          "text": "敗血症流産は感染が子宮腔内に限局し、全身症状に乏しい病態を指す。",
+          "is_correct": false,
+          "explanation": "感染が進展し敗血症症状を呈した状態である。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 3,
+          "text": "感染流産に伴うショックは主として卵管壁の破裂による腹腔内出血に起因する。",
+          "is_correct": false,
+          "explanation": "感染流産では感染の進展に伴いショックやDICに移行することがある。卵管破裂は別の病態である。",
+          "reference_pages": [
+            694,
+            700
+          ]
+        },
+        {
+          "number": 4,
+          "text": "流産経過中の膿性分泌物は感染の徴候よりも頸管無力症に特徴的な所見である。",
+          "is_correct": false,
+          "explanation": "感染流産では発熱や膿性分泌物がみられる。頸管無力症では明らかな疼痛を伴わない頸管開大などが特徴である。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 5,
+          "text": "感染流産に伴う敗血症はDICの原因としては挙げられていない。",
+          "is_correct": false,
+          "explanation": "感染の進展によりショックやDICに移行する場合がある。",
+          "reference_pages": [
+            700
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-700-03",
+      "chapter": 10,
+      "set_number": 6,
+      "question_number": 28,
+      "reference_pages": [
+        699,
+        700,
+        701
+      ],
+      "primary_page": 700,
+      "topic": "自然流産（診断）",
+      "question_type": "correct",
+      "question": "自然流産の診断に関する記述として、正しいものはどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠初期のhCGが増加しない場合は妊娠の順調な進行を示す。",
+          "is_correct": false,
+          "explanation": "hCGの上昇がない場合や低下する場合には流産を考える。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎嚢径の増大不良は妊娠の良好な予後を示す所見である。",
+          "is_correct": false,
+          "explanation": "胎嚢の増大不良や変形は予後不良所見とされる。",
+          "reference_pages": [
+            701
+          ]
+        },
+        {
+          "number": 3,
+          "text": "子宮頸管開大の有無は主として血中hCG値で判断する。",
+          "is_correct": false,
+          "explanation": "内診によって頸管開大の有無を確認する。hCGは妊娠経過の評価に用いる。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 4,
+          "text": "一度確認された胎児心拍が消失した場合は流産を疑う重要な所見となる。",
+          "is_correct": true,
+          "explanation": "超音波による胎児心拍の確認は胎児生存の評価に用いられる。",
+          "reference_pages": [
+            701
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎児付属物の排出の有無は流産病型の判定には関係しない。",
+          "is_correct": false,
+          "explanation": "完全流産や不全流産の区別に妊娠組織の排出状況が重要となる。",
+          "reference_pages": [
+            699,
+            700
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-700-04",
+      "chapter": 10,
+      "set_number": 6,
+      "question_number": 29,
+      "reference_pages": [
+        695,
+        700,
+        701
+      ],
+      "primary_page": 701,
+      "topic": "自然流産（頸管無力症）",
+      "question_type": "correct",
+      "question": "子宮頸管無力症に関連する流産について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "頸管無力症では強い陣痛様疼痛が先行することが典型的である。",
+          "is_correct": false,
+          "explanation": "明らかな下腹部痛を伴わず子宮口が開大し、破水を起こすことがある。",
+          "reference_pages": [
+            700
+          ]
+        },
+        {
+          "number": 2,
+          "text": "シロッカー手術は子宮腔内に残存する妊娠組織を吸引する術式である。",
+          "is_correct": false,
+          "explanation": "頸管を縫縮する手術であり、子宮内容除去術とは異なる。",
+          "reference_pages": [
+            701
+          ]
+        },
+        {
+          "number": 3,
+          "text": "マクドナルド手術は卵管切開による卵管温存術である。",
+          "is_correct": false,
+          "explanation": "頸管縫縮術の一つである。卵管切開術は別の術式である。",
+          "reference_pages": [
+            695,
+            701
+          ]
+        },
+        {
+          "number": 4,
+          "text": "反復する流産で頸管無力症を認めない場合も頸管縫縮術を原因精査より優先する。",
+          "is_correct": false,
+          "explanation": "頸管無力症以外では染色体、内分泌、免疫などの検査による原因検索を行う。",
+          "reference_pages": [
+            701
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠中期の頸管無力症には頸管縫縮術が行われることがある。",
+          "is_correct": true,
+          "explanation": "シロッカー手術やマクドナルド手術が挙げられる。",
+          "reference_pages": [
+            701
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-700-05",
+      "chapter": 10,
+      "set_number": 6,
+      "question_number": 30,
+      "reference_pages": [
+        701,
+        702,
+        703
+      ],
+      "primary_page": 701,
+      "topic": "妊娠高血圧症候群（基本概念）",
+      "question_type": "incorrect",
+      "question": "妊娠高血圧症候群の基本概念について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "従来の妊娠中毒症に代わって妊娠高血圧症候群という名称が用いられるようになった。",
+          "is_correct": true,
+          "explanation": "原本では2005年の名称変更を示している。",
+          "reference_pages": [
+            701
+          ]
+        },
+        {
+          "number": 2,
+          "text": "浮腫は単独でも妊娠高血圧症候群の診断を満たす所見となる。",
+          "is_correct": false,
+          "explanation": "浮腫は診断基準から除外されており、正常妊娠でもしばしばみられる。",
+          "reference_pages": [
+            701,
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠高血圧腎症では高血圧に蛋白尿を伴う病型がある。",
+          "is_correct": true,
+          "explanation": "高血圧と蛋白尿の組合せは代表的な病型の所見である。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠20週以降に新たに発症する高血圧は妊娠高血圧の評価対象となる。",
+          "is_correct": true,
+          "explanation": "発症時期は病型の判定に重要である。",
+          "reference_pages": [
+            701,
+            702
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠高血圧症候群では母体のみならず胎児への影響も問題となる。",
+          "is_correct": true,
+          "explanation": "母児の多臓器障害に関係する病態として記載されている。",
+          "reference_pages": [
+            702
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-702-01",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 31,
+      "reference_pages": [
+        702
+      ],
+      "primary_page": 702,
+      "topic": "妊娠高血圧症候群（病型）",
+      "question_type": "correct",
+      "question": "妊娠高血圧症候群の病型について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠前に高血圧がなく妊娠20週以降に高血圧と蛋白尿を発症した病型は加重型妊娠高血圧腎症に分類する。",
+          "is_correct": false,
+          "explanation": "妊娠高血圧腎症の代表的な病型である。加重型では妊娠前や妊娠早期の高血圧または腎疾患が背景にある。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠前から蛋白尿を呈する腎疾患があり妊娠後半に高血圧を発症した場合は単純な妊娠高血圧に分類する。",
+          "is_correct": false,
+          "explanation": "原本では加重型妊娠高血圧腎症の一型としている。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠前から高血圧と蛋白尿があり妊娠20週以降に増悪した場合は子癇に分類する。",
+          "is_correct": false,
+          "explanation": "加重型妊娠高血圧腎症に相当する。子癇ではけいれんが問題となる。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 4,
+          "text": "発症時期による早発型と遅発型は妊娠20週を境に区別する。",
+          "is_correct": false,
+          "explanation": "原本では妊娠32週を境に早発型と遅発型を区別する。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠前から高血圧があり妊娠20週以降に蛋白尿が加わる病態は加重型妊娠高血圧腎症に該当する。",
+          "is_correct": true,
+          "explanation": "妊娠前の高血圧を背景に新たな蛋白尿が出現する病型である。",
+          "reference_pages": [
+            702
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-702-02",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 32,
+      "reference_pages": [
+        702
+      ],
+      "primary_page": 702,
+      "topic": "妊娠高血圧症候群（病態）",
+      "question_type": "correct",
+      "question": "妊娠高血圧症候群の病態について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮動脈の血管れん縮は絨毛間腔への血流増加を引き起こす。",
+          "is_correct": false,
+          "explanation": "子宮胎盤循環の血流に悪影響を及ぼし、胎盤機能不全につながり得る。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 2,
+          "text": "血管抵抗の増大は母体の高血圧に関与する。",
+          "is_correct": true,
+          "explanation": "原本では全身の血管れん縮と血管抵抗増加を基本的な病態として説明している。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 3,
+          "text": "脳血管系のれん縮は主に胎盤機能不全を起こす機序である。",
+          "is_correct": false,
+          "explanation": "脳血管系の障害は脳内出血や子癇に関係する。胎盤機能不全には子宮胎盤循環の障害が関与する。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 4,
+          "text": "肝動脈のれん縮は主に子宮内胎児発育障害の直接の機序として説明される。",
+          "is_correct": false,
+          "explanation": "原本では肝動脈のれん縮をHELLP症候群との関連で説明している。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎盤機能不全による胎児発育への影響は胎児の過成長が代表的である。",
+          "is_correct": false,
+          "explanation": "子宮内胎児発育障害につながり得る。",
+          "reference_pages": [
+            702
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-702-03",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 33,
+      "reference_pages": [
+        703
+      ],
+      "primary_page": 703,
+      "topic": "妊娠高血圧症候群（検査）",
+      "question_type": "correct",
+      "question": "妊娠高血圧症候群の評価に用いる検査について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "尿酸値は病態が重症になるほど低下する傾向がある。",
+          "is_correct": false,
+          "explanation": "原本では尿酸値は重症度とともに上昇する傾向を示している。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠初期から蛋白尿・血尿・尿沈渣異常を認める場合は子癇を第一に考える。",
+          "is_correct": false,
+          "explanation": "原本では腎炎の合併を考えるとしている。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "随時尿で蛋白が1回陽性となれば、正常妊娠や尿路感染症との区別は不要である。",
+          "is_correct": false,
+          "explanation": "正常妊婦や尿路感染症でも認め得るため、原本では反復検査や尿蛋白定量を挙げている。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠高血圧腎症では血液凝固系の評価が妊娠継続の判断に役立つ。",
+          "is_correct": true,
+          "explanation": "凝固系の亢進や線溶系の変化を評価し、病態の重症度を把握する。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 5,
+          "text": "正常妊婦でもみられる浮腫は蛋白尿より特異性の高い診断指標である。",
+          "is_correct": false,
+          "explanation": "浮腫は診断基準から除かれ、正常妊婦でもみられる。",
+          "reference_pages": [
+            703
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-702-04",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 34,
+      "reference_pages": [
+        702,
+        703,
+        704
+      ],
+      "primary_page": 703,
+      "topic": "HELLP症候群",
+      "question_type": "correct",
+      "question": "HELLP症候群について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "溶血、肝酵素上昇、血小板減少が特徴となる。",
+          "is_correct": true,
+          "explanation": "HELLPはHemolysis、Elevated Liver enzymes、Low Plateletを表す。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 2,
+          "text": "HELLP症候群では溶血と肝酵素上昇を伴う一方、血小板数は増加する。",
+          "is_correct": false,
+          "explanation": "血小板減少を伴う。Low Plateletが名称に含まれる。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "初発症状として無痛性の性器出血が代表的である。",
+          "is_correct": false,
+          "explanation": "悪心、嘔吐、心窩部痛や季肋部痛などが初発症状となり得る。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 4,
+          "text": "HELLP症候群はけいれんを主徴とする病型である。",
+          "is_correct": false,
+          "explanation": "けいれんを特徴とするのは子癇であり、HELLP症候群は血液・肝機能異常を特徴とする。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 5,
+          "text": "HELLP症候群の合併時は妊娠終了の判断よりも胎児の成熟を待つことが原則である。",
+          "is_correct": false,
+          "explanation": "母体のDICや胎児状態悪化を来し得るため、早期の妊娠終了を検討する。",
+          "reference_pages": [
+            703,
+            704
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-702-05",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 35,
+      "reference_pages": [
+        702,
+        703
+      ],
+      "primary_page": 703,
+      "topic": "子癇",
+      "question_type": "incorrect",
+      "question": "子癇について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子癇では他の原因によるけいれん発作との鑑別が必要となる。",
+          "is_correct": true,
+          "explanation": "てんかんや二次性けいれんを除外することが重要である。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 2,
+          "text": "子癇は妊娠中だけでなく分娩時にも発症し得る。",
+          "is_correct": true,
+          "explanation": "発作の時期によって妊娠子癇、分娩子癇などに区別する。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "子癇はけいれんを伴わない肝酵素上昇と血小板減少を主徴とする。",
+          "is_correct": false,
+          "explanation": "肝酵素上昇、血小板減少、溶血はHELLP症候群の特徴であり、子癇はけいれん発作を特徴とする。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 4,
+          "text": "分娩後に発作を生じる産褥子癇がある。",
+          "is_correct": true,
+          "explanation": "分娩終了後にも発症し得る。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子癇は妊産婦死亡につながることがある。",
+          "is_correct": true,
+          "explanation": "母体の生命を脅かす重篤な合併症である。",
+          "reference_pages": [
+            703
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-704-01",
+      "chapter": 10,
+      "set_number": 8,
+      "question_number": 36,
+      "reference_pages": [
+        703,
+        704
+      ],
+      "primary_page": 704,
+      "topic": "妊娠高血圧症候群（治療）",
+      "question_type": "correct",
+      "question": "妊娠高血圧腎症の治療について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "硫酸マグネシウムは子癇発作の予防に用いられる。",
+          "is_correct": true,
+          "explanation": "原本では子癇防止の目的で使用される薬剤として記載されている。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 2,
+          "text": "ヒドララジンは主に子癇のけいれん予防を目的として用いる。",
+          "is_correct": false,
+          "explanation": "降圧薬として記載されている。けいれん予防には硫酸マグネシウムを用いる。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 3,
+          "text": "メチルドーパは主として胎児の肺成熟を促進するために用いる。",
+          "is_correct": false,
+          "explanation": "妊娠高血圧に対する降圧薬として記載されている。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠高血圧腎症の根本治療は降圧薬の継続による妊娠期間の延長である。",
+          "is_correct": false,
+          "explanation": "根本的な治療は妊娠の終了であり、時期は母児の状態を考慮する。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 5,
+          "text": "HELLP症候群を合併した場合も母体の状態より胎児の成熟を優先して待機する。",
+          "is_correct": false,
+          "explanation": "母体の安全を優先し、重篤な合併症では速やかな妊娠終了を検討する。",
+          "reference_pages": [
+            703,
+            704
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-704-02",
+      "chapter": 10,
+      "set_number": 8,
+      "question_number": 37,
+      "reference_pages": [
+        701,
+        704
+      ],
+      "primary_page": 704,
+      "topic": "妊娠悪阻（臨床像）",
+      "question_type": "correct",
+      "question": "妊娠悪阻の臨床像について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠悪阻は妊娠後半期の高血圧と蛋白尿を主徴とする。",
+          "is_correct": false,
+          "explanation": "高血圧と蛋白尿は妊娠高血圧腎症の代表的所見であり、妊娠悪阻は重い悪心・嘔吐を特徴とする。",
+          "reference_pages": [
+            701,
+            704
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠悪阻では嘔吐が持続しても栄養障害は通常みられない。",
+          "is_correct": false,
+          "explanation": "食物摂取が困難となり、脱水や栄養障害を生じる。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠悪阻が進行すると脱水に加え血圧低下を認めることがある。",
+          "is_correct": true,
+          "explanation": "原本の第2期では全身状態の悪化、頻脈や血圧低下などを挙げる。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠悪阻の第1期では肝・腎機能低下と意識障害が代表的である。",
+          "is_correct": false,
+          "explanation": "重症化した第3期の特徴であり、第1期では持続する悪心・嘔吐が中心となる。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠悪阻の第2期では栄養障害に伴って徐脈が代表的となる。",
+          "is_correct": false,
+          "explanation": "脈拍は細小・頻数となることがある。",
+          "reference_pages": [
+            704
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-704-03",
+      "chapter": 10,
+      "set_number": 8,
+      "question_number": 38,
+      "reference_pages": [
+        704
+      ],
+      "primary_page": 704,
+      "topic": "妊娠悪阻（神経合併症）",
+      "question_type": "correct",
+      "question": "重症妊娠悪阻の神経症状について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "Wernicke脳症は妊娠悪阻に伴うビタミンC不足を主な原因とする。",
+          "is_correct": false,
+          "explanation": "原本ではビタミンB1不足に注意するよう記載されている。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 2,
+          "text": "重症妊娠悪阻にみられる視力障害は妊娠高血圧症候群を合併した場合に限られる。",
+          "is_correct": false,
+          "explanation": "妊娠悪阻自体の重症化でも視力障害などの神経症状を生じ得る。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 3,
+          "text": "原本の第3期では神経症状が軽快し、肝・腎機能は保たれる。",
+          "is_correct": false,
+          "explanation": "肝・腎機能低下とともに頭痛、めまい、視力障害、せん妄などが出現することがある。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠悪阻による神経症状は食事摂取が十分な時期に最も問題となる。",
+          "is_correct": false,
+          "explanation": "摂取困難と栄養障害が進行した重症例で問題となる。",
+          "reference_pages": [
+            704
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠悪阻が重症化した場合はビタミンB1不足に注意する。",
+          "is_correct": true,
+          "explanation": "Wernicke脳症の発症予防のために重要である。",
+          "reference_pages": [
+            704
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-704-04",
+      "chapter": 10,
+      "set_number": 8,
+      "question_number": 39,
+      "reference_pages": [
+        705
+      ],
+      "primary_page": 705,
+      "topic": "多胎妊娠（卵膜）",
+      "question_type": "correct",
+      "question": "胎児を包む卵膜について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎児側から外側へ向かう膜の順序は脱落膜、絨毛膜、羊膜である。",
+          "is_correct": false,
+          "explanation": "外側から脱落膜、絨毛膜、羊膜の順となる。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 2,
+          "text": "脱落膜は母体由来の組織である。",
+          "is_correct": true,
+          "explanation": "絨毛膜と羊膜は胎児由来であり、起源が異なる。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 3,
+          "text": "羊膜は子宮内膜から形成される母体由来の膜である。",
+          "is_correct": false,
+          "explanation": "羊膜は胎児由来の組織である。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 4,
+          "text": "絨毛膜は羊膜よりも胎児に近い側に位置する。",
+          "is_correct": false,
+          "explanation": "羊膜は絨毛膜より内側にあり、羊水腔を囲む。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 5,
+          "text": "絨毛膜は脱落膜と同じく母体由来の膜である。",
+          "is_correct": false,
+          "explanation": "絨毛膜は胎児由来であり、脱落膜は母体由来である。",
+          "reference_pages": [
+            705
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-704-05",
+      "chapter": 10,
+      "set_number": 8,
+      "question_number": 40,
+      "reference_pages": [
+        705
+      ],
+      "primary_page": 705,
+      "topic": "多胎妊娠（一卵性双胎）",
+      "question_type": "incorrect",
+      "question": "一卵性双胎の特徴について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "1個の受精卵から2個の胎芽が発生する。",
+          "is_correct": true,
+          "explanation": "一卵性双胎の成立機序である。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 2,
+          "text": "受精卵の分割時期によって膜性分類が異なる。",
+          "is_correct": true,
+          "explanation": "絨毛膜および羊膜の数は分割時期に関係する。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 3,
+          "text": "一卵性双胎には二絨毛膜二羊膜性双胎が含まれる。",
+          "is_correct": true,
+          "explanation": "一卵性双胎でも二絨毛膜二羊膜となる場合がある。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 4,
+          "text": "一卵性双胎の羊膜は必ず1枚であり、二羊膜性双胎は二卵性に限られる。",
+          "is_correct": false,
+          "explanation": "一卵性でも二羊膜性があり、一絨毛膜二羊膜や二絨毛膜二羊膜に分類され得る。",
+          "reference_pages": [
+            705
+          ]
+        },
+        {
+          "number": 5,
+          "text": "一卵性双胎には一絨毛膜一羊膜性双胎が含まれる。",
+          "is_correct": true,
+          "explanation": "一卵性双胎の膜性分類の一つである。",
+          "reference_pages": [
+            705
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-706-01",
+      "chapter": 10,
+      "set_number": 9,
+      "question_number": 41,
+      "reference_pages": [
+        706
+      ],
+      "primary_page": 706,
+      "topic": "多胎妊娠の膜性分類",
+      "question_type": "correct",
+      "question": "多胎妊娠の膜性分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "一絨毛膜二羊膜性双胎では両児が同一の羊膜腔に存在する。",
+          "is_correct": false,
+          "explanation": "絨毛膜は一つだが羊膜腔は二つに分かれる。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 2,
+          "text": "二卵性双胎は二絨毛膜二羊膜性となる。",
+          "is_correct": true,
+          "explanation": "それぞれ別の卵子が受精し、各児が絨毛膜と羊膜をもつ。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 3,
+          "text": "二卵性双胎では胎児の性別が一致することが診断条件である。",
+          "is_correct": false,
+          "explanation": "同性の場合と異性の場合がある。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 4,
+          "text": "二絨毛膜二羊膜性双胎では両児が一つの絨毛膜を共有する。",
+          "is_correct": false,
+          "explanation": "各児が絨毛膜と羊膜をもつ。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 5,
+          "text": "一絨毛膜一羊膜性双胎では各児を隔てる羊膜が存在する。",
+          "is_correct": false,
+          "explanation": "両児が同じ羊膜腔に存在する（図2）。",
+          "reference_pages": [
+            706
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-706-02",
+      "chapter": 10,
+      "set_number": 9,
+      "question_number": 42,
+      "reference_pages": [
+        706,
+        707
+      ],
+      "primary_page": 706,
+      "topic": "多胎妊娠の経過",
+      "question_type": "correct",
+      "question": "多胎妊娠の妊娠・分娩経過について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠初期のつわりは単胎妊娠より軽い傾向がある。",
+          "is_correct": false,
+          "explanation": "多胎妊娠ではつわりが強い傾向がある。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 2,
+          "text": "在胎期間は平均して40～41週に延長する。",
+          "is_correct": false,
+          "explanation": "原本では平均36～37週とされ、早産を起こしやすい。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 3,
+          "text": "第1児の娩出後は第2児の胎位が固定されるため、胎位の再確認は不要となる。",
+          "is_correct": false,
+          "explanation": "第1児娩出後は内外診や超音波で第2児の胎位・先進部を確認する。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠初期の子宮の大きさは妊娠週数に比べて小さい傾向がある。",
+          "is_correct": false,
+          "explanation": "多胎では子宮は妊娠週数に比べ大きくなる。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠末期には外陰部や下肢の静脈瘤を生じやすい。",
+          "is_correct": true,
+          "explanation": "増大した子宮の影響で静脈還流が妨げられ、浮腫も起こりやすい。",
+          "reference_pages": [
+            706
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-706-03",
+      "chapter": 10,
+      "set_number": 9,
+      "question_number": 43,
+      "reference_pages": [
+        706,
+        707
+      ],
+      "primary_page": 706,
+      "topic": "双胎間輸血症候群",
+      "question_type": "correct",
+      "question": "双胎間輸血症候群（TTTS）について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎盤内の血管吻合を介して胎児間に血液移動が起こる。",
+          "is_correct": true,
+          "explanation": "胎児間の血流の不均衡により、一児または両児に循環障害が生じる。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎児間の血流移動は羊膜腔を経由して生じる。",
+          "is_correct": false,
+          "explanation": "胎盤の血管吻合が血液移動の経路である。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 3,
+          "text": "両児の循環血液量が同程度に増加することが病態の中心である。",
+          "is_correct": false,
+          "explanation": "一方から他方への血流移動による循環の不均衡が問題となる。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 4,
+          "text": "二絨毛膜性双胎に好発する循環障害である。",
+          "is_correct": false,
+          "explanation": "一絨毛膜性双胎に多くみられる。",
+          "reference_pages": [
+            706
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎盤内血管吻合が存在すると一児死亡時の生存児への影響は少なくなる。",
+          "is_correct": false,
+          "explanation": "吻合を介した血流変動により生存児にも循環障害や脳障害が起こり得る。",
+          "reference_pages": [
+            707
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-706-04",
+      "chapter": 10,
+      "set_number": 9,
+      "question_number": 44,
+      "reference_pages": [
+        707
+      ],
+      "primary_page": 707,
+      "topic": "双胎の一児死亡",
+      "question_type": "correct",
+      "question": "双胎の一児が子宮内で死亡した場合について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "二絨毛膜性双胎では共有胎盤の血管吻合を介した障害が典型的である。",
+          "is_correct": false,
+          "explanation": "通常は胎盤内血管吻合がなく、生存児への影響は比較的少ない。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 2,
+          "text": "一絨毛膜性双胎では生存児の脳血流増加が脳障害の主な機序である。",
+          "is_correct": false,
+          "explanation": "生存児の循環血液量が減少して脳血流が低下することが問題となる。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 3,
+          "text": "一絨毛膜性双胎の一児死亡は二絨毛膜性双胎より少ない。",
+          "is_correct": false,
+          "explanation": "原本では一絨毛膜性双胎に多いとされる。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 4,
+          "text": "一絨毛膜性双胎では生存児から死亡児側へ血液が移動し得る。",
+          "is_correct": true,
+          "explanation": "死亡児側への血流移動によって生存児の循環血液量が減少することがある。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 5,
+          "text": "二絨毛膜性双胎の一児死亡では胎盤の血管吻合による循環障害を理由に待機的管理が困難となる。",
+          "is_correct": false,
+          "explanation": "通常は両児間の血管吻合がなく、状況によって待機的管理も可能である。",
+          "reference_pages": [
+            707
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-706-05",
+      "chapter": 10,
+      "set_number": 9,
+      "question_number": 45,
+      "reference_pages": [
+        707
+      ],
+      "primary_page": 707,
+      "topic": "胎位・胎勢・胎向",
+      "question_type": "incorrect",
+      "question": "胎位・胎勢・胎向について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "正常胎勢では児頭が前屈している。",
+          "is_correct": true,
+          "explanation": "顎が胸部に近づき、胎児全体がコンパクトな姿勢をとる。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 2,
+          "text": "縦位は先進部によって頭位と骨盤位に分けられる。",
+          "is_correct": true,
+          "explanation": "頭部が先進するものが頭位、骨盤部が先進するものが骨盤位である。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 3,
+          "text": "縦位で児背が母体の右側を向くものを第一胎向という。",
+          "is_correct": false,
+          "explanation": "右側は第二胎向、左側は第一胎向である。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 4,
+          "text": "横位では胎児と子宮の縦軸がほぼ直交する。",
+          "is_correct": true,
+          "explanation": "縦軸が平行な縦位とは異なる。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎児と子宮の縦軸が斜めに交わる状態を斜位という。",
+          "is_correct": true,
+          "explanation": "胎位は両者の縦軸の関係で分類される。",
+          "reference_pages": [
+            707
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-708-01",
+      "chapter": 10,
+      "set_number": 10,
+      "question_number": 46,
+      "reference_pages": [
+        708
+      ],
+      "primary_page": 708,
+      "topic": "骨盤位",
+      "question_type": "correct",
+      "question": "骨盤位の分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "複殿位では両膝が伸展し足が頭部に近接する。",
+          "is_correct": false,
+          "explanation": "複殿位では股関節と膝関節が屈曲する。",
+          "reference_pages": [
+            708
+          ]
+        },
+        {
+          "number": 2,
+          "text": "不全膝位では両足が先進部となる。",
+          "is_correct": false,
+          "explanation": "一方の膝が先進する型である。",
+          "reference_pages": [
+            708
+          ]
+        },
+        {
+          "number": 3,
+          "text": "全足位では両膝が先進部となる。",
+          "is_correct": false,
+          "explanation": "両足が先進するのが全足位で、両膝が先進するのは全膝位である。",
+          "reference_pages": [
+            708
+          ]
+        },
+        {
+          "number": 4,
+          "text": "単殿位では股関節が屈曲し、膝関節が伸展している。",
+          "is_correct": true,
+          "explanation": "両下肢が体幹前面に伸び、殿部が先進する（図3）。",
+          "reference_pages": [
+            708
+          ]
+        },
+        {
+          "number": 5,
+          "text": "不全足位では左右の足がともに先進する。",
+          "is_correct": false,
+          "explanation": "片足が先進する型で、両足が先進するのは全足位である。",
+          "reference_pages": [
+            708
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-708-02",
+      "chapter": 10,
+      "set_number": 10,
+      "question_number": 47,
+      "reference_pages": [
+        707,
+        708
+      ],
+      "primary_page": 708,
+      "topic": "横位",
+      "question_type": "correct",
+      "question": "横位の特徴について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "横位のままで自然に娩出されることはまれである。",
+          "is_correct": true,
+          "explanation": "胎児の縦軸が子宮の縦軸と直交し、通常の娩出が困難になる。",
+          "reference_pages": [
+            708
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠中の横向きの胎位は真の横位が斜位より多い。",
+          "is_correct": false,
+          "explanation": "原本では真の横位はまれで、多くは斜位とされる。",
+          "reference_pages": [
+            708
+          ]
+        },
+        {
+          "number": 3,
+          "text": "横位では児背の左右の向きを基準に第一・第二胎向を区別する。",
+          "is_correct": false,
+          "explanation": "原本では横位の場合は児頭が母体の左右どちらにあるかで胎向を区別する。",
+          "reference_pages": [
+            707
+          ]
+        },
+        {
+          "number": 4,
+          "text": "横位は児頭が下方にある縦位の一型である。",
+          "is_correct": false,
+          "explanation": "縦位のうち頭部が先進するものは頭位である。",
+          "reference_pages": [
+            707,
+            708
+          ]
+        },
+        {
+          "number": 5,
+          "text": "殿部が下方にある斜位は分娩開始後に頭位となることが多い。",
+          "is_correct": false,
+          "explanation": "殿部が下にある斜位の多くは骨盤位となる。",
+          "reference_pages": [
+            708
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-708-03",
+      "chapter": 10,
+      "set_number": 10,
+      "question_number": 48,
+      "reference_pages": [
+        709
+      ],
+      "primary_page": 709,
+      "topic": "分娩機序の第1回旋",
+      "question_type": "correct",
+      "question": "正常分娩における第1回旋について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "児頭の矢状縫合は骨盤入口の前後径に一致するのが典型である。",
+          "is_correct": false,
+          "explanation": "骨盤入口では横径またはこれに近い斜径に一致する。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 2,
+          "text": "児頭の娩出後に肩幅を骨盤出口の前後径に合わせる運動である。",
+          "is_correct": false,
+          "explanation": "肩甲娩出に関連する児頭の外回旋は第4回旋である。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 3,
+          "text": "児頭が前屈することで小泉門が先進する。",
+          "is_correct": true,
+          "explanation": "児頭は小斜径周囲で産道に接し、通過しやすい姿勢となる。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 4,
+          "text": "児頭の顎が胸部から離れる反屈が中心となる。",
+          "is_correct": false,
+          "explanation": "第1回旋は前屈であり、反屈は第3回旋で起こる。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 5,
+          "text": "児頭の回転軸は胎児の体軸と一致する。",
+          "is_correct": false,
+          "explanation": "第1回旋は両耳を結ぶ方向を軸とする前屈である。",
+          "reference_pages": [
+            709
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-708-04",
+      "chapter": 10,
+      "set_number": 10,
+      "question_number": 49,
+      "reference_pages": [
+        709
+      ],
+      "primary_page": 709,
+      "topic": "分娩機序の第2回旋",
+      "question_type": "correct",
+      "question": "正常分娩における第2回旋について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "児頭が恥骨結合下縁を支点に反屈する運動である。",
+          "is_correct": false,
+          "explanation": "これは第3回旋の機序である。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 2,
+          "text": "骨盤腔では矢状縫合が骨盤の横径に一致するのが通常である。",
+          "is_correct": false,
+          "explanation": "骨盤腔では斜径に一致する。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 3,
+          "text": "骨盤出口では矢状縫合が骨盤の斜径に一致するのが通常である。",
+          "is_correct": false,
+          "explanation": "骨盤出口では前後径に一致する。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 4,
+          "text": "児頭娩出直後に母体の側方へ顔面を向ける運動である。",
+          "is_correct": false,
+          "explanation": "児頭娩出後の外回旋は第4回旋である。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 5,
+          "text": "児頭の後頭部は母体の前方へ向かうように回旋する。",
+          "is_correct": true,
+          "explanation": "胎児の体軸を軸とする回旋によって小泉門が前方へ向く。",
+          "reference_pages": [
+            709
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-708-05",
+      "chapter": 10,
+      "set_number": 10,
+      "question_number": 50,
+      "reference_pages": [
+        709
+      ],
+      "primary_page": 709,
+      "topic": "分娩機序の第3・第4回旋",
+      "question_type": "incorrect",
+      "question": "正常分娩における児頭と肩甲の娩出機序について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "第4回旋は肩幅を骨盤出口の前後径に合わせる運動に関連する。",
+          "is_correct": true,
+          "explanation": "肩甲が産道を通過するための回旋に伴い児頭も回旋する。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 2,
+          "text": "第3回旋では児頭がさらに前屈して会陰から娩出される。",
+          "is_correct": false,
+          "explanation": "第3回旋は第1回旋とは逆の反屈運動である。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 3,
+          "text": "肩甲の娩出は前在肩甲が先行し、その後に後在肩甲が娩出される。",
+          "is_correct": true,
+          "explanation": "前在肩甲を支点として後在肩甲が娩出される。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 4,
+          "text": "第3回旋では児頭の項部が恥骨結合下縁に接して支点となる。",
+          "is_correct": true,
+          "explanation": "この支点を中心とした反屈によって児頭が娩出される。",
+          "reference_pages": [
+            709
+          ]
+        },
+        {
+          "number": 5,
+          "text": "正常な後頭前方位では児頭娩出直後の顔面は母体後方を向く。",
+          "is_correct": true,
+          "explanation": "その後に第4回旋が生じて顔面は母体側方を向く。",
+          "reference_pages": [
+            709
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-710-01",
+      "chapter": 10,
+      "set_number": 11,
+      "question_number": 51,
+      "reference_pages": [
+        710
+      ],
+      "primary_page": 710,
+      "topic": "反屈位",
+      "question_type": "correct",
+      "question": "反屈位の特徴について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "反屈位は主として肩甲娩出時の第4回旋の障害によって起こる。",
+          "is_correct": false,
+          "explanation": "原本では児頭の第1回旋がうまくいかない場合を挙げている。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 2,
+          "text": "反屈の程度は顔位より前頭位の方が強い。",
+          "is_correct": false,
+          "explanation": "前頭位より額位、顔位の方が反屈の程度が強い（図4）。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 3,
+          "text": "反屈位では児頭が骨盤入口に正常に固定されていることが発生条件となる。",
+          "is_correct": false,
+          "explanation": "骨盤入口への固定が妨げられる場合に生じ得る。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 4,
+          "text": "反屈位では顎が胸部に密着することが特徴となる。",
+          "is_correct": false,
+          "explanation": "顎が胸部に近づくのは正常分娩時の屈曲姿勢である。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 5,
+          "text": "児頭の顎が胸部から離れ、額や顔面が先進することがある。",
+          "is_correct": true,
+          "explanation": "児頭が後方に反り返るため、反屈の程度によって先進部が変化する。",
+          "reference_pages": [
+            710
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-710-02",
+      "chapter": 10,
+      "set_number": 11,
+      "question_number": 52,
+      "reference_pages": [
+        709,
+        710,
+        711
+      ],
+      "primary_page": 710,
+      "topic": "後方後頭位",
+      "question_type": "correct",
+      "question": "後方後頭位の特徴について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "児頭が骨盤底で矢状縫合を横径に一致させたまま停止する状態をいう。",
+          "is_correct": false,
+          "explanation": "その状態は低在横定位である。",
+          "reference_pages": [
+            710,
+            711
+          ]
+        },
+        {
+          "number": 2,
+          "text": "児頭の小泉門が母体前方を向くことが本症の特徴である。",
+          "is_correct": false,
+          "explanation": "後頭部にある小泉門は母体後方を向く。",
+          "reference_pages": [
+            709,
+            710
+          ]
+        },
+        {
+          "number": 3,
+          "text": "児頭の第2回旋で後頭部が母体後方へ向く。",
+          "is_correct": true,
+          "explanation": "児頭の顔面は母体前方を向く。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 4,
+          "text": "児頭娩出後の第4回旋によって生じる回旋異常である。",
+          "is_correct": false,
+          "explanation": "骨盤内への進入後、第2回旋で後頭が後方へ向く状態である。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 5,
+          "text": "児頭が骨盤入口で矢状縫合を縦径に一致させたまま進行しない状態をいう。",
+          "is_correct": false,
+          "explanation": "その状態は高在縦定位である。",
+          "reference_pages": [
+            710,
+            711
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-710-03",
+      "chapter": 10,
+      "set_number": 11,
+      "question_number": 53,
+      "reference_pages": [
+        709,
+        710,
+        711
+      ],
+      "primary_page": 711,
+      "topic": "高在縦定位・低在横定位の鑑別",
+      "question_type": "correct",
+      "question": "児頭の回旋進入異常について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "高在縦定位は児頭が骨盤底に達してから停止する状態である。",
+          "is_correct": false,
+          "explanation": "高在縦定位では骨盤入口で進行が停止する。",
+          "reference_pages": [
+            710,
+            711
+          ]
+        },
+        {
+          "number": 2,
+          "text": "低在横定位では第2回旋が起こらず、児頭が骨盤底まで下降して停止する。",
+          "is_correct": true,
+          "explanation": "矢状縫合が骨盤の横径に一致したまま分娩が進まない。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 3,
+          "text": "低在横定位は正常な第2回旋を終えてから起こる。",
+          "is_correct": false,
+          "explanation": "第2回旋が行われないまま児頭が下降する。",
+          "reference_pages": [
+            709,
+            711
+          ]
+        },
+        {
+          "number": 4,
+          "text": "高在縦定位では骨盤入口で児頭の矢状縫合が横径に一致する。",
+          "is_correct": false,
+          "explanation": "骨盤入口の縦径に一致した状態で停止する。",
+          "reference_pages": [
+            710
+          ]
+        },
+        {
+          "number": 5,
+          "text": "低在横定位では矢状縫合が骨盤出口の前後径に一致している。",
+          "is_correct": false,
+          "explanation": "矢状縫合は横径に一致した状態にある。",
+          "reference_pages": [
+            711
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-710-04",
+      "chapter": 10,
+      "set_number": 11,
+      "question_number": 54,
+      "reference_pages": [
+        711
+      ],
+      "primary_page": 711,
+      "topic": "児頭骨盤不均衡の病態",
+      "question_type": "correct",
+      "question": "児頭骨盤不均衡（CPD）について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "児頭と母体骨盤との相対的な大きさの不均衡が問題となる。",
+          "is_correct": true,
+          "explanation": "児頭の大きさと骨盤の広さの組合せによって分娩の可否が変わる。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 2,
+          "text": "児頭の進入や回旋の異常はCPDの発生に関係しない。",
+          "is_correct": false,
+          "explanation": "原本では胎児側の原因として進入・回旋異常も挙げている。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎児水頭症は児頭を小さくするためCPDの発生を抑える。",
+          "is_correct": false,
+          "explanation": "水頭症は児頭側の大きさの異常としてCPDの原因となる。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 4,
+          "text": "CPDは母体骨盤の絶対的な大きさのみで決まる。",
+          "is_correct": false,
+          "explanation": "児頭の大きさ、回旋、応形機能なども関係する。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 5,
+          "text": "十分な陣痛で児頭が順調に下降することがCPDの典型的所見である。",
+          "is_correct": false,
+          "explanation": "陣痛が十分であっても児頭の固定・下降が進まない場合に疑う。",
+          "reference_pages": [
+            711
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-710-05",
+      "chapter": 10,
+      "set_number": 11,
+      "question_number": 55,
+      "reference_pages": [
+        711,
+        712
+      ],
+      "primary_page": 711,
+      "topic": "児頭骨盤不均衡の診断と治療",
+      "question_type": "incorrect",
+      "question": "児頭骨盤不均衡（CPD）の診断と治療について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "原本に記載されたX線骨盤計測の適応は胎児の被曝を考慮する必要がある。",
+          "is_correct": true,
+          "explanation": "撮影は慎重に選択すべき検査として記載されている。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 2,
+          "text": "陣痛が十分で子宮口が全開大しても児頭が固定しないことはCPDを疑う所見である。",
+          "is_correct": true,
+          "explanation": "娩出力が十分でも分娩が進行しないことが手掛かりになる。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 3,
+          "text": "児頭骨盤不均衡によって経腟分娩が困難と判断される場合には帝王切開が選択される。",
+          "is_correct": true,
+          "explanation": "原本では子宮口が開大しても児頭が下降しない場合を挙げている。",
+          "reference_pages": [
+            711,
+            712
+          ]
+        },
+        {
+          "number": 4,
+          "text": "ザイツ（Seitz）法では児頭前面が恥骨結合前面より低い場合を陽性とする。",
+          "is_correct": false,
+          "explanation": "児頭前面が恥骨結合前面より突出する場合を陽性とする。",
+          "reference_pages": [
+            711
+          ]
+        },
+        {
+          "number": 5,
+          "text": "児頭の回旋や応形機能は分娩前のCPDの予測を難しくする要因である。",
+          "is_correct": true,
+          "explanation": "児頭と骨盤の静的な大きさだけでは判定できない。",
+          "reference_pages": [
+            711
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-712-01",
+      "chapter": 10,
+      "set_number": 12,
+      "question_number": 56,
+      "reference_pages": [
+        712,
+        713
+      ],
+      "primary_page": 712,
+      "topic": "羊水過多症の発生機序",
+      "question_type": "correct",
+      "question": "羊水過多症の原因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "母体糖尿病に伴う胎児高血糖は胎児尿の増加を介して羊水過多を生じ得る。",
+          "is_correct": true,
+          "explanation": "胎児尿が増えると羊水の産生量が増加する。",
+          "reference_pages": [
+            712
+          ]
+        },
+        {
+          "number": 2,
+          "text": "前期破水による羊水流出の増加は羊水過多の主な機序である。",
+          "is_correct": false,
+          "explanation": "羊水の流出増加は羊水過少につながる。",
+          "reference_pages": [
+            712,
+            713
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎児の腎尿路系の異常による尿産生低下は羊水過多を生じやすい。",
+          "is_correct": false,
+          "explanation": "胎児尿の産生低下は羊水過少の原因となる。",
+          "reference_pages": [
+            712,
+            713
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎児の無脳症では羊水の嚥下亢進が羊水過多の原因となる。",
+          "is_correct": false,
+          "explanation": "嚥下障害による羊水喪失量の減少が関係する。",
+          "reference_pages": [
+            712
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎児の食道閉鎖では嚥下量の増加によって羊水が増える。",
+          "is_correct": false,
+          "explanation": "食道閉鎖では羊水の嚥下・吸収が妨げられる。",
+          "reference_pages": [
+            712
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-712-02",
+      "chapter": 10,
+      "set_number": 12,
+      "question_number": 57,
+      "reference_pages": [
+        712
+      ],
+      "primary_page": 712,
+      "topic": "羊水過多症の臨床像",
+      "question_type": "correct",
+      "question": "急性羊水過多症について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "慢性羊水過多症より羊水量が少ない傾向がある。",
+          "is_correct": false,
+          "explanation": "原本では慢性型の方が急性型より羊水量が少ないとしている。",
+          "reference_pages": [
+            712
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠7か月頃から徐々に症状が明らかになるのが急性型の典型である。",
+          "is_correct": false,
+          "explanation": "これは慢性型の経過であり、急性型は急激に進行する。",
+          "reference_pages": [
+            712
+          ]
+        },
+        {
+          "number": 3,
+          "text": "子宮筋の過伸展によって分娩時に陣痛が強くなりやすい。",
+          "is_correct": false,
+          "explanation": "微弱陣痛や弛緩出血が起こりやすい。",
+          "reference_pages": [
+            712
+          ]
+        },
+        {
+          "number": 4,
+          "text": "数日のうちに子宮が著しく増大し、呼吸困難を起こすことがある。",
+          "is_correct": true,
+          "explanation": "羊水の急増による子宮の圧迫症状である。",
+          "reference_pages": [
+            712
+          ]
+        },
+        {
+          "number": 5,
+          "text": "分娩時には臍帯脱出の頻度が低くなる。",
+          "is_correct": false,
+          "explanation": "前期破水や臍帯下垂・脱出を起こしやすい。",
+          "reference_pages": [
+            712
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-712-03",
+      "chapter": 10,
+      "set_number": 12,
+      "question_number": 58,
+      "reference_pages": [
+        712,
+        713
+      ],
+      "primary_page": 713,
+      "topic": "羊水過多症の検査・処置",
+      "question_type": "correct",
+      "question": "羊水過多症の検査と処置について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "超音波では羊膜腔が狭く胎児の観察が困難になることが典型である。",
+          "is_correct": false,
+          "explanation": "これは羊水過少症でみられる所見である。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 2,
+          "text": "羊水の組成異常を確認することが羊水過多の診断の中心となる。",
+          "is_correct": false,
+          "explanation": "通常、羊水の性状や組成は正常と同様であり、超音波で量を評価する。",
+          "reference_pages": [
+            712,
+            713
+          ]
+        },
+        {
+          "number": 3,
+          "text": "圧迫症状が強い例では羊水の追加注入が検討される。",
+          "is_correct": false,
+          "explanation": "原本では超音波ガイド下の羊水穿刺吸引を挙げている。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 4,
+          "text": "超音波による胎児奇形の評価は羊水過多症の予後判定に役立たない。",
+          "is_correct": false,
+          "explanation": "胎児奇形の有無や種類を調べ、予後の評価に利用できる。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 5,
+          "text": "超音波で胎児と子宮壁との間に大きな無エコー域を認める。",
+          "is_correct": true,
+          "explanation": "増加した羊水は広いエコーフリースペースとして描出される。",
+          "reference_pages": [
+            713
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-712-04",
+      "chapter": 10,
+      "set_number": 12,
+      "question_number": 59,
+      "reference_pages": [
+        712,
+        713
+      ],
+      "primary_page": 713,
+      "topic": "羊水過少症の原因",
+      "question_type": "correct",
+      "question": "羊水過少症の発生機序について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎児の上部消化管閉鎖は嚥下障害を介して羊水過少を起こす。",
+          "is_correct": false,
+          "explanation": "嚥下による羊水喪失が減少するため羊水過多の原因となる。",
+          "reference_pages": [
+            712,
+            713
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎児の排尿障害は羊水産生の低下に関係する。",
+          "is_correct": true,
+          "explanation": "胎児の腎尿路系の先天異常による尿産生・排尿障害が原因となり得る。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎児尿の産生が増加することが羊水過少の主な機序である。",
+          "is_correct": false,
+          "explanation": "尿産生の低下が原因となる。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 4,
+          "text": "前期破水による羊水過少は羊水産生の過剰によって起こる。",
+          "is_correct": false,
+          "explanation": "前期破水では卵膜からの羊水流出が増加する。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 5,
+          "text": "母体糖尿病による胎児高血糖は胎児尿増加を介して羊水過少を招く。",
+          "is_correct": false,
+          "explanation": "原本では胎児尿増加による羊水過多の原因に挙げている。",
+          "reference_pages": [
+            712,
+            713
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-712-05",
+      "chapter": 10,
+      "set_number": 12,
+      "question_number": 60,
+      "reference_pages": [
+        712,
+        713
+      ],
+      "primary_page": 713,
+      "topic": "羊水過少症の臨床所見",
+      "question_type": "incorrect",
+      "question": "羊水過少症の症状と所見について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "羊水過多症に比べて母体側の自覚症状は少ない。",
+          "is_correct": true,
+          "explanation": "子宮の過伸展に伴う圧迫症状は羊水過多症で問題となりやすい。",
+          "reference_pages": [
+            712,
+            713
+          ]
+        },
+        {
+          "number": 2,
+          "text": "羊水過少例では胎児の状態によって帝王切開が必要になる。",
+          "is_correct": true,
+          "explanation": "原本では胎児仮死が分娩方法の決定に影響することを述べている。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 3,
+          "text": "腹壁から胎児部分を触知しにくくなることが代表的である。",
+          "is_correct": false,
+          "explanation": "羊水量が少ないため胎児部分を明瞭に触れることがある。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 4,
+          "text": "超音波検査では羊膜腔が狭くなる。",
+          "is_correct": true,
+          "explanation": "羊水が減少しているため胎児の観察が難しいこともある。",
+          "reference_pages": [
+            713
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎動を強く感じ、疼痛を訴えることがある。",
+          "is_correct": true,
+          "explanation": "胎動が母体に強く伝わる場合がある。",
+          "reference_pages": [
+            713
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-714-01",
+      "chapter": 10,
+      "set_number": 13,
+      "question_number": 61,
+      "reference_pages": [
+        714,
+        721
+      ],
+      "primary_page": 714,
+      "topic": "前期破水の定義",
+      "question_type": "correct",
+      "question": "前期破水（PROM）の分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "preterm PROMは妊娠37週以降の破水を指す。",
+          "is_correct": false,
+          "explanation": "preterm PROMの条件は37週未満での前期破水である。",
+          "reference_pages": [
+            714
+          ]
+        },
+        {
+          "number": 2,
+          "text": "陣痛発来後、子宮口が全開大する前の破水を前期破水という。",
+          "is_correct": false,
+          "explanation": "この時期の破水は早期破水と区別する（p.721の注記）。",
+          "reference_pages": [
+            714,
+            721
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠35週で陣痛発来前に破水した場合はpreterm PROMに該当する。",
+          "is_correct": true,
+          "explanation": "37週未満の前期破水をpreterm PROMと呼ぶ。",
+          "reference_pages": [
+            714
+          ]
+        },
+        {
+          "number": 4,
+          "text": "子宮口全開大に近い時期の破水はpreterm PROMに分類される。",
+          "is_correct": false,
+          "explanation": "分娩開始後で全開大に近い時期の破水は適時破水である。",
+          "reference_pages": [
+            714
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠38週で陣痛発来前に破水した場合は適時破水に該当する。",
+          "is_correct": false,
+          "explanation": "正期産の時期であっても陣痛発来前の破水は前期破水である。",
+          "reference_pages": [
+            714
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-714-02",
+      "chapter": 10,
+      "set_number": 13,
+      "question_number": 62,
+      "reference_pages": [
+        714,
+        721
+      ],
+      "primary_page": 714,
+      "topic": "前期破水の臨床像",
+      "question_type": "correct",
+      "question": "前期破水の原因・症状・診断について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "破水後は時間が経つほど子宮内感染の危険性が低くなる。",
+          "is_correct": false,
+          "explanation": "破水後の経過時間とともに胎児感染や産褥感染の危険が高くなる。",
+          "reference_pages": [
+            714,
+            721
+          ]
+        },
+        {
+          "number": 2,
+          "text": "羊水流出により腟内容液がアルカリ性に傾くことがある。",
+          "is_correct": true,
+          "explanation": "腟内容液の酸性度の変化は破水を疑う所見となる。",
+          "reference_pages": [
+            714
+          ]
+        },
+        {
+          "number": 3,
+          "text": "卵膜の炎症は卵膜を強化するため前期破水の予防因子となる。",
+          "is_correct": false,
+          "explanation": "卵膜の炎症は前期破水の原因として挙げられている。",
+          "reference_pages": [
+            714
+          ]
+        },
+        {
+          "number": 4,
+          "text": "腟内容液の顕微鏡検査では胎児細胞が認められないことが破水を支持する。",
+          "is_correct": false,
+          "explanation": "胎児細胞やうぶ毛が確認されることが診断の手掛かりとなる。",
+          "reference_pages": [
+            714
+          ]
+        },
+        {
+          "number": 5,
+          "text": "破水後の羊水減少は児先進部の回旋を促進する。",
+          "is_correct": false,
+          "explanation": "羊水減少によって回旋が障害され、分娩が遷延することがある。",
+          "reference_pages": [
+            714
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-714-03",
+      "chapter": 10,
+      "set_number": 13,
+      "question_number": 63,
+      "reference_pages": [
+        715,
+        716
+      ],
+      "primary_page": 715,
+      "topic": "前置胎盤の定義",
+      "question_type": "correct",
+      "question": "前置胎盤の付着部位について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎盤下縁が内子宮口に達しない低い位置にある場合は全前置胎盤である。",
+          "is_correct": false,
+          "explanation": "内子宮口に達しないものは低置胎盤と区別する。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 2,
+          "text": "前置胎盤の判定では胎盤と外子宮口との位置関係を基準とする。",
+          "is_correct": false,
+          "explanation": "胎盤と内子宮口との位置関係で判定する。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎盤が子宮底部にあり、内子宮口から離れていることが本症の特徴である。",
+          "is_correct": false,
+          "explanation": "胎盤が子宮下部に付着することが前置胎盤の特徴である。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎盤が子宮下部に付着し、内子宮口を覆うことがある。",
+          "is_correct": true,
+          "explanation": "胎盤が胎児より先進する位置にある状態である。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 5,
+          "text": "正常位置の胎盤が胎児娩出前に剝離した状態を前置胎盤という。",
+          "is_correct": false,
+          "explanation": "これは常位胎盤早期剝離の定義である。",
+          "reference_pages": [
+            715,
+            716
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-714-04",
+      "chapter": 10,
+      "set_number": 13,
+      "question_number": 64,
+      "reference_pages": [
+        715
+      ],
+      "primary_page": 715,
+      "topic": "前置胎盤の分類",
+      "question_type": "correct",
+      "question": "前置胎盤の2016年版テキストにおける分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "部分前置胎盤では胎盤が内子宮口の一部を覆う。",
+          "is_correct": true,
+          "explanation": "全体を覆う全前置胎盤とは区別する（図5）。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 2,
+          "text": "全前置胎盤は胎盤下縁が内子宮口に接するが覆わない状態である。",
+          "is_correct": false,
+          "explanation": "全前置胎盤では内子宮口全体を覆う。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 3,
+          "text": "辺縁前置胎盤は胎盤が内子宮口全体を覆う状態である。",
+          "is_correct": false,
+          "explanation": "原本の分類では胎盤下縁が内子宮口縁に達する状態を指す。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 4,
+          "text": "低置胎盤では胎盤が内子宮口の一部を覆っている。",
+          "is_correct": false,
+          "explanation": "低置胎盤は下部に付着していても内子宮口に達していない。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 5,
+          "text": "全前置胎盤と部分前置胎盤は胎盤の面積によって区別する。",
+          "is_correct": false,
+          "explanation": "内子宮口の被覆の程度で区別する。",
+          "reference_pages": [
+            715
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-714-05",
+      "chapter": 10,
+      "set_number": 13,
+      "question_number": 65,
+      "reference_pages": [
+        715
+      ],
+      "primary_page": 715,
+      "topic": "前置胎盤のリスク因子",
+      "question_type": "incorrect",
+      "question": "前置胎盤のリスク因子について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "経産婦であることは前置胎盤のリスク因子として挙げられている。",
+          "is_correct": true,
+          "explanation": "原本では経産歴を関連要因の一つとしている。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 2,
+          "text": "高齢妊娠は前置胎盤のリスク因子として挙げられている。",
+          "is_correct": true,
+          "explanation": "妊娠時の年齢も関連要因の一つである。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 3,
+          "text": "多胎妊娠は前置胎盤のリスク因子として挙げられている。",
+          "is_correct": true,
+          "explanation": "単胎妊娠に限らず多胎妊娠でも胎盤付着位置に注意する。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 4,
+          "text": "帝王切開の既往は前置胎盤のリスク因子である。",
+          "is_correct": true,
+          "explanation": "子宮への手術既往に注意する。",
+          "reference_pages": [
+            715
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子宮内容除去術の既往は前置胎盤の発生リスクを低下させる因子である。",
+          "is_correct": false,
+          "explanation": "原本では子宮内容除去術の既往をリスク因子に挙げている。",
+          "reference_pages": [
+            715
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-716-01",
+      "chapter": 10,
+      "set_number": 14,
+      "question_number": 66,
+      "reference_pages": [
+        716,
+        717
+      ],
+      "primary_page": 716,
+      "topic": "前置胎盤の出血",
+      "question_type": "correct",
+      "question": "前置胎盤の出血の特徴について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮下部は胎盤付着により硬化し、裂傷を生じにくくなる。",
+          "is_correct": false,
+          "explanation": "子宮下部は軟化・脆弱化しており、裂傷による出血にも注意する。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠中期以降の無痛性出血が特徴である。",
+          "is_correct": true,
+          "explanation": "明らかな誘因なく出血し、初回は少量の場合が多い。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 3,
+          "text": "分娩開始後は陣痛時より間欠時に出血量が増加する。",
+          "is_correct": false,
+          "explanation": "胎盤の剝離が広がり、陣痛時に増量する傾向がある。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 4,
+          "text": "初発時には突然の激しい腹痛が出血に先行するのが典型である。",
+          "is_correct": false,
+          "explanation": "激痛を伴う出血は常位胎盤早期剝離で問題となる。",
+          "reference_pages": [
+            716,
+            717
+          ]
+        },
+        {
+          "number": 5,
+          "text": "初回の警告出血は通常、大量出血で始まる。",
+          "is_correct": false,
+          "explanation": "初回は少量出血であることが多く、反復する場合もある。",
+          "reference_pages": [
+            716
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-716-02",
+      "chapter": 10,
+      "set_number": 14,
+      "question_number": 67,
+      "reference_pages": [
+        715,
+        716,
+        717
+      ],
+      "primary_page": 716,
+      "topic": "前置胎盤の診断と分娩方法",
+      "question_type": "correct",
+      "question": "前置胎盤の診断と分娩時の対応について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "前置胎盤と診断された安定した妊娠中期の症例では、胎盤早期剝離と同様に直ちに娩出することを基本とする。",
+          "is_correct": false,
+          "explanation": "前置胎盤では母児の状態を評価しながら妊娠継続を図る場合がある。",
+          "reference_pages": [
+            716,
+            717
+          ]
+        },
+        {
+          "number": 2,
+          "text": "経腟超音波では胎盤と内子宮口の位置関係を評価できないため経腹超音波を用いる。",
+          "is_correct": false,
+          "explanation": "原本では経腹および経腟超音波の双方を挙げている。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 3,
+          "text": "超音波で胎盤の厚さを測定して全前置胎盤と部分前置胎盤を区別する。",
+          "is_correct": false,
+          "explanation": "原本では内子宮口の被覆の程度によって区別する。",
+          "reference_pages": [
+            715,
+            716
+          ]
+        },
+        {
+          "number": 4,
+          "text": "全前置胎盤では帝王切開による娩出が選択される。",
+          "is_correct": true,
+          "explanation": "胎盤が内子宮口全体を覆うため経腟娩出が困難となる。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 5,
+          "text": "超音波で胎盤後血腫を確認することが前置胎盤の診断の中心である。",
+          "is_correct": false,
+          "explanation": "胎盤後血腫は常位胎盤早期剝離でみられる所見であり、前置胎盤では内子宮口と胎盤の位置関係を確認する。",
+          "reference_pages": [
+            716,
+            717
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-716-03",
+      "chapter": 10,
+      "set_number": 14,
+      "question_number": 68,
+      "reference_pages": [
+        715,
+        716,
+        717
+      ],
+      "primary_page": 716,
+      "topic": "常位胎盤早期剝離の病態",
+      "question_type": "correct",
+      "question": "常位胎盤早期剝離の定義と発生要因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮体部の正常な位置に付着した胎盤が胎児娩出前に剝離する。",
+          "is_correct": true,
+          "explanation": "剝離範囲は部分的なものから広範囲のものまである。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎児娩出後に胎盤が剝離することを本症という。",
+          "is_correct": false,
+          "explanation": "胎児娩出前に剝離する点が異常である。",
+          "reference_pages": [
+            716
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠高血圧症候群の合併は本症の発生を抑制する要因である。",
+          "is_correct": false,
+          "explanation": "原本では合併し得る病態として挙げられている。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 4,
+          "text": "腹部への外力は胎盤早期剝離の原因から除外される。",
+          "is_correct": false,
+          "explanation": "交通外傷などの外力で発症することもある。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 5,
+          "text": "内子宮口を覆う位置に胎盤が付着することが本症の定義である。",
+          "is_correct": false,
+          "explanation": "これは前置胎盤の特徴である。",
+          "reference_pages": [
+            715,
+            716
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-716-04",
+      "chapter": 10,
+      "set_number": 14,
+      "question_number": 69,
+      "reference_pages": [
+        716,
+        717
+      ],
+      "primary_page": 717,
+      "topic": "常位胎盤早期剝離の症状",
+      "question_type": "correct",
+      "question": "常位胎盤早期剝離の中等症以上の臨床像について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "誘因のない無痛性の少量出血を反復することが典型である。",
+          "is_correct": false,
+          "explanation": "これは前置胎盤の典型像であり、早期剝離では突然の腹痛が特徴となる。",
+          "reference_pages": [
+            716,
+            717
+          ]
+        },
+        {
+          "number": 2,
+          "text": "子宮は軟らかく、胎盤剝離部の圧痛は軽いことが特徴である。",
+          "is_correct": false,
+          "explanation": "子宮は板状に硬くなり、剝離部の圧痛が強くなることがある。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 3,
+          "text": "外出血が少量でも母体に重度の貧血がみられることがある。",
+          "is_correct": true,
+          "explanation": "剝離面からの出血が子宮内にとどまり、外出血量と貧血の程度が一致しない場合がある。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 4,
+          "text": "腹痛は陣痛間欠時に完全に消失することが典型である。",
+          "is_correct": false,
+          "explanation": "突然の激痛で始まり、一般に持続する鈍痛となる。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 5,
+          "text": "腹部の緊張は剝離が進むにつれて低下する傾向がある。",
+          "is_correct": false,
+          "explanation": "腹部が次第に膨満し、緊張することがある。",
+          "reference_pages": [
+            717
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-716-05",
+      "chapter": 10,
+      "set_number": 14,
+      "question_number": 70,
+      "reference_pages": [
+        717
+      ],
+      "primary_page": 717,
+      "topic": "常位胎盤早期剝離の検査・合併症",
+      "question_type": "incorrect",
+      "question": "常位胎盤早期剝離の検査と合併症について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎盤後血腫や胎盤肥厚像が超音波でみられることがある。",
+          "is_correct": true,
+          "explanation": "胎盤剝離を疑う所見だが、臨床症状もあわせて評価する。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎盤剝離面から凝固活性を促す物質が母体血中に流入することがある。",
+          "is_correct": true,
+          "explanation": "原本ではトロンボプラスチンの流入によるDICの発生を述べている。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 3,
+          "text": "血漿フィブリノゲン値の測定はDICの評価に用いられる。",
+          "is_correct": true,
+          "explanation": "血液凝固時間などとともに凝固障害の有無を確認する。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎盤剝離によって胎児のガス交換面積が減少する。",
+          "is_correct": true,
+          "explanation": "胎児心拍モニターによる胎児状態の評価が重要となる。",
+          "reference_pages": [
+            717
+          ]
+        },
+        {
+          "number": 5,
+          "text": "播種性血管内凝固症候群（DIC）では血液凝固能が亢進したままとなり、分娩後出血は少なくなる。",
+          "is_correct": false,
+          "explanation": "凝固因子の消費などによって凝固能が低下し、分娩後の大量出血につながる。",
+          "reference_pages": [
+            717
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-718-01",
+      "chapter": 10,
+      "set_number": 15,
+      "question_number": 71,
+      "reference_pages": [
+        716,
+        717,
+        718
+      ],
+      "primary_page": 718,
+      "topic": "常位胎盤早期剝離の治療",
+      "question_type": "correct",
+      "question": "常位胎盤早期剝離への対応の基本について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "分娩後の止血困難例では子宮の温存が優先され、子宮摘出術は治療の選択肢に含まれない。",
+          "is_correct": false,
+          "explanation": "出血を制御できない場合は子宮摘出術も検討される。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎児の娩出後は母体の凝固障害の評価より胎盤位置の再確認が重要となる。",
+          "is_correct": false,
+          "explanation": "娩出後もDICや大量出血への注意が必要である。",
+          "reference_pages": [
+            717,
+            718
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎児・胎盤の娩出後は子宮収縮不良による出血の危険が低下する。",
+          "is_correct": false,
+          "explanation": "娩出後も子宮収縮不良による弛緩出血が問題となる。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 4,
+          "text": "母児の状態に応じて速やかな胎児・胎盤の娩出を図る。",
+          "is_correct": true,
+          "explanation": "胎盤剝離に伴う母体出血や胎児への影響を考慮する。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠の継続期間をできるだけ延長することが治療の基本である。",
+          "is_correct": false,
+          "explanation": "早期剝離では速やかな娩出を目指す。妊娠継続は安定した前置胎盤で検討される方針である。",
+          "reference_pages": [
+            716,
+            718
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-718-02",
+      "chapter": 10,
+      "set_number": 15,
+      "question_number": 72,
+      "reference_pages": [
+        718,
+        720
+      ],
+      "primary_page": 718,
+      "topic": "過期妊娠の診断と管理",
+      "question_type": "correct",
+      "question": "過期妊娠の診断と管理について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "原本では過期妊娠の分娩誘発に子宮収縮抑制目的のβ受容体刺激薬を挙げている。",
+          "is_correct": false,
+          "explanation": "原本ではプロスタグランジンやオキシトシンを挙げている。β受容体刺激薬は切迫早産の治療項目に記載されている。",
+          "reference_pages": [
+            718,
+            720
+          ]
+        },
+        {
+          "number": 2,
+          "text": "超音波による児頭大横径や大腿骨長の計測は母体の子宮頸管成熟度を直接測定するために行う。",
+          "is_correct": false,
+          "explanation": "これらは胎児の大きさや推定体重の評価に用いる。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎盤機能が低下する過期妊娠では胎児心拍モニターより妊婦の体重測定が胎児状態の評価の中心となる。",
+          "is_correct": false,
+          "explanation": "原本では胎児心拍モニターや胎児胎盤機能検査による厳重な管理を挙げている。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠40週0日に達した時点で過期妊娠と診断する。",
+          "is_correct": false,
+          "explanation": "分娩予定日を過ぎただけでは過期妊娠の定義を満たさない。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 5,
+          "text": "過期妊娠は妊娠42週以降の妊娠継続を指し、正確な分娩予定日の確認が必要である。",
+          "is_correct": true,
+          "explanation": "最終月経初日から起算して294日以上に相当する。",
+          "reference_pages": [
+            718
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-718-03",
+      "chapter": 10,
+      "set_number": 15,
+      "question_number": 73,
+      "reference_pages": [
+        718
+      ],
+      "primary_page": 718,
+      "topic": "過期妊娠の影響",
+      "question_type": "correct",
+      "question": "過期妊娠の母児への影響について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎盤機能は妊娠42週以降にさらに亢進する傾向がある。",
+          "is_correct": false,
+          "explanation": "一定期間を過ぎると胎盤機能の低下が問題となる。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 2,
+          "text": "過熟児では皮下脂肪の増加により皮膚の皺が少なくなる。",
+          "is_correct": false,
+          "explanation": "胎盤機能が低下した場合、やせて皺の多い過熟児となることがある。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎盤機能の低下により胎児尿量が減少し、羊水過少を伴うことがある。",
+          "is_correct": true,
+          "explanation": "妊娠期間の延長に伴う胎盤機能の低下に注意する。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎児の発育が進むため児頭骨盤不均衡の頻度は減少する。",
+          "is_correct": false,
+          "explanation": "児頭が大きくなることによりCPDの発生頻度が増加する。",
+          "reference_pages": [
+            718
+          ]
+        },
+        {
+          "number": 5,
+          "text": "羊水量が増加することが過期妊娠で典型的な変化である。",
+          "is_correct": false,
+          "explanation": "胎児尿量の減少などによって羊水過少となりやすい。",
+          "reference_pages": [
+            718
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-718-04",
+      "chapter": 10,
+      "set_number": 15,
+      "question_number": 74,
+      "reference_pages": [
+        718,
+        719
+      ],
+      "primary_page": 719,
+      "topic": "早産の定義",
+      "question_type": "correct",
+      "question": "早産の在胎週数による分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠21週6日の妊娠中断は早産に分類される。",
+          "is_correct": false,
+          "explanation": "22週未満の妊娠中断は流産に分類する。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠22週0日から36週6日までの分娩は早産である。",
+          "is_correct": true,
+          "explanation": "妊娠22週以降37週未満が早産に該当する。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠38週の分娩でも児の出生体重が低ければ早産に分類する。",
+          "is_correct": false,
+          "explanation": "早産は出生体重ではなく在胎週数で定義される。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠42週0日の分娩は正期産に分類される。",
+          "is_correct": false,
+          "explanation": "42週以降は過期産に該当する。",
+          "reference_pages": [
+            718,
+            719
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠37週0日の分娩は早産に分類される。",
+          "is_correct": false,
+          "explanation": "37週以降42週未満は正期産である。",
+          "reference_pages": [
+            719
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 2,
+      "importance": 5
+    },
+    {
+      "id": "10-718-05",
+      "chapter": 10,
+      "set_number": 15,
+      "question_number": 75,
+      "reference_pages": [
+        719
+      ],
+      "primary_page": 719,
+      "topic": "早産の分類・原因",
+      "question_type": "incorrect",
+      "question": "早産の分類と発生要因について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "重症妊娠高血圧症候群のため妊娠の継続が困難となり人為的に分娩させる場合は自然早産である。",
+          "is_correct": false,
+          "explanation": "母体の適応によって分娩させる場合は人工早産に分類する。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 2,
+          "text": "胎児機能不全は人工早産の胎児側要因となる。",
+          "is_correct": true,
+          "explanation": "妊娠継続が胎児に不利益となる場合に早期娩出が検討される。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 3,
+          "text": "切迫早産は早産期に分娩が始まりかけている状態である。",
+          "is_correct": true,
+          "explanation": "実際に娩出に至った早産とは区別する。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 4,
+          "text": "頸管無力症は自然早産の要因に挙げられる。",
+          "is_correct": true,
+          "explanation": "絨毛膜羊膜炎や多胎妊娠なども要因である。",
+          "reference_pages": [
+            719
+          ]
+        },
+        {
+          "number": 5,
+          "text": "前期破水は自然早産の要因となる。",
+          "is_correct": true,
+          "explanation": "破水を契機に規則的な陣痛が発来することがある。",
+          "reference_pages": [
+            719
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-720-01",
+      "chapter": 10,
+      "set_number": 16,
+      "question_number": 76,
+      "reference_pages": [
+        719,
+        720
+      ],
+      "primary_page": 720,
+      "topic": "切迫早産の治療",
+      "question_type": "correct",
+      "question": "切迫早産の治療と妊娠継続の判断について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎児機能不全を伴っていても妊娠継続を優先することが切迫早産治療の基本である。",
+          "is_correct": false,
+          "explanation": "胎児機能不全などでは妊娠継続が適さない場合がある。",
+          "reference_pages": [
+            719,
+            720
+          ]
+        },
+        {
+          "number": 2,
+          "text": "シロッカー手術は子宮頸管を拡張して分娩を誘発する処置である。",
+          "is_correct": false,
+          "explanation": "頸管縫縮によって子宮口の開大を防ぐ目的で行う。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 3,
+          "text": "2016年版テキストでは子宮収縮抑制薬としてβ受容体遮断薬を挙げている。",
+          "is_correct": false,
+          "explanation": "原本に記載されているのはβ受容体刺激薬である。現在の薬剤選択は別途確認が必要である。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 4,
+          "text": "絨毛膜羊膜炎を合併した場合は感染の有無にかかわらず妊娠期間の延長を優先する。",
+          "is_correct": false,
+          "explanation": "絨毛膜羊膜炎は妊娠継続が適さない場合として挙げられている。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 5,
+          "text": "頸管縫縮術は子宮口の開大を防止する目的で行われることがある。",
+          "is_correct": true,
+          "explanation": "原本ではシロッカー手術、マクドナルド手術を挙げている。",
+          "reference_pages": [
+            720
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-720-02",
+      "chapter": 10,
+      "set_number": 16,
+      "question_number": 77,
+      "reference_pages": [
+        720,
+        721
+      ],
+      "primary_page": 720,
+      "topic": "微弱陣痛の分類",
+      "question_type": "correct",
+      "question": "微弱陣痛の分類と診断について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "原発性と続発性は初産婦と経産婦の違いによって分類する。",
+          "is_correct": false,
+          "explanation": "陣痛が弱くなる時期によって分類される。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 2,
+          "text": "分娩開始時には正常だった陣痛が経過中に微弱になるものを続発性微弱陣痛という。",
+          "is_correct": true,
+          "explanation": "分娩開始当初から弱いものは原発性微弱陣痛である。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 3,
+          "text": "原発性微弱陣痛では分娩開始時の陣痛が正常であることが定義となる。",
+          "is_correct": false,
+          "explanation": "当初から陣痛が微弱な場合を原発性とする。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 4,
+          "text": "陣痛の強さが正常であれば持続時間が短くても微弱陣痛は否定できる。",
+          "is_correct": false,
+          "explanation": "持続時間、回数や規則性も陣痛の効果を左右する。",
+          "reference_pages": [
+            720,
+            721
+          ]
+        },
+        {
+          "number": 5,
+          "text": "微弱陣痛の診断では陣痛の間欠時間より胎盤付着位置を直接の判定基準とする。",
+          "is_correct": false,
+          "explanation": "陣痛の強弱、発作・間欠の時間によって診断する。",
+          "reference_pages": [
+            721
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-720-03",
+      "chapter": 10,
+      "set_number": 16,
+      "question_number": 78,
+      "reference_pages": [
+        720
+      ],
+      "primary_page": 720,
+      "topic": "微弱陣痛の原因",
+      "question_type": "correct",
+      "question": "微弱陣痛の発生要因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮発育不全は子宮筋の過伸展による原因に分類される。",
+          "is_correct": false,
+          "explanation": "子宮の先天異常に分類される。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 2,
+          "text": "母体の全身衰弱は子宮筋の過度の伸展による原因に分類される。",
+          "is_correct": false,
+          "explanation": "全身性の原因に分類され、過伸展とは区別される。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 3,
+          "text": "原本では膀胱・直腸の充満は子宮筋の収縮を促す要因とされている。",
+          "is_correct": false,
+          "explanation": "子宮筋の収縮阻害の要因として挙げられている。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 4,
+          "text": "羊水過多症は子宮筋の過度の伸展を介して微弱陣痛を生じ得る。",
+          "is_correct": true,
+          "explanation": "双胎も子宮筋を過伸展させる要因となる。",
+          "reference_pages": [
+            720
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子宮筋腫による微弱陣痛は子宮筋の収縮が促進されることで起こる。",
+          "is_correct": false,
+          "explanation": "子宮筋腫は子宮筋の収縮を阻害する要因となり得る。",
+          "reference_pages": [
+            720
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 4
+    },
+    {
+      "id": "10-720-04",
+      "chapter": 10,
+      "set_number": 16,
+      "question_number": 79,
+      "reference_pages": [
+        709,
+        711,
+        720,
+        721
+      ],
+      "primary_page": 721,
+      "topic": "遷延分娩の原因",
+      "question_type": "correct",
+      "question": "遷延分娩の原因について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "児頭骨盤不均衡は児頭と骨盤の関係より陣痛の強さだけで説明される。",
+          "is_correct": false,
+          "explanation": "児頭と骨盤の大きさの不均衡が分娩進行を妨げる。",
+          "reference_pages": [
+            711,
+            721
+          ]
+        },
+        {
+          "number": 2,
+          "text": "軟産道強靱は娩出物の異常に分類される。",
+          "is_correct": false,
+          "explanation": "軟産道が硬く拡張しにくい産道側の異常である。",
+          "reference_pages": [
+            721
+          ]
+        },
+        {
+          "number": 3,
+          "text": "娩出力の異常である微弱陣痛が原因となる。",
+          "is_correct": true,
+          "explanation": "原本では遷延分娩の原因の約半数を占めると述べている。",
+          "reference_pages": [
+            721
+          ]
+        },
+        {
+          "number": 4,
+          "text": "児頭の回旋異常は分娩の進行を促す要因として分類される。",
+          "is_correct": false,
+          "explanation": "児頭の回旋異常は遷延分娩の原因となり得る。",
+          "reference_pages": [
+            709,
+            721
+          ]
+        },
+        {
+          "number": 5,
+          "text": "微弱陣痛は分娩の三要素のうち産道の異常に分類される。",
+          "is_correct": false,
+          "explanation": "微弱陣痛は娩出力の異常である。",
+          "reference_pages": [
+            720,
+            721
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-720-05",
+      "chapter": 10,
+      "set_number": 16,
+      "question_number": 80,
+      "reference_pages": [
+        721
+      ],
+      "primary_page": 721,
+      "topic": "遷延分娩の経過",
+      "question_type": "incorrect",
+      "question": "遷延分娩の第1期における経過について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "破水後は経過時間が長くなるほど胎児感染や産褥感染の危険が低下する。",
+          "is_correct": false,
+          "explanation": "破水後の時間の経過に伴い感染の危険が高くなる。",
+          "reference_pages": [
+            721
+          ]
+        },
+        {
+          "number": 2,
+          "text": "羊水が流出すると胎盤や臍帯が圧迫される危険がある。",
+          "is_correct": true,
+          "explanation": "前期・早期破水を伴う遷延分娩で胎児状態の悪化に注意する。",
+          "reference_pages": [
+            721
+          ]
+        },
+        {
+          "number": 3,
+          "text": "遷延分娩では胎児仮死の危険が予想される。",
+          "is_correct": true,
+          "explanation": "分娩所要時間が延長することで母児に負担がかかる。",
+          "reference_pages": [
+            721
+          ]
+        },
+        {
+          "number": 4,
+          "text": "分娩第1期は子宮口が全開大するまでの期間である。",
+          "is_correct": true,
+          "explanation": "この時期の分娩遷延では母児の状態に注意する。",
+          "reference_pages": [
+            721
+          ]
+        },
+        {
+          "number": 5,
+          "text": "早期破水は分娩陣痛開始後、子宮口全開大前の破水を指す。",
+          "is_correct": true,
+          "explanation": "陣痛発来前に生じる前期破水と区別される。",
+          "reference_pages": [
+            721
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-722-01",
+      "chapter": 10,
+      "set_number": 17,
+      "question_number": 81,
+      "reference_pages": [
+        722
+      ],
+      "primary_page": 722,
+      "topic": "遷延分娩の第2期",
+      "question_type": "correct",
+      "question": "遷延分娩の第2期における胎児管理について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "分娩監視装置では胎児心拍よりも子宮口開大度を連続測定する。",
+          "is_correct": false,
+          "explanation": "陣痛と胎児心拍を連続監視する装置である。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 2,
+          "text": "微弱陣痛に腹圧の過剰が加わることが典型的な娩出力の異常である。",
+          "is_correct": false,
+          "explanation": "原本では微弱陣痛に腹圧の不足が加わることを挙げている。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 3,
+          "text": "児頭や臍帯の圧迫によって胎児仮死の危険が高まる。",
+          "is_correct": true,
+          "explanation": "娩出期の延長や娩出力不足によって胎児の状態が悪化し得る。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 4,
+          "text": "胎児の危険徴候が出現した場合は陣痛促進を優先して経腟分娩を続ける。",
+          "is_correct": false,
+          "explanation": "危険徴候があれば吸引・鉗子・帝王切開などによる急速遂娩を検討する。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 5,
+          "text": "オキシトシンは過強陣痛を抑えて娩出期を延長する目的で用いる。",
+          "is_correct": false,
+          "explanation": "陣痛促進薬であり、適応と安全性を評価したうえで使用する。",
+          "reference_pages": [
+            722
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-722-02",
+      "chapter": 10,
+      "set_number": 17,
+      "question_number": 82,
+      "reference_pages": [
+        722
+      ],
+      "primary_page": 722,
+      "topic": "会陰裂傷の深達度",
+      "question_type": "correct",
+      "question": "分娩における会陰裂傷の分類について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "第2度では会陰の筋層まで裂傷が及ぶが肛門括約筋は損傷しない。",
+          "is_correct": true,
+          "explanation": "肛門括約筋が損傷すると第3度に相当する。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 2,
+          "text": "第1度では腟粘膜に加えて会陰筋層の損傷がみられる。",
+          "is_correct": false,
+          "explanation": "第1度は会陰皮膚と腟粘膜にとどまる。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 3,
+          "text": "第3度では直腸粘膜まで裂傷が及ぶことが分類の条件である。",
+          "is_correct": false,
+          "explanation": "肛門括約筋に及ぶものが第3度で、直腸粘膜に及ぶものは第4度である。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 4,
+          "text": "第4度では肛門括約筋の損傷はなく腟粘膜の裂傷を認める。",
+          "is_correct": false,
+          "explanation": "肛門・直腸粘膜にまで達する深い裂傷である。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 5,
+          "text": "会陰裂傷の程度は裂傷の長さによって4段階に区分する。",
+          "is_correct": false,
+          "explanation": "分類は裂傷が及ぶ組織の深さによる。",
+          "reference_pages": [
+            722
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-722-03",
+      "chapter": 10,
+      "set_number": 17,
+      "question_number": 83,
+      "reference_pages": [
+        722,
+        723
+      ],
+      "primary_page": 722,
+      "topic": "会陰裂傷の発生と修復",
+      "question_type": "correct",
+      "question": "分娩時の会陰裂傷の特徴と治療について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "会陰裂傷では腟入口付近よりも子宮頸部の裂傷を伴うことが典型的である。",
+          "is_correct": false,
+          "explanation": "腟入口付近の腟壁損傷を伴うことが多い。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 2,
+          "text": "会陰裂傷の修復は通常、産褥期の子宮復古が終了してから開始する。",
+          "is_correct": false,
+          "explanation": "原本では胎盤娩出直後から縫合を開始する。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 3,
+          "text": "会陰皮膚の損傷のみで筋層に達しない裂傷は第2度に相当する。",
+          "is_correct": false,
+          "explanation": "皮膚・粘膜にとどまる裂傷は第1度である。",
+          "reference_pages": [
+            722
+          ]
+        },
+        {
+          "number": 4,
+          "text": "子宮腔と腹腔が交通する裂傷は第4度会陰裂傷に分類される。",
+          "is_correct": false,
+          "explanation": "この交通は完全子宮破裂の特徴である。会陰裂傷の深達度とは異なる。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎児先進部が大きい場合は会陰裂傷の原因となり得る。",
+          "is_correct": true,
+          "explanation": "会陰部の伸展不良も裂傷の発生に関与する。",
+          "reference_pages": [
+            722
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-722-04",
+      "chapter": 10,
+      "set_number": 17,
+      "question_number": 84,
+      "reference_pages": [
+        723
+      ],
+      "primary_page": 723,
+      "topic": "子宮破裂",
+      "question_type": "correct",
+      "question": "子宮破裂の病態と臨床所見について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "不全子宮破裂では子宮漿膜まで裂傷が貫通する。",
+          "is_correct": false,
+          "explanation": "不全破裂では子宮漿膜に裂傷が及ばない。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 2,
+          "text": "完全子宮破裂では子宮腔と腹腔が交通する。",
+          "is_correct": true,
+          "explanation": "腹腔内出血が主体となり、胎児部分を腹壁直下に触れることがある。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 3,
+          "text": "病的子宮収縮輪の上昇は破裂後に陣痛が停止してからみられる所見である。",
+          "is_correct": false,
+          "explanation": "Bandlの病的収縮輪は子宮破裂の切迫徴候として記載されている。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 4,
+          "text": "子宮破裂後には過強陣痛が持続するのが典型的である。",
+          "is_correct": false,
+          "explanation": "破裂時には激痛やショックが生じ、その後陣痛が停止することがある。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 5,
+          "text": "外傷性子宮破裂とは産科的な人工操作を伴わない破裂を指す。",
+          "is_correct": false,
+          "explanation": "人工操作や陣痛促進薬の不適正投与に関連するものを外傷性破裂と区別する。",
+          "reference_pages": [
+            723
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-722-05",
+      "chapter": 10,
+      "set_number": 17,
+      "question_number": 85,
+      "reference_pages": [
+        723,
+        724
+      ],
+      "primary_page": 723,
+      "topic": "頸管裂傷",
+      "question_type": "incorrect",
+      "question": "頸管裂傷の特徴と治療について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "吸引分娩や鉗子分娩は頸管裂傷の発生に関係する。",
+          "is_correct": true,
+          "explanation": "急速遂娩などの人工的操作を加えた場合に発生しやすい。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 2,
+          "text": "頸管裂傷では胎児娩出直後から鮮紅色の出血が持続することがある。",
+          "is_correct": true,
+          "explanation": "産道の損傷による出血を疑う所見である。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 3,
+          "text": "頸管裂傷は子宮腟部から子宮頸部に及ぶ裂傷である。",
+          "is_correct": true,
+          "explanation": "分娩時に生じる子宮頸部の産科的外傷である。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 4,
+          "text": "頸管裂傷による出血は子宮収縮不良を主因とする。",
+          "is_correct": false,
+          "explanation": "子宮収縮不良は弛緩出血の特徴であり、頸管裂傷は産道の損傷による出血である。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 5,
+          "text": "頸管裂傷の治療には裂傷部の止血縫合が用いられる。",
+          "is_correct": true,
+          "explanation": "出血源である裂傷部を修復する。",
+          "reference_pages": [
+            723
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-724-01",
+      "chapter": 10,
+      "set_number": 18,
+      "question_number": 86,
+      "reference_pages": [
+        723,
+        724
+      ],
+      "primary_page": 724,
+      "topic": "弛緩出血の症状",
+      "question_type": "correct",
+      "question": "弛緩出血の臨床所見について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "胎児娩出直後から持続する鮮紅色の出血は頸管裂傷より弛緩出血に特徴的である。",
+          "is_correct": false,
+          "explanation": "原本では鮮紅色の持続性出血を頸管裂傷の所見として挙げる。",
+          "reference_pages": [
+            723
+          ]
+        },
+        {
+          "number": 2,
+          "text": "腹壁上の触診で子宮収縮不良と子宮底の上昇を認めることがある。",
+          "is_correct": true,
+          "explanation": "子宮の弛緩により産後の止血が不十分になる。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 3,
+          "text": "弛緩出血は胎盤娩出前の出血に限って診断される。",
+          "is_correct": false,
+          "explanation": "胎盤娩出後にも発作性の大量出血を生じ得る。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 4,
+          "text": "巨大児や羊水過多症は弛緩出血の診断に際して考慮しなくてよい。",
+          "is_correct": false,
+          "explanation": "原本では分娩前に把握すべき背景因子として挙げている。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子宮の収縮が良好で軟産道に損傷がある場合も、収縮不良による出血と判定する。",
+          "is_correct": false,
+          "explanation": "頸管裂傷などの軟産道損傷との鑑別が重要である。",
+          "reference_pages": [
+            724
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-724-02",
+      "chapter": 10,
+      "set_number": 18,
+      "question_number": 87,
+      "reference_pages": [
+        723,
+        724
+      ],
+      "primary_page": 724,
+      "topic": "弛緩出血の治療",
+      "question_type": "correct",
+      "question": "弛緩出血の治療方針について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮体部マッサージの目的は子宮頸部の裂傷を閉鎖することである。",
+          "is_correct": false,
+          "explanation": "子宮収縮を促して弛緩に対処するために行う。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 2,
+          "text": "大量出血時の輸液は子宮収縮が回復するまで見合わせる。",
+          "is_correct": false,
+          "explanation": "ショック対策として早期に血管確保・補液・必要な輸血を行う。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 3,
+          "text": "子宮収縮不良に対しては子宮収縮抑制薬が基本となる。",
+          "is_correct": false,
+          "explanation": "弛緩に対しては子宮収縮薬を用いる。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 4,
+          "text": "子宮収縮不良による出血の初期治療は頸管の止血縫合を主体とする。",
+          "is_correct": false,
+          "explanation": "止血縫合は頸管裂傷への処置で、弛緩出血は子宮収縮不良への対策が中心となる。",
+          "reference_pages": [
+            723,
+            724
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子宮収縮を促す処置と循環血液量の維持を並行して行う。",
+          "is_correct": true,
+          "explanation": "子宮弛緩と大量出血・ショックの両方への対応が必要となる。",
+          "reference_pages": [
+            724
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-724-03",
+      "chapter": 10,
+      "set_number": 18,
+      "question_number": 88,
+      "reference_pages": [
+        724,
+        725
+      ],
+      "primary_page": 724,
+      "topic": "単胎自然分娩",
+      "question_type": "correct",
+      "question": "単胎自然分娩の特徴（2016年版テキストの記載）について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "会陰切開の有無は単胎自然分娩の定義を左右しない。",
+          "is_correct": true,
+          "explanation": "原本では正期産、自然陣痛発来、経腟娩出、母児の良好な経過などを要件としている。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠35週での自然陣痛による娩出は原本の正期産の条件を満たす。",
+          "is_correct": false,
+          "explanation": "原本の正期産は妊娠37～41週である。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 3,
+          "text": "経腟娩出後に母体の重篤な合併症を認めても、母児の予後に関する条件は満たす。",
+          "is_correct": false,
+          "explanation": "原本では母児ともに障害・合併症がなく予後良好であることを挙げている。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 4,
+          "text": "原本の正常分娩時間の目安は初産婦の方が経産婦より短い。",
+          "is_correct": false,
+          "explanation": "原本の目安は初産婦30時間未満、経産婦15時間未満である。",
+          "reference_pages": [
+            724
+          ]
+        },
+        {
+          "number": 5,
+          "text": "双胎がともに自然経腟分娩で出生した場合も単胎自然分娩に含まれる。",
+          "is_correct": false,
+          "explanation": "多胎分娩は単胎自然分娩と区別される。",
+          "reference_pages": [
+            725
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-724-04",
+      "chapter": 10,
+      "set_number": 18,
+      "question_number": 89,
+      "reference_pages": [
+        725
+      ],
+      "primary_page": 725,
+      "topic": "産褥熱の感染経路",
+      "question_type": "correct",
+      "question": "産褥熱の感染経路と病態について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "産褥子宮内膜炎よりも母体の血流感染が先行する経路が一般的である。",
+          "is_correct": false,
+          "explanation": "子宮内膜炎から周辺組織へ進展し、さらに血流に波及することがある。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 2,
+          "text": "産褥熱では嫌気性菌よりも好気性菌の単独感染が典型的である。",
+          "is_correct": false,
+          "explanation": "大腸菌、嫌気性菌、MRSAなどが起因菌となり、混合感染も多い。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 3,
+          "text": "産褥子宮筋炎は子宮内膜炎に先行して発症するのが一般的である。",
+          "is_correct": false,
+          "explanation": "子宮内膜炎から子宮筋層や子宮傍結合組織に進展することがある。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 4,
+          "text": "外陰や腟から子宮への上行性感染が主な感染経路である。",
+          "is_correct": true,
+          "explanation": "分娩時の性器損傷部からの感染が関与する。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 5,
+          "text": "産褥期の解剖学的復古は一般に分娩後10日以内に完了する。",
+          "is_correct": false,
+          "explanation": "臓器差はあるが原本ではおおむね6週間を産褥の期間とする。",
+          "reference_pages": [
+            725
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-724-05",
+      "chapter": 10,
+      "set_number": 18,
+      "question_number": 90,
+      "reference_pages": [
+        725,
+        726
+      ],
+      "primary_page": 725,
+      "topic": "産褥熱の定義と症状",
+      "question_type": "incorrect",
+      "question": "産褥熱の臨床像（2016年版テキストの記載）について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "産褥熱は分娩時の性器損傷部の細菌感染に関係する。",
+          "is_correct": true,
+          "explanation": "子宮内の感染を主体とする産褥期の感染症である。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 2,
+          "text": "感染の進展に伴い疼痛が下腹部から腹部全体へ広がることがある。",
+          "is_correct": true,
+          "explanation": "初期には子宮周囲に限局することが多い。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 3,
+          "text": "原本では分娩後24時間以内だけの発熱を産褥熱の典型的な定義とする。",
+          "is_correct": false,
+          "explanation": "原本の定義は分娩後24時間以降10日以内に38℃以上の発熱が2日間以上続くものとしている。臨床でこの期間を待って対応する意味ではない。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 4,
+          "text": "血性悪露が長期間持続することがある。",
+          "is_correct": true,
+          "explanation": "悪露の異常は産褥感染で注意する所見である。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 5,
+          "text": "重症化すると血圧低下や意識混濁がみられることがある。",
+          "is_correct": true,
+          "explanation": "敗血症性ショックに伴う全身症状である。",
+          "reference_pages": [
+            726
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 4
+    },
+    {
+      "id": "10-726-01",
+      "chapter": 10,
+      "set_number": 19,
+      "question_number": 91,
+      "reference_pages": [
+        725,
+        726
+      ],
+      "primary_page": 726,
+      "topic": "産褥熱の治療",
+      "question_type": "correct",
+      "question": "産褥熱の感染治療について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "初期の抗菌薬は原因菌同定が完了してから開始するのが原本の方針である。",
+          "is_correct": false,
+          "explanation": "原本ではまず広域抗菌薬を投与する。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 2,
+          "text": "膿瘍が形成された場合は局所処置より子宮収縮薬の投与を優先する。",
+          "is_correct": false,
+          "explanation": "膿瘍には切開・排膿などの外科的処置を検討する。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 3,
+          "text": "嫌気性菌の関与は少ないため、抗菌薬選択時に考慮する必要は乏しい。",
+          "is_correct": false,
+          "explanation": "嫌気性菌は原本に挙げられている起因菌であり、混合感染もみられる。",
+          "reference_pages": [
+            725
+          ]
+        },
+        {
+          "number": 4,
+          "text": "原因菌の同定後は薬剤感受性に応じて抗菌薬を選択する。",
+          "is_correct": true,
+          "explanation": "初期には広域スペクトルの抗菌薬が用いられる。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 5,
+          "text": "敗血症性ショックに伴う血圧低下は感染の局所化を示す所見である。",
+          "is_correct": false,
+          "explanation": "血圧低下は重篤な全身性病態を示す。",
+          "reference_pages": [
+            726
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-726-02",
+      "chapter": 10,
+      "set_number": 19,
+      "question_number": 92,
+      "reference_pages": [
+        726
+      ],
+      "primary_page": 726,
+      "topic": "羊水塞栓症の発症",
+      "question_type": "correct",
+      "question": "羊水塞栓症の特徴について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "発症時期は分娩中より妊娠初期が典型的である。",
+          "is_correct": false,
+          "explanation": "原本では分娩中の発症が最も多いとしている。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 2,
+          "text": "羊水や胎児成分が母体血中に流入することに関連する病態である。",
+          "is_correct": true,
+          "explanation": "分娩前後に急性の呼吸・循環障害を起こし得る。単純な物理的閉塞だけに限定しない。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 3,
+          "text": "帝王切開時の急性循環不全は羊水塞栓症の発症時期に該当しない。",
+          "is_correct": false,
+          "explanation": "帝王切開時にも発症することがある。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 4,
+          "text": "羊水塞栓症では播種性血管内凝固症候群より局所の産道裂傷のみが主要病態となる。",
+          "is_correct": false,
+          "explanation": "DICを伴うことがあり、頸管裂傷など局所の出血原因とは区別する。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎児成分の流入先は主として胎児側の肺循環である。",
+          "is_correct": false,
+          "explanation": "母体血中への流入に関連する母体の病態である。",
+          "reference_pages": [
+            726
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-726-03",
+      "chapter": 10,
+      "set_number": 19,
+      "question_number": 93,
+      "reference_pages": [
+        726
+      ],
+      "primary_page": 726,
+      "topic": "羊水塞栓症の臨床像",
+      "question_type": "correct",
+      "question": "羊水塞栓症の臨床診断（原本に挙げられた所見）について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "臨床診断では播種性血管内凝固症候群を認めると羊水塞栓症が否定される。",
+          "is_correct": false,
+          "explanation": "DICは原本の臨床診断に挙げられる病態の一つである。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 2,
+          "text": "分娩直後の原因不明の大量出血は臨床診断の対象から除外される。",
+          "is_correct": false,
+          "explanation": "原因不明の大量出血も臨床診断の対象となる。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 3,
+          "text": "救命例の臨床診断には剖検による胎児成分の組織学的確認が必須である。",
+          "is_correct": false,
+          "explanation": "非剖検例では臨床所見と他疾患の除外から診断を考える。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 4,
+          "text": "心停止を伴う場合は呼吸不全の有無にかかわらず羊水塞栓症の臨床診断の対象から外れる。",
+          "is_correct": false,
+          "explanation": "心停止は羊水塞栓症の臨床診断項目の一つとして記載されている。",
+          "reference_pages": [
+            726
+          ]
+        },
+        {
+          "number": 5,
+          "text": "分娩前後の原因不明の呼吸不全は臨床診断を考える所見の一つである。",
+          "is_correct": true,
+          "explanation": "他疾患で説明できない呼吸不全や循環障害などを評価する。",
+          "reference_pages": [
+            726
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-726-04",
+      "chapter": 10,
+      "set_number": 19,
+      "question_number": 94,
+      "reference_pages": [
+        727
+      ],
+      "primary_page": 727,
+      "topic": "低出生体重児の区分",
+      "question_type": "correct",
+      "question": "出生体重による新生児の区分について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "出生体重1,200gの児は超低出生体重児に該当する。",
+          "is_correct": false,
+          "explanation": "1,000g未満が超低出生体重児の範囲である。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 2,
+          "text": "出生体重2,500gの児は低出生体重児の範囲に含まれる。",
+          "is_correct": false,
+          "explanation": "低出生体重児は2,500g未満であり、境界値の扱いに注意する。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 3,
+          "text": "出生体重900gの児は超低出生体重児に該当する。",
+          "is_correct": true,
+          "explanation": "出生体重1,000g未満を超低出生体重児とする。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 4,
+          "text": "低出生体重児の区分は出生時の身長によって決定する。",
+          "is_correct": false,
+          "explanation": "低出生体重児の区分は出生体重に基づく。身長は在胎週数に対する発育評価などに用いる。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 5,
+          "text": "出生体重1,800gで在胎週数相当の発育がある児は低出生体重児から除外される。",
+          "is_correct": false,
+          "explanation": "在胎週数相当の発育があっても2,500g未満であれば低出生体重児である。",
+          "reference_pages": [
+            727
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-726-05",
+      "chapter": 10,
+      "set_number": 19,
+      "question_number": 95,
+      "reference_pages": [
+        727
+      ],
+      "primary_page": 727,
+      "topic": "低出生体重児の発育評価",
+      "question_type": "incorrect",
+      "question": "低出生体重児の在胎週数と発育の評価について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "AFD児では在胎週数にかかわらず出生体重2,500g以上が条件となる。",
+          "is_correct": false,
+          "explanation": "AFDは在胎週数に対する標準範囲の発育を意味し、低出生体重児にも存在する。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 2,
+          "text": "AFDの低出生体重児では早産に伴う臓器の未熟性が問題となり得る。",
+          "is_correct": true,
+          "explanation": "在胎週数相当の発育でも出生時期が早ければ臓器の未熟性が問題となる。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎盤機能不全は在胎週数に対する胎児発育不良の原因となり得る。",
+          "is_correct": true,
+          "explanation": "母体の子宮胎盤機能不全などで胎児の発育が障害される場合がある。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 4,
+          "text": "原本のlight-for-dates児は在胎期間に対して出生体重が10パーセンタイル未満の児を指す。",
+          "is_correct": true,
+          "explanation": "出生体重の絶対値だけでなく在胎期間に応じた標準値を用いる。",
+          "reference_pages": [
+            727
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎内感染症は在胎週数に対する発育不良の原因となり得る。",
+          "is_correct": true,
+          "explanation": "胎児自身の異常による発育障害の一因である。",
+          "reference_pages": [
+            727
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-728-01",
+      "chapter": 10,
+      "set_number": 20,
+      "question_number": 96,
+      "reference_pages": [
+        728
+      ],
+      "primary_page": 728,
+      "topic": "新生児仮死の評価",
+      "question_type": "correct",
+      "question": "新生児仮死とアプガー・スコアについて、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "出生後5分値よりも1分値の方が神経学的予後との相関が強いとされる。",
+          "is_correct": false,
+          "explanation": "原本では5分値の方が神経学的予後との相関が強いとする。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 2,
+          "text": "児の未熟性はアプガー・スコアに影響を与えない。",
+          "is_correct": false,
+          "explanation": "未熟性によって仮死がなくても低い値となることがある。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 3,
+          "text": "出生後の自発呼吸の持続は新生児仮死の評価項目から除外される。",
+          "is_correct": false,
+          "explanation": "第1呼吸の遅れや自発呼吸の持続不良は新生児仮死で重要な所見である。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 4,
+          "text": "麻酔の影響によるスコア低下は新生児仮死の確定を意味する。",
+          "is_correct": false,
+          "explanation": "麻酔などでも低値になり得るため、スコア単独で仮死を確定できない。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 5,
+          "text": "出生後1分値は出生直後の呼吸循環状態を反映する。",
+          "is_correct": true,
+          "explanation": "原本では出生直後の呼吸不全の程度を反映する指標としている。",
+          "reference_pages": [
+            728
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-728-02",
+      "chapter": 10,
+      "set_number": 20,
+      "question_number": 97,
+      "reference_pages": [
+        728
+      ],
+      "primary_page": 728,
+      "topic": "アプガー・スコアの採点",
+      "question_type": "correct",
+      "question": "アプガー・スコアの採点基準について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "弱い啼泣を伴う呼吸は呼吸の項目で2点となる。",
+          "is_correct": false,
+          "explanation": "弱い啼泣や呼吸困難は1点で、強い啼泣は2点である。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 2,
+          "text": "四肢をわずかに曲げる状態は筋緊張の項目で2点となる。",
+          "is_correct": false,
+          "explanation": "四肢をやや曲げる状態は1点、活発に動かす状態は2点である。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 3,
+          "text": "心拍数が90/分であれば心拍数の項目は1点となる。",
+          "is_correct": true,
+          "explanation": "心拍があり100/分未満なら1点、100/分以上なら2点である。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 4,
+          "text": "刺激に対して顔をしかめる反応は刺激性反応の項目で0点となる。",
+          "is_correct": false,
+          "explanation": "顔をしかめる反応は1点、無反応は0点である。",
+          "reference_pages": [
+            728
+          ]
+        },
+        {
+          "number": 5,
+          "text": "体幹がピンクで四肢にチアノーゼがある場合、皮膚色は2点となる。",
+          "is_correct": false,
+          "explanation": "末梢性チアノーゼを伴う場合は1点、全身ピンクは2点である。",
+          "reference_pages": [
+            728
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-728-03",
+      "chapter": 10,
+      "set_number": 20,
+      "question_number": 98,
+      "reference_pages": [
+        729
+      ],
+      "primary_page": 729,
+      "topic": "新生児呼吸窮迫症候群の病態",
+      "question_type": "correct",
+      "question": "新生児呼吸窮迫症候群の発生機序について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "肺サーファクタントの不足により肺胞が虚脱しやすくなる。",
+          "is_correct": true,
+          "explanation": "肺胞の表面張力を低下させる物質が不足し、肺胞内の空気保持が障害される。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 2,
+          "text": "肺の成熟に伴い肺サーファクタントが減少することが発症につながる。",
+          "is_correct": false,
+          "explanation": "肺の未熟性に伴うサーファクタントの相対的不足が原因となる。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 3,
+          "text": "肺サーファクタントは肺胞の気液界面で肺胞の収縮を促進する。",
+          "is_correct": false,
+          "explanation": "気液界面で表面張力を低下させ、肺胞が虚脱するのを防ぐ。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 4,
+          "text": "本症は主として出生後の肺液吸収の遅延による呼吸障害である。",
+          "is_correct": false,
+          "explanation": "肺液吸収遅延は新生児一過性多呼吸の特徴である。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 5,
+          "text": "本症の肺胞虚脱はサーファクタント過剰による肺胞液の貯留が主因である。",
+          "is_correct": false,
+          "explanation": "サーファクタント不足によって肺胞を開いた状態に保ちにくくなる。",
+          "reference_pages": [
+            729
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-728-04",
+      "chapter": 10,
+      "set_number": 20,
+      "question_number": 99,
+      "reference_pages": [
+        729
+      ],
+      "primary_page": 729,
+      "topic": "新生児呼吸窮迫症候群の臨床像",
+      "question_type": "correct",
+      "question": "新生児呼吸窮迫症候群の症状・診断・治療について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "呼吸障害は原本の典型経過では出生直後に最も強く、その後すぐに消失する。",
+          "is_correct": false,
+          "explanation": "原本では進行して生後24～72時間にピークを迎える経過を示す。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 2,
+          "text": "サーファクタント補充療法は肺の成熟不全による呼吸障害には用いられない。",
+          "is_correct": false,
+          "explanation": "不足しているサーファクタントを補う治療である。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 3,
+          "text": "原本では羊水中のサーファクタントの評価は出生後の呼吸障害の確定診断を目的とする。",
+          "is_correct": false,
+          "explanation": "原本では羊水などの検査による発症予知を挙げ、診断には臨床経過と胸部X線像を用いる。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 4,
+          "text": "呻吟や陥没呼吸を伴う呼吸障害が出生直後からみられることがある。",
+          "is_correct": true,
+          "explanation": "多呼吸やチアノーゼも代表的な症状である。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 5,
+          "text": "人工換気に伴うエアリークは原本では本症の合併症から除外される。",
+          "is_correct": false,
+          "explanation": "人工換気に関連するエアリークなどの合併症に注意する。",
+          "reference_pages": [
+            729
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-728-05",
+      "chapter": 10,
+      "set_number": 20,
+      "question_number": 100,
+      "reference_pages": [
+        729,
+        730
+      ],
+      "primary_page": 729,
+      "topic": "新生児一過性多呼吸",
+      "question_type": "incorrect",
+      "question": "新生児一過性多呼吸の特徴について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "帝王切開で出生した児にみられやすい。",
+          "is_correct": true,
+          "explanation": "出生後の肺液の吸収遅延に関係する。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 2,
+          "text": "肺サーファクタントの相対的不足が主たる発症機序である。",
+          "is_correct": false,
+          "explanation": "肺液吸収の遅延が主因であり、サーファクタント不足は呼吸窮迫症候群の特徴である。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 3,
+          "text": "肺間質への水分貯留によって1回換気量が減少する。",
+          "is_correct": true,
+          "explanation": "これを補うように多呼吸を呈する。",
+          "reference_pages": [
+            729
+          ]
+        },
+        {
+          "number": 4,
+          "text": "診断では肺炎や胎便吸引症候群との鑑別を行う。",
+          "is_correct": true,
+          "explanation": "胸部X線像や臨床経過を利用して他の呼吸障害を除外する。",
+          "reference_pages": [
+            730
+          ]
+        },
+        {
+          "number": 5,
+          "text": "低酸素血症に対して酸素投与を行う場合がある。",
+          "is_correct": true,
+          "explanation": "呼吸状態に応じた支持療法を行う。一般に予後は良好である。",
+          "reference_pages": [
+            730
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-730-01",
+      "chapter": 10,
+      "set_number": 21,
+      "question_number": 101,
+      "reference_pages": [
+        730
+      ],
+      "primary_page": 730,
+      "topic": "新生児溶血性疾患の感作機序",
+      "question_type": "correct",
+      "question": "Rh血液型不適合による新生児溶血性疾患の感作機序について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "RhD陰性の母体がRhD陽性胎児の赤血球抗原に感作されることがある。",
+          "is_correct": true,
+          "explanation": "産生された母体の抗D抗体が胎児側に移行し、胎児赤血球の溶血を起こし得る。",
+          "reference_pages": [
+            730
+          ]
+        },
+        {
+          "number": 2,
+          "text": "RhD陰性の母体とRhD陽性の父がDdの場合、児は必ずRhD陽性になる。",
+          "is_correct": false,
+          "explanation": "原本の遺伝形式ではRhD陽性となる確率は50％である。",
+          "reference_pages": [
+            730
+          ]
+        },
+        {
+          "number": 3,
+          "text": "胎児赤血球の母体への移行による感作は分娩時よりも正常な妊娠初期に多い。",
+          "is_correct": false,
+          "explanation": "原本では分娩時や妊娠子宮への手術操作時に生じやすいとしている。",
+          "reference_pages": [
+            730
+          ]
+        },
+        {
+          "number": 4,
+          "text": "流産では胎児赤血球抗原への母体の感作は考慮しなくてよい。",
+          "is_correct": false,
+          "explanation": "流産も母体感作の契機となり得る。",
+          "reference_pages": [
+            730
+          ]
+        },
+        {
+          "number": 5,
+          "text": "RhD不適合輸血の既往がある母体では第1児の罹患は起こらない。",
+          "is_correct": false,
+          "explanation": "妊娠前にすでに感作されている可能性があり、第1児から発症し得る。",
+          "reference_pages": [
+            730
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-730-02",
+      "chapter": 10,
+      "set_number": 21,
+      "question_number": 102,
+      "reference_pages": [
+        731
+      ],
+      "primary_page": 731,
+      "topic": "新生児溶血性疾患の病型",
+      "question_type": "correct",
+      "question": "新生児溶血性疾患の臨床像について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "黄疸型では胎児期のビリルビンが胎盤を通って母体側へ移行しない。",
+          "is_correct": false,
+          "explanation": "胎内では溶血により生じたビリルビンが胎盤を介して母体側へ移行する。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 2,
+          "text": "貧血型ではビリルビン上昇を伴わない赤血球産生低下が主病態である。",
+          "is_correct": false,
+          "explanation": "比較的軽い罹患例でも溶血性貧血を呈し得る。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 3,
+          "text": "水腫型は出生後の生理的黄疸の遷延によって初めて発症する。",
+          "is_correct": false,
+          "explanation": "出生前から高度の溶血性貧血や心不全を生じることがある。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 4,
+          "text": "水腫型では高度な胎児貧血に伴う心不全から全身浮腫を生じ得る。",
+          "is_correct": true,
+          "explanation": "胎内での溶血が著しい重症例にみられる病態である。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 5,
+          "text": "黄疸型では出生後も胎盤経由のビリルビン排泄が保たれるため早発黄疸が少ない。",
+          "is_correct": false,
+          "explanation": "出生後は児自身が排泄する必要があり、早発・重症黄疸につながり得る。",
+          "reference_pages": [
+            731
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-730-03",
+      "chapter": 10,
+      "set_number": 21,
+      "question_number": 103,
+      "reference_pages": [
+        730,
+        731,
+        732
+      ],
+      "primary_page": 731,
+      "topic": "新生児溶血性疾患の検査・治療",
+      "question_type": "correct",
+      "question": "Rh血液型不適合による溶血性疾患の検査と治療について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "出生時の臍帯血で赤血球に結合した抗体を評価する検査は間接クームス試験である。",
+          "is_correct": false,
+          "explanation": "原本では臍帯血の直接クームス試験を挙げている。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 2,
+          "text": "母体血清中の抗体の有無や抗体価の評価には間接クームス試験を用いる。",
+          "is_correct": true,
+          "explanation": "母体血清に存在する赤血球に対する抗体を評価する。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 3,
+          "text": "抗D免疫グロブリン投与は出生児の高ビリルビン血症を光化学的に改善する治療である。",
+          "is_correct": false,
+          "explanation": "RhD陰性妊婦の感作予防に用いる。光を用いる治療は光線療法である（p.731）。",
+          "reference_pages": [
+            730,
+            731
+          ]
+        },
+        {
+          "number": 4,
+          "text": "光線療法の適応は出生体重や在胎週数、生後日数にかかわらず一定である。",
+          "is_correct": false,
+          "explanation": "原本ではこれらの児の条件を考慮して実施を決定するとしている。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 5,
+          "text": "交換輸血はビリルビンの除去には有用だが、血中抗Rh抗体の除去には用いられない。",
+          "is_correct": false,
+          "explanation": "重症例でビリルビンや抗Rh抗体などを除去するために行う。",
+          "reference_pages": [
+            732
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-730-04",
+      "chapter": 10,
+      "set_number": 21,
+      "question_number": 104,
+      "reference_pages": [
+        732
+      ],
+      "primary_page": 732,
+      "topic": "核黄疸の病態と症状",
+      "question_type": "correct",
+      "question": "核黄疸（原本の病期分類）について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "第1期では四肢強直や後弓反張が主な症状である。",
+          "is_correct": false,
+          "explanation": "第1期は筋緊張低下、哺乳力低下、傾眠などがみられる。",
+          "reference_pages": [
+            732
+          ]
+        },
+        {
+          "number": 2,
+          "text": "第2期では筋緊張低下のみが代表的で四肢の強直はみられない。",
+          "is_correct": false,
+          "explanation": "第2期には四肢強直や後弓反張がみられる。",
+          "reference_pages": [
+            732
+          ]
+        },
+        {
+          "number": 3,
+          "text": "第3期は第2期の症状が増強する段階と記載されている。",
+          "is_correct": false,
+          "explanation": "第3期は第2期症状が減弱または消失する段階とされる。",
+          "reference_pages": [
+            732
+          ]
+        },
+        {
+          "number": 4,
+          "text": "第4期では神経学的後遺症よりも一過性の皮膚黄染のみが問題となる。",
+          "is_correct": false,
+          "explanation": "アテトーゼ、聴覚障害、上方視障害などの後遺症が挙げられる。",
+          "reference_pages": [
+            732
+          ]
+        },
+        {
+          "number": 5,
+          "text": "遊離ビリルビンが血液脳関門を通過して脳組織を障害する。",
+          "is_correct": true,
+          "explanation": "過剰なビリルビンが神経組織に蓄積する病態である。",
+          "reference_pages": [
+            732
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-730-05",
+      "chapter": 10,
+      "set_number": 21,
+      "question_number": 105,
+      "reference_pages": [
+        731,
+        732
+      ],
+      "primary_page": 732,
+      "topic": "新生児黄疸",
+      "question_type": "incorrect",
+      "question": "新生児黄疸の臨床経過と注意点について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "生理的黄疸は出生後の適応過程で出現し得る。",
+          "is_correct": true,
+          "explanation": "一過性の高ビリルビン血症による皮膚黄染である。",
+          "reference_pages": [
+            732
+          ]
+        },
+        {
+          "number": 2,
+          "text": "黄疸は血中ビリルビンの増加による皮膚の黄染を指す。",
+          "is_correct": true,
+          "explanation": "黄疸の存在と神経障害の有無は区別して評価する。",
+          "reference_pages": [
+            732
+          ]
+        },
+        {
+          "number": 3,
+          "text": "生理的黄疸は出生直後から出現する早発黄疸を典型とする。",
+          "is_correct": false,
+          "explanation": "原本では生後2～3日頃に出現する。早発黄疸は溶血など病的原因を考慮する（p.731）。",
+          "reference_pages": [
+            731,
+            732
+          ]
+        },
+        {
+          "number": 4,
+          "text": "新生児溶血性疾患は出生後の早発黄疸の原因となり得る。",
+          "is_correct": true,
+          "explanation": "出生後は胎盤を介したビリルビンの処理がなくなり、溶血による黄疸が顕在化しやすい。",
+          "reference_pages": [
+            731
+          ]
+        },
+        {
+          "number": 5,
+          "text": "重度の高ビリルビン血症では核黄疸の予防が重要となる。",
+          "is_correct": true,
+          "explanation": "ビリルビン濃度を低下させる光線療法や交換輸血が原本に挙げられる。",
+          "reference_pages": [
+            732
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    }
+  ],
+  "source_metadata": {
+    "project": "MJ Quest",
+    "chapter": 10,
+    "stage": "A",
+    "version": "V001",
+    "status": "stage_A_available_source_complete_stage_B_pending",
+    "source": "text c10.pdf",
+    "printed_page_range": [
+      690,
+      732
+    ],
+    "sample": "Medical_Question_09_V005_p593-608_40(2).txt",
+    "question_count": 105,
+    "schema_status": "provisional_HQ_schema_unverified",
+    "id_status": "provisional_pending_HQ_approval"
+  }
+}

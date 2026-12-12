@@ -1,0 +1,3823 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "chapter": 9,
+  "stage": "C",
+  "status": "pending_HQ_review",
+  "comments": [
+    {
+      "id": 905852,
+      "source_id": "09-585-02",
+      "chapter": 9,
+      "pages": [
+        585,
+        586
+      ],
+      "target_page": 585,
+      "topic": "食道癌の検査",
+      "category": "診断技術",
+      "medical_update": "食道扁平上皮癌の早期発見には、ヨード染色に加え、特殊な波長の光で粘膜の微小血管を強調するNBI（狭帯域光観察）が用いられる。超音波内視鏡による深達度評価には過大評価の可能性もある。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Ishihara・Muto, Current status of endoscopic detection, characterization and staging of superficial esophageal squamous cell carcinoma (2022)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35452124/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "2022年総説に基づく診断技術の位置づけ。",
+      "question_id": "09-585-02",
+      "comment": "食道扁平上皮癌の早期発見には、ヨード染色に加え、特殊な波長の光で粘膜の微小血管を強調するNBI（狭帯域光観察）が用いられる。超音波内視鏡による深達度評価には過大評価の可能性もある。",
+      "title": "食道癌の検査",
+      "reference_pages": [
+        585,
+        586
+      ]
+    },
+    {
+      "id": 905854,
+      "source_id": "09-585-04",
+      "chapter": 9,
+      "pages": [
+        585,
+        586
+      ],
+      "target_page": 586,
+      "topic": "胃・十二指腸の検査",
+      "category": "検診の位置づけ",
+      "medical_update": "胃癌の対策型検診では胃内視鏡または胃部X線検査が用いられる。血清ペプシノーゲン検査やピロリ菌抗体検査によるリスク評価は、死亡率減少の根拠が十分でなく、胃癌検診の代替としては推奨されていない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "国立がん研究センター がん情報サービス 胃がん検診について",
+          "url": "https://ganjoho.jp/public/pre_scr/screening/stomach.html",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "胃粘膜萎縮評価と集団検診の目的を区別。",
+      "question_id": "09-585-04",
+      "comment": "胃癌の対策型検診では胃内視鏡または胃部X線検査が用いられる。血清ペプシノーゲン検査やピロリ菌抗体検査によるリスク評価は、死亡率減少の根拠が十分でなく、胃癌検診の代替としては推奨されていない。",
+      "title": "胃・十二指腸の検査",
+      "reference_pages": [
+        585,
+        586
+      ]
+    },
+    {
+      "id": 905871,
+      "source_id": "09-587-01",
+      "chapter": 9,
+      "pages": [
+        587,
+        588
+      ],
+      "target_page": 587,
+      "topic": "便検査と大腸癌の血液検査",
+      "category": "検診ガイドライン",
+      "medical_update": "2024年度版の大腸癌検診ガイドラインでも、免疫学的便潜血検査は推奨度Aを維持した。全大腸内視鏡は精密検査に重要だが、無症状者を対象とする対策型検診の一次検査とは区別して理解する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "国立がん研究センター 大腸がん検診ガイドライン2024年度版",
+          "url": "https://canscreen.ncc.go.jp/guideline/daicyougan.html",
+          "access_scope": "公開概要"
+        },
+        {
+          "name": "国立がん研究センター 大腸がんファクトシート2024",
+          "url": "https://www.ncc.go.jp/jp/icc/crcfactsheet/index.html",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "新しい評価でも便潜血免疫法の位置づけが維持された。",
+      "question_id": "09-587-01",
+      "comment": "2024年度版の大腸癌検診ガイドラインでも、免疫学的便潜血検査は推奨度Aを維持した。全大腸内視鏡は精密検査に重要だが、無症状者を対象とする対策型検診の一次検査とは区別して理解する。",
+      "title": "便検査と大腸癌の血液検査",
+      "reference_pages": [
+        587,
+        588
+      ]
+    },
+    {
+      "id": 905872,
+      "source_id": "09-587-02",
+      "chapter": 9,
+      "pages": [
+        587,
+        588
+      ],
+      "target_page": 587,
+      "topic": "小腸疾患の検査",
+      "category": "検査の安全性",
+      "medical_update": "カプセル内視鏡は腸管狭窄があると滞留することがある。クローン病などで狭窄が疑われる場合は、時間がたつと溶けるパテンシーカプセルを用いて、消化管の通過性を事前に確認する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器内視鏡学会 炎症性腸疾患ではどのような内視鏡検査が行われますか",
+          "url": "https://www.jges.net/citizen/faq/large-intestine_10",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "検査適応を具体化。技術自体が2016年以降に初登場したという意味ではない。",
+      "question_id": "09-587-02",
+      "comment": "カプセル内視鏡は腸管狭窄があると滞留することがある。クローン病などで狭窄が疑われる場合は、時間がたつと溶けるパテンシーカプセルを用いて、消化管の通過性を事前に確認する。",
+      "title": "小腸疾患の検査",
+      "reference_pages": [
+        587,
+        588
+      ]
+    },
+    {
+      "id": 905893,
+      "source_id": "09-589-03",
+      "chapter": 9,
+      "pages": [
+        589,
+        590
+      ],
+      "target_page": 589,
+      "topic": "逆流性食道炎の治療",
+      "category": "薬物療法",
+      "medical_update": "逆流性食道炎の酸分泌抑制にはPPIに加えてP-CAB（カリウムイオン競合型アシッドブロッカー）も使用される。2021年の国内ガイドラインでは重症例の初期治療にP-CABが位置づけられた。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 Evidence-based clinical practice guidelines for gastroesophageal reflux disease 2021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8938399/",
+          "access_scope": "公開論文"
+        },
+        {
+          "name": "日本消化器病学会 GERD診療ガイドライン2026 公開案内",
+          "url": "https://www.jsge.or.jp/committees/guideline/guideline/gerd.html",
+          "access_scope": "公開案内のみ（本文未確認）"
+        }
+      ],
+      "editorial_note": "2026年版の本文は会員限定のため推奨変更は未確認。",
+      "question_id": "09-589-03",
+      "comment": "逆流性食道炎の酸分泌抑制にはPPIに加えてP-CAB（カリウムイオン競合型アシッドブロッカー）も使用される。2021年の国内ガイドラインでは重症例の初期治療にP-CABが位置づけられた。",
+      "title": "逆流性食道炎の治療",
+      "reference_pages": [
+        589,
+        590
+      ]
+    },
+    {
+      "id": 905894,
+      "source_id": "09-589-04",
+      "chapter": 9,
+      "pages": [
+        589,
+        590
+      ],
+      "target_page": 590,
+      "topic": "アカラシアの病態",
+      "category": "診断技術",
+      "medical_update": "アカラシアの確定診断では高解像度食道内圧検査（HRM）が重要である。嚥下時の下部食道括約筋の弛緩や食道体部の運動を詳しく評価し、食道運動障害の診断・病型判定に役立てる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会雑誌 日本における食道運動障害の診断と治療方針について (2024)",
+          "url": "https://www.jstage.jst.go.jp/article/nisshoshi/121/2/121_77/_article/-char/ja/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "2024年国内総説による診断技術の位置づけ。",
+      "question_id": "09-589-04",
+      "comment": "アカラシアの確定診断では高解像度食道内圧検査（HRM）が重要である。嚥下時の下部食道括約筋の弛緩や食道体部の運動を詳しく評価し、食道運動障害の診断・病型判定に役立てる。",
+      "title": "アカラシアの病態",
+      "reference_pages": [
+        589,
+        590
+      ]
+    },
+    {
+      "id": 905895,
+      "source_id": "09-589-05",
+      "chapter": 9,
+      "pages": [
+        589,
+        590
+      ],
+      "target_page": 590,
+      "topic": "アカラシアの検査と治療",
+      "category": "治療技術",
+      "medical_update": "経口内視鏡的筋層切開術（POEM）は、食道の内側から筋層を切開して通過障害を改善する治療法である。バルーン拡張術や外科的筋層切開術に加え広く行われている。術後の胃食道逆流にも注意する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器内視鏡学会 食道アカラシアは内視鏡で治療できますか",
+          "url": "https://www.jges.net/citizen/faq/esophagus-stomach_11",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "POEMは2016年以降の普及・位置づけを説明。",
+      "question_id": "09-589-05",
+      "comment": "経口内視鏡的筋層切開術（POEM）は、食道の内側から筋層を切開して通過障害を改善する治療法である。バルーン拡張術や外科的筋層切開術に加え広く行われている。術後の胃食道逆流にも注意する。",
+      "title": "アカラシアの検査と治療",
+      "reference_pages": [
+        589,
+        590
+      ]
+    },
+    {
+      "id": 905933,
+      "source_id": "09-593-03",
+      "chapter": 9,
+      "pages": [
+        593,
+        594
+      ],
+      "target_page": 593,
+      "topic": "消化性潰瘍の合併症",
+      "category": "治療方針",
+      "medical_update": "消化性潰瘍の再出血には内視鏡的再止血を検討する。2026年の欧州ガイドラインでは再止血に失敗した場合、カテーテルで出血血管を塞ぐ動脈塞栓術を検討し、不成功または実施不能なら手術を行う。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ESGE Endoscopic diagnosis and management of peptic ulcer bleeding: Guideline Update 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42127996/",
+          "access_scope": "抄録 推奨13・16"
+        }
+      ],
+      "editorial_note": "欧州指針。国内2026年版の詳細とは区別。",
+      "question_id": "09-593-03",
+      "comment": "消化性潰瘍の再出血には内視鏡的再止血を検討する。2026年の欧州ガイドラインでは再止血に失敗した場合、カテーテルで出血血管を塞ぐ動脈塞栓術を検討し、不成功または実施不能なら手術を行う。",
+      "title": "消化性潰瘍の合併症",
+      "reference_pages": [
+        593,
+        594
+      ]
+    },
+    {
+      "id": 905934,
+      "source_id": "09-593-04",
+      "chapter": 9,
+      "pages": [
+        593,
+        594
+      ],
+      "target_page": 594,
+      "topic": "消化性潰瘍の薬物療法",
+      "category": "薬剤作用",
+      "medical_update": "P-CABの代表薬ボノプラザンは、胃壁細胞のプロトンポンプでカリウムと競合して酸分泌を抑える。PPIとは阻害様式が異なるが、どちらも胃酸分泌を抑制する薬剤である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本ヘリコバクター学会 ガイドラインQ&A",
+          "url": "https://www.jshr.jp/medical/journal/guideline.html",
+          "access_scope": "公開本文"
+        },
+        {
+          "name": "日本消化器病学会 消化性潰瘍診療ガイドライン2026 公開案内",
+          "url": "https://www.jsge.or.jp/committees/guideline/guideline/pu.html",
+          "access_scope": "公開案内のみ（本文未確認）"
+        }
+      ],
+      "editorial_note": "新規承認年ではなく現在の薬剤選択の補足。国内2026年版本文未確認。",
+      "question_id": "09-593-04",
+      "comment": "P-CABの代表薬ボノプラザンは、胃壁細胞のプロトンポンプでカリウムと競合して酸分泌を抑える。PPIとは阻害様式が異なるが、どちらも胃酸分泌を抑制する薬剤である。",
+      "title": "消化性潰瘍の薬物療法",
+      "reference_pages": [
+        593,
+        594
+      ]
+    },
+    {
+      "id": 905935,
+      "source_id": "09-593-05",
+      "chapter": 9,
+      "pages": [
+        593,
+        594
+      ],
+      "target_page": 594,
+      "topic": "消化性潰瘍の治療",
+      "category": "除菌療法",
+      "medical_update": "ピロリ菌の一次除菌には酸分泌抑制薬と2種類の抗菌薬を併用する。P-CABも選択肢である。除菌終了から4週間以上経過して尿素呼気試験や便中抗原検査で効果を確認する。除菌後も胃癌のリスクは残る。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本ヘリコバクター学会 ピロリ菌に関するQ&A",
+          "url": "https://www.jshr.jp/citizen/info/question.html",
+          "access_scope": "公開本文 Q10・11・14"
+        },
+        {
+          "name": "日本ヘリコバクター学会 H. pylori感染の診断と治療のガイドライン2024年版 発行案内",
+          "url": "https://www.jshr.jp/medical/guideline/index.html",
+          "access_scope": "発行案内のみ"
+        }
+      ],
+      "editorial_note": "2024年版発行を確認。具体的な内容は学会公開Q&Aに基づく。",
+      "question_id": "09-593-05",
+      "comment": "ピロリ菌の一次除菌には酸分泌抑制薬と2種類の抗菌薬を併用する。P-CABも選択肢である。除菌終了から4週間以上経過して尿素呼気試験や便中抗原検査で効果を確認する。除菌後も胃癌のリスクは残る。",
+      "title": "消化性潰瘍の治療",
+      "reference_pages": [
+        593,
+        594
+      ]
+    },
+    {
+      "id": 905955,
+      "source_id": "09-595-05",
+      "chapter": 9,
+      "pages": [
+        595,
+        596
+      ],
+      "target_page": 596,
+      "topic": "急性虫垂炎の治療",
+      "category": "治療方針",
+      "medical_update": "2025年版の虫垂炎国際ガイドライン（2026年公表）では、合併症のない急性虫垂炎の一部で抗菌薬による非手術治療も選択できる。手術を行う場合は腹腔鏡下虫垂切除術が標準的である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "WSES 急性虫垂炎 Jerusalem Guidelines 2025 edition（2026年1月公表）",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41604201/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "国際指針。個別の治療適応は病態・患者背景に応じる。",
+      "question_id": "09-595-05",
+      "comment": "2025年版の虫垂炎国際ガイドライン（2026年公表）では、合併症のない急性虫垂炎の一部で抗菌薬による非手術治療も選択できる。手術を行う場合は腹腔鏡下虫垂切除術が標準的である。",
+      "title": "急性虫垂炎の治療",
+      "reference_pages": [
+        595,
+        596
+      ]
+    },
+    {
+      "id": 905972,
+      "source_id": "09-597-02",
+      "chapter": 9,
+      "pages": [
+        597,
+        598
+      ],
+      "target_page": 597,
+      "topic": "鼠径ヘルニアの治療と構造",
+      "category": "手術法",
+      "medical_update": "成人の鼠径ヘルニアでは人工素材のメッシュを用いる修復術や腹腔鏡手術が選択される。2024年の国内ガイドラインでは、患者の状態や麻酔の適否、術者の経験などを踏まえて手術法を選択する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本ヘルニア学会 鼠径部ヘルニア診療ガイドライン2024 成人編公認英訳要約",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13735530/",
+          "access_scope": "公開要約"
+        }
+      ],
+      "editorial_note": "成人の治療の補足。小児術式とは区別する。",
+      "question_id": "09-597-02",
+      "comment": "成人の鼠径ヘルニアでは人工素材のメッシュを用いる修復術や腹腔鏡手術が選択される。2024年の国内ガイドラインでは、患者の状態や麻酔の適否、術者の経験などを踏まえて手術法を選択する。",
+      "title": "鼠径ヘルニアの治療と構造",
+      "reference_pages": [
+        597,
+        598
+      ]
+    },
+    {
+      "id": 905993,
+      "source_id": "09-599-03",
+      "chapter": 9,
+      "pages": [
+        599,
+        600
+      ],
+      "target_page": 600,
+      "topic": "クローン病の検査所見",
+      "category": "疾患活動性評価",
+      "medical_update": "クローン病の炎症評価には内視鏡だけでなく、便中カルプロテクチンや腸管超音波検査も用いられる。米国の2025年ガイドラインでは、放射線被曝のない腸管超音波を診断や治療効果判定の補助に位置づけている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病学会 ACG クローン病ガイドライン2025 解説",
+          "url": "https://gi.org/journals-publications/ebgi/zhai_dalal_sep2025/",
+          "access_scope": "学会公式解説"
+        }
+      ],
+      "editorial_note": "米国の診療指針に基づく。",
+      "question_id": "09-599-03",
+      "comment": "クローン病の炎症評価には内視鏡だけでなく、便中カルプロテクチンや腸管超音波検査も用いられる。米国の2025年ガイドラインでは、放射線被曝のない腸管超音波を診断や治療効果判定の補助に位置づけている。",
+      "title": "クローン病の検査所見",
+      "reference_pages": [
+        599,
+        600
+      ]
+    },
+    {
+      "id": 905994,
+      "source_id": "09-599-04",
+      "chapter": 9,
+      "pages": [
+        599,
+        600
+      ],
+      "target_page": 600,
+      "topic": "クローン病の治療",
+      "category": "新規治療薬",
+      "medical_update": "クローン病では抗TNF-α抗体に加え、抗IL-23抗体やJAK阻害薬など治療の選択肢が増えた。米国の2025年ガイドラインでは、中等症・重症例で従来薬の無効を待たずに高度な薬物療法を始めることも検討される。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病学会 ACG クローン病ガイドライン2025 解説",
+          "url": "https://gi.org/journals-publications/ebgi/zhai_dalal_sep2025/",
+          "access_scope": "学会公式解説"
+        }
+      ],
+      "editorial_note": "米国指針。国内の適応・保険条件は個別に確認が必要。",
+      "question_id": "09-599-04",
+      "comment": "クローン病では抗TNF-α抗体に加え、抗IL-23抗体やJAK阻害薬など治療の選択肢が増えた。米国の2025年ガイドラインでは、中等症・重症例で従来薬の無効を待たずに高度な薬物療法を始めることも検討される。",
+      "title": "クローン病の治療",
+      "reference_pages": [
+        599,
+        600
+      ]
+    },
+    {
+      "id": 906013,
+      "source_id": "09-601-03",
+      "chapter": 9,
+      "pages": [
+        601,
+        602
+      ],
+      "target_page": 601,
+      "topic": "潰瘍性大腸炎の検査",
+      "category": "病勢評価",
+      "medical_update": "潰瘍性大腸炎では便中カルプロテクチンを測定し、腸管の炎症を非侵襲的に評価できる。2023年の米国AGA指針では、症状とこの指標を組み合わせて病勢を監視し、必要に応じ内視鏡で確認する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "AGA 潰瘍性大腸炎のバイオマーカー指針 2023",
+          "url": "https://gastro.org/clinical-guidance/the-role-of-biomarkers-for-the-management-of-ulcerative-colitis-uc/",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "便潜血と異なり炎症評価に用いる。",
+      "question_id": "09-601-03",
+      "comment": "潰瘍性大腸炎では便中カルプロテクチンを測定し、腸管の炎症を非侵襲的に評価できる。2023年の米国AGA指針では、症状とこの指標を組み合わせて病勢を監視し、必要に応じ内視鏡で確認する。",
+      "title": "潰瘍性大腸炎の検査",
+      "reference_pages": [
+        601,
+        602
+      ]
+    },
+    {
+      "id": 906014,
+      "source_id": "09-601-04",
+      "chapter": 9,
+      "pages": [
+        601,
+        602
+      ],
+      "target_page": 602,
+      "topic": "潰瘍性大腸炎の内科治療",
+      "category": "薬物療法",
+      "medical_update": "中等症・重症の潰瘍性大腸炎では抗TNF抗体に加え、抗IL-23抗体、抗インテグリン抗体、JAK阻害薬、S1P受容体調節薬などが選択肢となる。2025年の米国指針でも複数の作用機序が扱われている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病学会（ACG）2025年潰瘍性大腸炎ガイドライン解説",
+          "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/",
+          "access_scope": "学会公開解説・推奨一覧"
+        }
+      ],
+      "editorial_note": "米国推奨を記載。国内の承認・適応は薬剤ごとに異なる。",
+      "question_id": "09-601-04",
+      "comment": "中等症・重症の潰瘍性大腸炎では抗TNF抗体に加え、抗IL-23抗体、抗インテグリン抗体、JAK阻害薬、S1P受容体調節薬などが選択肢となる。2025年の米国指針でも複数の作用機序が扱われている。",
+      "title": "潰瘍性大腸炎の内科治療",
+      "reference_pages": [
+        601,
+        602
+      ]
+    },
+    {
+      "id": 906015,
+      "source_id": "09-601-05",
+      "chapter": 9,
+      "pages": [
+        601,
+        602
+      ],
+      "target_page": 602,
+      "topic": "潰瘍性大腸炎の手術適応",
+      "category": "重症例の治療",
+      "medical_update": "2025年の米国指針では、入院を要する重症潰瘍性大腸炎で静注ステロイドに3日で十分反応しない場合、インフリキシマブやシクロスポリンによる救済療法を検討する。同時に外科医へ相談し、手術の遅れを防ぐ。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病学会（ACG）2025年潰瘍性大腸炎ガイドライン解説",
+          "url": "https://gi.org/journals-publications/ebgi/alkazzi_aug2025/",
+          "access_scope": "学会公開解説・推奨一覧"
+        },
+        {
+          "name": "ACG 2025 UC推奨要約（Guideline Central）",
+          "url": "https://www.guidelinecentral.com/guideline/13311/",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "既存の手術適応を否定しない。",
+      "question_id": "09-601-05",
+      "comment": "2025年の米国指針では、入院を要する重症潰瘍性大腸炎で静注ステロイドに3日で十分反応しない場合、インフリキシマブやシクロスポリンによる救済療法を検討する。同時に外科医へ相談し、手術の遅れを防ぐ。",
+      "title": "潰瘍性大腸炎の手術適応",
+      "reference_pages": [
+        601,
+        602
+      ]
+    },
+    {
+      "id": 906032,
+      "source_id": "09-603-02",
+      "chapter": 9,
+      "pages": [
+        603,
+        604
+      ],
+      "target_page": 603,
+      "topic": "虚血性大腸炎の検査",
+      "category": "画像・内視鏡",
+      "medical_update": "虚血性大腸炎では造影CTで病変の分布や重症度を評価し、必要に応じて早期の大腸内視鏡で診断する。腹膜炎や腸管壊死が疑われる場合は内視鏡を避ける。注腸造影の典型像と実際の検査選択を区別する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ACG 大腸虚血診療ガイドライン 2015",
+          "url": "https://gi.org/guideline/epidemiology-risk-factors-patterns-of-presentation-diagnosis-and-management-of-colon-ischemia",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "2015年米国指針に基づく診療上の補足。2016年以降の新規技術とはしない。",
+      "question_id": "09-603-02",
+      "comment": "虚血性大腸炎では造影CTで病変の分布や重症度を評価し、必要に応じて早期の大腸内視鏡で診断する。腹膜炎や腸管壊死が疑われる場合は内視鏡を避ける。注腸造影の典型像と実際の検査選択を区別する。",
+      "title": "虚血性大腸炎の検査",
+      "reference_pages": [
+        603,
+        604
+      ]
+    },
+    {
+      "id": 906052,
+      "source_id": "09-605-02",
+      "chapter": 9,
+      "pages": [
+        605,
+        606
+      ],
+      "target_page": 605,
+      "topic": "イレウスの治療",
+      "category": "治療選択",
+      "medical_update": "癒着性小腸閉塞では腹膜炎、絞扼、腸管虚血の所見がなければ、減圧・輸液などの保存的治療を検討する。CTで閉鎖ループや腸管虚血を示す所見があれば、手術を遅らせないことが重要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "WSES Bologna 癒着性小腸閉塞ガイドライン 2017改訂（2018年刊行）",
+          "url": "https://link.springer.com/article/10.1186/s13017-018-0185-2",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "機械的閉塞でも保存的治療が可能な病型を明示。",
+      "question_id": "09-605-02",
+      "comment": "癒着性小腸閉塞では腹膜炎、絞扼、腸管虚血の所見がなければ、減圧・輸液などの保存的治療を検討する。CTで閉鎖ループや腸管虚血を示す所見があれば、手術を遅らせないことが重要である。",
+      "title": "イレウスの治療",
+      "reference_pages": [
+        605,
+        606
+      ]
+    },
+    {
+      "id": 906054,
+      "source_id": "09-605-04",
+      "chapter": 9,
+      "pages": [
+        605,
+        606
+      ],
+      "target_page": 606,
+      "topic": "大腸憩室症",
+      "category": "抗菌薬の適応",
+      "medical_update": "2021年の米国AGA指針では、免疫機能が保たれた軽症の非複雑性大腸憩室炎では抗菌薬を一律に使用せず、必要性を判断する。免疫抑制状態や膿瘍・穿孔を伴う場合には抗菌薬による治療が重要となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "AGA 大腸憩室炎診療アップデート 2021",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7878331/",
+          "access_scope": "公開本文・該当箇所"
+        },
+        {
+          "name": "日本消化管学会 大腸憩室症ガイドライン2026 発刊案内",
+          "url": "https://jpn-ga.or.jp/blog/ct_for-members/11359/",
+          "access_scope": "発刊案内のみ・推奨本文未確認"
+        }
+      ],
+      "editorial_note": "国内2026年改訂版の発刊は確認したが推奨本文未確認。米国指針の内容を国内の一律方針にしない。",
+      "question_id": "09-605-04",
+      "comment": "2021年の米国AGA指針では、免疫機能が保たれた軽症の非複雑性大腸憩室炎では抗菌薬を一律に使用せず、必要性を判断する。免疫抑制状態や膿瘍・穿孔を伴う場合には抗菌薬による治療が重要となる。",
+      "title": "大腸憩室症",
+      "reference_pages": [
+        605,
+        606
+      ]
+    },
+    {
+      "id": 906055,
+      "source_id": "09-605-05",
+      "chapter": 9,
+      "pages": [
+        605,
+        606
+      ],
+      "target_page": 606,
+      "topic": "肛門裂肛",
+      "category": "保存的治療",
+      "medical_update": "慢性裂肛では便通改善に加え、内肛門括約筋の緊張を弱める外用薬が用いられる。2023年の米国指針ではカルシウム拮抗薬の外用やボツリヌス毒素注射も扱われ、手術以外の選択肢となっている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国大腸肛門外科学会（ASCRS）裂肛ガイドライン 2023",
+          "url": "https://www.ascrsu.com/ascrs/view/ASCRS-Toolkit/2851088/all/Management_of_Anal_Fissures__2023_",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "海外指針における選択肢。国内承認・保険適用は未確認。",
+      "question_id": "09-605-05",
+      "comment": "慢性裂肛では便通改善に加え、内肛門括約筋の緊張を弱める外用薬が用いられる。2023年の米国指針ではカルシウム拮抗薬の外用やボツリヌス毒素注射も扱われ、手術以外の選択肢となっている。",
+      "title": "肛門裂肛",
+      "reference_pages": [
+        605,
+        606
+      ]
+    },
+    {
+      "id": 906074,
+      "source_id": "09-607-04",
+      "chapter": 9,
+      "pages": [
+        607,
+        608
+      ],
+      "target_page": 608,
+      "topic": "急性腹膜炎の特徴",
+      "category": "感染源の評価",
+      "medical_update": "消化管穿孔などによる腹腔内感染では抗菌薬だけでなく、感染源の除去や膿瘍の排液が重要である。2024年の米国感染症学会指針では、成人の腹腔内膿瘍が疑われる場合の初期画像検査としてCTを提案している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "IDSA 腹腔内感染の診断・画像・微生物検査ガイドライン 2024",
+          "url": "https://www.idsociety.org/practice-guideline/intra-abdominal-infections/",
+          "access_scope": "公開本文・該当箇所"
+        },
+        {
+          "name": "Surgical Infection Society 腹腔内感染管理ガイドライン 2024",
+          "url": "https://journals.sagepub.com/doi/full/10.1089/sur.2024.137",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "成人の非妊娠例の推奨。非感染性腹膜炎に抗菌薬を一律に投与する趣旨ではない。",
+      "question_id": "09-607-04",
+      "comment": "消化管穿孔などによる腹腔内感染では抗菌薬だけでなく、感染源の除去や膿瘍の排液が重要である。2024年の米国感染症学会指針では、成人の腹腔内膿瘍が疑われる場合の初期画像検査としてCTを提案している。",
+      "title": "急性腹膜炎の特徴",
+      "reference_pages": [
+        607,
+        608
+      ]
+    },
+    {
+      "id": 906091,
+      "source_id": "09-609-01",
+      "chapter": 9,
+      "pages": [
+        609,
+        610
+      ],
+      "target_page": 609,
+      "topic": "門脈圧亢進症の原因と症状",
+      "category": "非代償化予防",
+      "medical_update": "2022年のBaveno VII国際合意では、臨床的に重要な門脈圧亢進症を伴う代償性肝硬変で、非選択的β遮断薬による非代償化予防を検討する。カルベジロールなどで門脈圧を下げ、腹水や静脈瘤出血を予防する考え方である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Baveno VII 門脈圧亢進症国際合意 2022",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "国際合意。国内適応・個別の循環動態を踏まえる必要がある。",
+      "question_id": "09-609-01",
+      "comment": "2022年のBaveno VII国際合意では、臨床的に重要な門脈圧亢進症を伴う代償性肝硬変で、非選択的β遮断薬による非代償化予防を検討する。カルベジロールなどで門脈圧を下げ、腹水や静脈瘤出血を予防する考え方である。",
+      "title": "門脈圧亢進症の原因と症状",
+      "reference_pages": [
+        609,
+        610
+      ]
+    },
+    {
+      "id": 906092,
+      "source_id": "09-609-02",
+      "chapter": 9,
+      "pages": [
+        609,
+        610
+      ],
+      "target_page": 609,
+      "topic": "腹水の成因と性状",
+      "category": "腹水診断",
+      "medical_update": "腹水の原因鑑別には血清アルブミン値から腹水アルブミン値を引いたSAAGを用いる。1.1g/dL以上は門脈圧亢進を示唆する。単純な漏出液・滲出液の分類に加え、腹水穿刺による細胞数などの評価も重要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "AASLD 腹水・特発性細菌性腹膜炎・肝腎症候群診療指針 2021",
+          "url": "https://aasldpubs.onlinelibrary.wiley.com/doi/10.1002/hep.31884",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "SAAG自体は以前からある指標。2021年指針に基づく臨床的補足。",
+      "question_id": "09-609-02",
+      "comment": "腹水の原因鑑別には血清アルブミン値から腹水アルブミン値を引いたSAAGを用いる。1.1g/dL以上は門脈圧亢進を示唆する。単純な漏出液・滲出液の分類に加え、腹水穿刺による細胞数などの評価も重要である。",
+      "title": "腹水の成因と性状",
+      "reference_pages": [
+        609,
+        610
+      ]
+    },
+    {
+      "id": 906095,
+      "source_id": "09-609-05",
+      "chapter": 9,
+      "pages": [
+        609,
+        610
+      ],
+      "target_page": 610,
+      "topic": "肝炎ウイルスマーカー",
+      "category": "感染確認",
+      "medical_update": "HCV抗体が陽性でも現在の感染は確定しない。米国CDCは2023年、1回の受診で検体を採取し、抗体陽性時に自動的にHCV-RNA検査へ進む運用を推奨した。感染確認の漏れを減らし、抗ウイルス治療につなげるためである。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国CDC HCV検査運用更新 2023",
+          "url": "https://www.cdc.gov/mmwr/volumes/72/wr/mm7228a2.htm",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "米国の検査運用。国内の検査制度の説明ではない。",
+      "question_id": "09-609-05",
+      "comment": "HCV抗体が陽性でも現在の感染は確定しない。米国CDCは2023年、1回の受診で検体を採取し、抗体陽性時に自動的にHCV-RNA検査へ進む運用を推奨した。感染確認の漏れを減らし、抗ウイルス治療につなげるためである。",
+      "title": "肝炎ウイルスマーカー",
+      "reference_pages": [
+        609,
+        610
+      ]
+    },
+    {
+      "id": 906111,
+      "source_id": "09-611-01",
+      "chapter": 9,
+      "pages": [
+        611,
+        612
+      ],
+      "target_page": 611,
+      "topic": "肝疾患の血液検査",
+      "category": "非侵襲的線維化評価",
+      "medical_update": "肝線維化の評価にはヒアルロン酸などの血液検査に加え、年齢・AST・ALT・血小板数から算出するFIB-4 indexや、肝臓の硬さを測るエラストグラフィが用いられる。病因に応じて複数の検査を組み合わせる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EASL 非侵襲的肝疾患評価ガイドライン 2021",
+          "url": "https://www.sciencedirect.com/science/article/pii/S0168827821003986",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "FIB-4やエラストグラフィは2016年以前から存在。2021年指針の位置づけを説明。",
+      "question_id": "09-611-01",
+      "comment": "肝線維化の評価にはヒアルロン酸などの血液検査に加え、年齢・AST・ALT・血小板数から算出するFIB-4 indexや、肝臓の硬さを測るエラストグラフィが用いられる。病因に応じて複数の検査を組み合わせる。",
+      "title": "肝疾患の血液検査",
+      "reference_pages": [
+        611,
+        612
+      ]
+    },
+    {
+      "id": 906114,
+      "source_id": "09-611-04",
+      "chapter": 9,
+      "pages": [
+        611,
+        612
+      ],
+      "target_page": 612,
+      "topic": "アルコール性肝疾患の診療",
+      "category": "依存症と肝疾患",
+      "medical_update": "2024年の米国ACG指針では、アルコール関連肝疾患とアルコール使用障害を一体として治療する多職種連携を重視している。肝障害の治療に加え、依存症の専門的支援を行い、断酒の継続を支える。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ACG Alcohol-Associated Liver Disease ガイドライン 2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/pmid/38174913/",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "既存の断酒指導を補強。名称の日本国内での統一は別途確認する。",
+      "question_id": "09-611-04",
+      "comment": "2024年の米国ACG指針では、アルコール関連肝疾患とアルコール使用障害を一体として治療する多職種連携を重視している。肝障害の治療に加え、依存症の専門的支援を行い、断酒の継続を支える。",
+      "title": "アルコール性肝疾患の診療",
+      "reference_pages": [
+        611,
+        612
+      ]
+    },
+    {
+      "id": 906132,
+      "source_id": "09-613-02",
+      "chapter": 9,
+      "pages": [
+        613,
+        614
+      ],
+      "target_page": 613,
+      "topic": "薬物性肝障害の臨床病型",
+      "category": "病型判定",
+      "medical_update": "薬物性肝障害の病型判定にはR値を用いる。ALTとALPをそれぞれの基準上限値で割り、その比（ALT側÷ALP側）を求める。R値が大きければ肝細胞障害型、小さければ胆汁うっ滞型、中間なら混合型を考える。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "AASLD 薬物・ハーブ・サプリメント誘発性肝障害診療指針 2023",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9936988/",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "2023年米国指針。境界値の表記差を避け、計算原理と病型を解説。",
+      "question_id": "09-613-02",
+      "comment": "薬物性肝障害の病型判定にはR値を用いる。ALTとALPをそれぞれの基準上限値で割り、その比（ALT側÷ALP側）を求める。R値が大きければ肝細胞障害型、小さければ胆汁うっ滞型、中間なら混合型を考える。",
+      "title": "薬物性肝障害の臨床病型",
+      "reference_pages": [
+        613,
+        614
+      ]
+    },
+    {
+      "id": 906133,
+      "source_id": "09-613-03",
+      "chapter": 9,
+      "pages": [
+        613,
+        614
+      ],
+      "target_page": 613,
+      "topic": "薬物性肝障害の診断と対応",
+      "category": "免疫関連有害事象",
+      "medical_update": "がん免疫療法の免疫チェックポイント阻害薬は、免疫反応による肝障害を起こすことがある。日本肝臓学会の2025年指針では、障害型の評価や治療後の経過観察、薬剤再投与の可否などが整理されている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本肝臓学会 免疫チェックポイント阻害薬による肝障害の診断・治療指針2025",
+          "url": "https://www.jstage.jst.go.jp/article/kanzo/66/9/66_375/_article/-char/ja/",
+          "access_scope": "公開抄録"
+        },
+        {
+          "name": "日本肝臓学会 指針公表案内",
+          "url": "https://www.jsh.or.jp/medical/guidelines/medicalinfo/shindan_chiryou.html",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "ICI関連肝障害を独立した補足として扱う。",
+      "question_id": "09-613-03",
+      "comment": "がん免疫療法の免疫チェックポイント阻害薬は、免疫反応による肝障害を起こすことがある。日本肝臓学会の2025年指針では、障害型の評価や治療後の経過観察、薬剤再投与の可否などが整理されている。",
+      "title": "薬物性肝障害の診断と対応",
+      "reference_pages": [
+        613,
+        614
+      ]
+    },
+    {
+      "id": 906134,
+      "source_id": "09-613-04",
+      "chapter": 9,
+      "pages": [
+        613,
+        614
+      ],
+      "target_page": 614,
+      "topic": "劇症肝炎の臨床所見",
+      "category": "疾患概念",
+      "medical_update": "日本の急性肝不全診断基準では、発症から8週以内に高度な肝障害を生じ、PT活性40％以下またはPT-INR1.5以上となる症例を対象とする。劇症肝炎に加え、肝性昏睡を伴わない症例や肝炎以外の原因も含まれる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "厚労省研究班 Mochidaら 日本の急性肝不全診断基準 2011",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/21884340/",
+          "access_scope": "公開抄録"
+        },
+        {
+          "name": "日本肝臓学会 肝移植の適応基準",
+          "url": "https://www.jsh.or.jp/medical/transplant/indications/criteria.html",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "2011年に導入された基準の補足であり、2016年以降の変更ではない。発症前に肝機能が正常と考えられることが前提。",
+      "question_id": "09-613-04",
+      "comment": "日本の急性肝不全診断基準では、発症から8週以内に高度な肝障害を生じ、PT活性40％以下またはPT-INR1.5以上となる症例を対象とする。劇症肝炎に加え、肝性昏睡を伴わない症例や肝炎以外の原因も含まれる。",
+      "title": "劇症肝炎の臨床所見",
+      "reference_pages": [
+        613,
+        614
+      ]
+    },
+    {
+      "id": 906151,
+      "source_id": "09-615-01",
+      "chapter": 9,
+      "pages": [
+        615,
+        616
+      ],
+      "target_page": 615,
+      "topic": "肝性脳症の発生機序",
+      "category": "診断上の注意",
+      "medical_update": "肝性脳症は血中アンモニア値だけで診断できない。2026年の米国ACG指針では、意識状態や誘因、他の意識障害の原因を総合して判断することを重視する。アンモニア値と脳症の重症度は必ずしも一致しない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病学会（ACG）2026年肝性脳症ガイドライン解説",
+          "url": "https://gi.org/journals-publications/ebgi/sierra_duong_apr2026/",
+          "access_scope": "学会公開解説"
+        },
+        {
+          "name": "2026年ACG肝性脳症ガイドライン解説（Journal of Hospital Medicine）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13534892/",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "急性肝不全の脳症とは区別し、主に肝硬変の脳症を対象とした指針。",
+      "question_id": "09-615-01",
+      "comment": "肝性脳症は血中アンモニア値だけで診断できない。2026年の米国ACG指針では、意識状態や誘因、他の意識障害の原因を総合して判断することを重視する。アンモニア値と脳症の重症度は必ずしも一致しない。",
+      "title": "肝性脳症の発生機序",
+      "reference_pages": [
+        615,
+        616
+      ]
+    },
+    {
+      "id": 906153,
+      "source_id": "09-615-03",
+      "chapter": 9,
+      "pages": [
+        615,
+        616
+      ],
+      "target_page": 615,
+      "topic": "肝性脳症の促進因子と治療",
+      "category": "薬物療法",
+      "medical_update": "肝硬変に伴う肝性脳症ではラクツロースに加え、腸管からほとんど吸収されない抗菌薬リファキシミンが用いられる。2026年の米国ACG指針でも再発予防におけるラクツロースへの追加投与が位置づけられている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病学会（ACG）2026年肝性脳症ガイドライン解説",
+          "url": "https://gi.org/journals-publications/ebgi/sierra_duong_apr2026/",
+          "access_scope": "学会公開解説"
+        },
+        {
+          "name": "国立健康危機管理研究機構 肝炎情報センター 肝硬変",
+          "url": "https://www.kanen.jihs.go.jp/sick/kinds/kankouhen.html",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "国内での使用は肝炎情報センターの解説でも確認。",
+      "question_id": "09-615-03",
+      "comment": "肝硬変に伴う肝性脳症ではラクツロースに加え、腸管からほとんど吸収されない抗菌薬リファキシミンが用いられる。2026年の米国ACG指針でも再発予防におけるラクツロースへの追加投与が位置づけられている。",
+      "title": "肝性脳症の促進因子と治療",
+      "reference_pages": [
+        615,
+        616
+      ]
+    },
+    {
+      "id": 906155,
+      "source_id": "09-615-05",
+      "chapter": 9,
+      "pages": [
+        615,
+        616
+      ],
+      "target_page": 616,
+      "topic": "慢性肝炎の検査所見",
+      "category": "診断基準の注意",
+      "medical_update": "自己免疫性肝炎ではIgG高値や抗核抗体などが診断の参考になるが、IgGが正常でも疾患を除外できない。2025年の欧州EASL指針でも、肝組織像や他の肝疾患の除外を含めた総合的な判断が重視されている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EASL 自己免疫性肝炎管理ガイドライン 2025",
+          "url": "https://www.journal-of-hepatology.eu/article/S0168-8278%2825%2900173-4/fulltext?sso_error=member_not_found",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "工程Bの正答「著明な高値となる」は一般化が強い。HQへ「高値を示すことがある」などへの修正提案を残す。",
+      "question_id": "09-615-05",
+      "comment": "自己免疫性肝炎ではIgG高値や抗核抗体などが診断の参考になるが、IgGが正常でも疾患を除外できない。2025年の欧州EASL指針でも、肝組織像や他の肝疾患の除外を含めた総合的な判断が重視されている。",
+      "title": "慢性肝炎の検査所見",
+      "reference_pages": [
+        615,
+        616
+      ]
+    },
+    {
+      "id": 906171,
+      "source_id": "09-617-01",
+      "chapter": 9,
+      "pages": [
+        617,
+        618
+      ],
+      "target_page": 617,
+      "topic": "慢性肝炎の病態と管理",
+      "category": "抗ウイルス療法",
+      "medical_update": "C型慢性肝炎の治療は、ウイルスの増殖を直接阻害するDAAの内服が中心となり、インターフェロンを用いる治療は大幅に減少した。ウイルス排除後も、肝線維化が進行していた患者では肝癌の監視を続ける。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "国立健康危機管理研究機構 肝炎情報センター C型肝炎",
+          "url": "https://www.kanen.jihs.go.jp/sick/kinds/c_gata.html",
+          "access_scope": "公開解説・検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "慢性肝炎から肝硬変・肝癌への進展を問う設問に関連づける。",
+      "question_id": "09-617-01",
+      "comment": "C型慢性肝炎の治療は、ウイルスの増殖を直接阻害するDAAの内服が中心となり、インターフェロンを用いる治療は大幅に減少した。ウイルス排除後も、肝線維化が進行していた患者では肝癌の監視を続ける。",
+      "title": "慢性肝炎の病態と管理",
+      "reference_pages": [
+        617,
+        618
+      ]
+    },
+    {
+      "id": 906173,
+      "source_id": "09-617-03",
+      "chapter": 9,
+      "pages": [
+        617,
+        618
+      ],
+      "target_page": 618,
+      "topic": "肝硬変の病態",
+      "category": "新規治療薬",
+      "medical_update": "2026年8月、日本でB型肝炎の機能的治癒を目指すアンチセンス核酸医薬ベピロビルセンが承認された。HBV持続感染に対する治療の選択肢が増えたが、すべての感染者に適用できる薬剤ではない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本肝臓学会 B型肝炎治療ガイドライン 第6版 2026年10月",
+          "url": "https://www.jsh.or.jp/medical/guidelines/jsh_guidlines/hepatitis_b.html",
+          "access_scope": "改訂告知の検索取得該当箇所（本文未確認）"
+        },
+        {
+          "name": "衆議院 第222回国会 厚生労働委員会 2026年10月30日",
+          "url": "https://www.shugiin.go.jp/Internet/itdb_kaigiroku.nsf/html/kaigiroku%20/009722220261030004.htm",
+          "access_scope": "議事録の検索取得該当箇所"
+        },
+        {
+          "name": "GSK ベピロビルセン製造販売承認 2026年8月24日",
+          "url": "https://jp.gsk.com/ja-jp/news/press-releases/20260824-bepirovirsen/",
+          "access_scope": "製造販売元の承認発表・検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "肝硬変への進展予防に関わる原因治療の補足。肝硬変そのものの治療薬と誤解しないよう記述。第6版の本文・個別適応は未精査。",
+      "question_id": "09-617-03",
+      "comment": "2026年8月、日本でB型肝炎の機能的治癒を目指すアンチセンス核酸医薬ベピロビルセンが承認された。HBV持続感染に対する治療の選択肢が増えたが、すべての感染者に適用できる薬剤ではない。",
+      "title": "肝硬変の病態",
+      "reference_pages": [
+        617,
+        618
+      ]
+    },
+    {
+      "id": 906192,
+      "source_id": "09-619-02",
+      "chapter": 9,
+      "pages": [
+        619,
+        620
+      ],
+      "target_page": 619,
+      "topic": "肝硬変の血小板減少",
+      "category": "非侵襲的評価",
+      "medical_update": "肝硬変でみられる血小板減少は門脈圧亢進の評価にも利用される。Baveno VIIでは肝硬度と血小板数を組み合わせて臨床的に重要な門脈圧亢進を推定する。肥満や病因によって判定精度は異なる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Baveno VII 門脈圧亢進症コンセンサス 2022",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC11090185/",
+          "access_scope": "検索取得該当箇所"
+        },
+        {
+          "name": "Refining the Baveno VII criteria for clinically significant portal hypertension: individual patient data meta-analysis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/41138818/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "肝硬度と血小板数の組み合わせを学ぶ。閾値の適用条件は省略。",
+      "question_id": "09-619-02",
+      "comment": "肝硬変でみられる血小板減少は門脈圧亢進の評価にも利用される。Baveno VIIでは肝硬度と血小板数を組み合わせて臨床的に重要な門脈圧亢進を推定する。肥満や病因によって判定精度は異なる。",
+      "title": "肝硬変の血小板減少",
+      "reference_pages": [
+        619,
+        620
+      ]
+    },
+    {
+      "id": 906194,
+      "source_id": "09-619-04",
+      "chapter": 9,
+      "pages": [
+        619,
+        620
+      ],
+      "target_page": 620,
+      "topic": "肝硬変に伴う腹水",
+      "category": "腹水の薬物療法",
+      "medical_update": "日本ではスピロノラクトンなどの従来の利尿薬で十分改善しない肝硬変の体液貯留に、バソプレシンV2受容体拮抗薬トルバプタンを追加することがある。電解質や体液量の管理が必要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会・日本肝臓学会 肝硬変診療ガイドライン2020 英語版",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8280040/",
+          "access_scope": "検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "国内2020年指針。トルバプタンは2016年以前に国内承認されており、新薬ではなく診療上の補足。2026年版本文は未確認。",
+      "question_id": "09-619-04",
+      "comment": "日本ではスピロノラクトンなどの従来の利尿薬で十分改善しない肝硬変の体液貯留に、バソプレシンV2受容体拮抗薬トルバプタンを追加することがある。電解質や体液量の管理が必要である。",
+      "title": "肝硬変に伴う腹水",
+      "reference_pages": [
+        619,
+        620
+      ]
+    },
+    {
+      "id": 906211,
+      "source_id": "09-621-01",
+      "chapter": 9,
+      "pages": [
+        621,
+        622
+      ],
+      "target_page": 621,
+      "topic": "原発性胆汁性胆管炎（PBC）",
+      "category": "新規治療薬",
+      "medical_update": "原発性胆汁性胆管炎（PBC）の第一選択薬はウルソデオキシコール酸である。2026年のオーストリア学会の指針では、反応不十分例にPPAR作動薬のエラフィブラノルやセラデルパルを追加する選択肢が示されている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "オーストリア消化器肝臓学会 PBCコンセンサス 2026",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42714609/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "海外指針。両薬剤の国内PBC適応・保険適用は未確認。",
+      "question_id": "09-621-01",
+      "comment": "原発性胆汁性胆管炎（PBC）の第一選択薬はウルソデオキシコール酸である。2026年のオーストリア学会の指針では、反応不十分例にPPAR作動薬のエラフィブラノルやセラデルパルを追加する選択肢が示されている。",
+      "title": "原発性胆汁性胆管炎（PBC）",
+      "reference_pages": [
+        621,
+        622
+      ]
+    },
+    {
+      "id": 906214,
+      "source_id": "09-621-04",
+      "chapter": 9,
+      "pages": [
+        621,
+        622
+      ],
+      "target_page": 622,
+      "topic": "脂肪肝の臨床像と検査",
+      "category": "疾患名称・概念",
+      "medical_update": "2023年に脂肪性肝疾患の国際分類が変更され、2024年には国内でMASLD（代謝機能障害関連脂肪性肝疾患）、MASH（代謝機能障害関連脂肪肝炎）の名称が承認された。従来のNAFLD・NASHに対応する新しい概念である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 脂肪性肝疾患の日本語病名に関して 2024年8月22日",
+          "url": "https://www.jsge.or.jp/news/20240820-3/",
+          "access_scope": "公開本文・該当箇所"
+        },
+        {
+          "name": "EASL–EASD–EASO MASLD診療ガイドライン2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38851997/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "単なる名称変更ではなく診断の考え方も変化。旧分類と完全に同一ではない。",
+      "question_id": "09-621-04",
+      "comment": "2023年に脂肪性肝疾患の国際分類が変更され、2024年には国内でMASLD（代謝機能障害関連脂肪性肝疾患）、MASH（代謝機能障害関連脂肪肝炎）の名称が承認された。従来のNAFLD・NASHに対応する新しい概念である。",
+      "title": "脂肪肝の臨床像と検査",
+      "reference_pages": [
+        621,
+        622
+      ]
+    },
+    {
+      "id": 906233,
+      "source_id": "09-623-03",
+      "chapter": 9,
+      "pages": [
+        623,
+        624
+      ],
+      "target_page": 623,
+      "topic": "胆道の先天異常",
+      "category": "早期発見",
+      "medical_update": "胆道閉鎖症では早期診断が重要である。2025年の米国小児科学会の報告では、生後2～4週の健診で黄疸、便色、過去の直接ビリルビン値を確認し、必要に応じて直接ビリルビンを測定することを提案している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国小児科学会 AAP 胆道閉鎖症早期発見の臨床報告 2025",
+          "url": "https://publications.aap.org/pediatrics/article/155/3/e2024070077/201020/",
+          "access_scope": "公開本文の検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "米国の健診戦略。国内の健診日程・判定手順と同一とはしない。",
+      "question_id": "09-623-03",
+      "comment": "胆道閉鎖症では早期診断が重要である。2025年の米国小児科学会の報告では、生後2～4週の健診で黄疸、便色、過去の直接ビリルビン値を確認し、必要に応じて直接ビリルビンを測定することを提案している。",
+      "title": "胆道の先天異常",
+      "reference_pages": [
+        623,
+        624
+      ]
+    },
+    {
+      "id": 906234,
+      "source_id": "09-623-04",
+      "chapter": 9,
+      "pages": [
+        623,
+        624
+      ],
+      "target_page": 624,
+      "topic": "胆道疾患の血液検査",
+      "category": "検査法の変更",
+      "medical_update": "ALPは胆汁うっ滞で上昇するが、日本では2020年以降、従来のJSCC法から国際的なIFCC法への移行が進んだ。過去の検査値と比較するときは、測定方法や施設の基準範囲を確認する必要がある。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "東京大学 保健センター 肝・胆道系酵素",
+          "url": "https://www.hc.u-tokyo.ac.jp/checkupresult/explanation/hep/",
+          "access_scope": "公開解説・検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "東京大学保健センターの新旧測定法記載に基づく。検査値の単純換算は避ける。",
+      "question_id": "09-623-04",
+      "comment": "ALPは胆汁うっ滞で上昇するが、日本では2020年以降、従来のJSCC法から国際的なIFCC法への移行が進んだ。過去の検査値と比較するときは、測定方法や施設の基準範囲を確認する必要がある。",
+      "title": "胆道疾患の血液検査",
+      "reference_pages": [
+        623,
+        624
+      ]
+    },
+    {
+      "id": 906251,
+      "source_id": "09-625-01",
+      "chapter": 9,
+      "pages": [
+        625,
+        626
+      ],
+      "target_page": 625,
+      "topic": "胆道の画像検査",
+      "category": "画像診断",
+      "medical_update": "総胆管結石が疑われるが確定していない中間リスクの患者では、MRCPや超音波内視鏡（EUS）で結石を確認する方法が推奨される。合併症のあるERCPを診断目的だけで安易に行わず、治療が必要な症例を選ぶ。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器内視鏡学会 ASGE 総胆管結石内視鏡診療指針2019 推奨要約",
+          "url": "https://www.guidelinecentral.com/guideline/9442/",
+          "access_scope": "学会協力の公開推奨要約"
+        }
+      ],
+      "editorial_note": "米国2019年指針。中間リスクに限定し、緊急ドレナージが必要な例とは区別。",
+      "question_id": "09-625-01",
+      "comment": "総胆管結石が疑われるが確定していない中間リスクの患者では、MRCPや超音波内視鏡（EUS）で結石を確認する方法が推奨される。合併症のあるERCPを診断目的だけで安易に行わず、治療が必要な症例を選ぶ。",
+      "title": "胆道の画像検査",
+      "reference_pages": [
+        625,
+        626
+      ]
+    },
+    {
+      "id": 906272,
+      "source_id": "09-627-02",
+      "chapter": 9,
+      "pages": [
+        627,
+        628
+      ],
+      "target_page": 627,
+      "topic": "膵外分泌機能検査",
+      "category": "膵外分泌機能検査",
+      "medical_update": "米国AGAの2023年指針では膵外分泌機能不全の初期検査として便中エラスターゼ測定を推奨する。便に含まれる膵酵素量から分泌機能を推定する検査で、日本膵臓学会の公開解説では国内保険診療の対象外とされている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器病協会 AGA 膵外分泌機能不全 Clinical Practice Update 2023",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/37737818/",
+          "access_scope": "抄録・Best Practice Advice"
+        },
+        {
+          "name": "日本膵臓学会 膵臓についてQ&A 膵外分泌機能検査",
+          "url": "https://www.suizou.org/citizen/qa/qa03-2.htm",
+          "access_scope": "学会公開解説・検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "日本の保険適用は学会公開解説の記載に基づく。最新の診療報酬告示の全件照合は未実施。",
+      "question_id": "09-627-02",
+      "comment": "米国AGAの2023年指針では膵外分泌機能不全の初期検査として便中エラスターゼ測定を推奨する。便に含まれる膵酵素量から分泌機能を推定する検査で、日本膵臓学会の公開解説では国内保険診療の対象外とされている。",
+      "title": "膵外分泌機能検査",
+      "reference_pages": [
+        627,
+        628
+      ]
+    },
+    {
+      "id": 906275,
+      "source_id": "09-627-05",
+      "chapter": 9,
+      "pages": [
+        627,
+        628
+      ],
+      "target_page": 628,
+      "topic": "胆嚢結石症の臨床像と検査",
+      "category": "無症状胆石の管理",
+      "medical_update": "無症状の胆嚢結石は一律に手術する必要はなく、経過観察が選択される。国内の2021年指針では胆嚢癌のリスクが高い症例は胆嚢摘出を検討し、経過観察例では症状出現や画像所見の変化に注意する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 胆石症診療ガイドライン2021 英語版（2023年刊行）",
+          "url": "https://link.springer.com/article/10.1007/s00535-023-02014-6",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "CQ3-(1)-1。無症状総胆管結石とは区別する。",
+      "question_id": "09-627-05",
+      "comment": "無症状の胆嚢結石は一律に手術する必要はなく、経過観察が選択される。国内の2021年指針では胆嚢癌のリスクが高い症例は胆嚢摘出を検討し、経過観察例では症状出現や画像所見の変化に注意する。",
+      "title": "胆嚢結石症の臨床像と検査",
+      "reference_pages": [
+        627,
+        628
+      ]
+    },
+    {
+      "id": 906292,
+      "source_id": "09-629-02",
+      "chapter": 9,
+      "pages": [
+        629,
+        630
+      ],
+      "target_page": 629,
+      "topic": "胆嚢結石症の治療",
+      "category": "胆石治療の変化",
+      "medical_update": "胆嚢結石の経口溶解療法や体外衝撃波砕石術は、近年の国内診療では行われる機会が少なくなった。症状を伴う胆嚢結石には腹腔鏡下胆嚢摘出術が推奨され、全身状態なども考慮して治療法を選択する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 胆石症診療ガイドライン2021 英語版（2023年刊行）",
+          "url": "https://link.springer.com/article/10.1007/s00535-023-02014-6",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "2021年指針 BQ3-(1)-1、CQ3-(1)-2。溶解療法が存在しないとはしない。",
+      "question_id": "09-629-02",
+      "comment": "胆嚢結石の経口溶解療法や体外衝撃波砕石術は、近年の国内診療では行われる機会が少なくなった。症状を伴う胆嚢結石には腹腔鏡下胆嚢摘出術が推奨され、全身状態なども考慮して治療法を選択する。",
+      "title": "胆嚢結石症の治療",
+      "reference_pages": [
+        629,
+        630
+      ]
+    },
+    {
+      "id": 906294,
+      "source_id": "09-629-04",
+      "chapter": 9,
+      "pages": [
+        629,
+        630
+      ],
+      "target_page": 630,
+      "topic": "胆管結石症の病態と治療",
+      "category": "内視鏡治療",
+      "medical_update": "大きな総胆管結石では、内視鏡的乳頭括約筋切開術に大口径バルーンによる乳頭拡張術を組み合わせることがある。米国ASGEの2019年指針では、大きな結石の除去にこの併用法が提案されている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器内視鏡学会 ASGE 総胆管結石内視鏡診療指針2019 推奨要約",
+          "url": "https://www.guidelinecentral.com/guideline/9442/",
+          "access_scope": "学会協力の公開推奨要約"
+        }
+      ],
+      "editorial_note": "大結石の治療選択。すべての胆管結石に適用するわけではない。",
+      "question_id": "09-629-04",
+      "comment": "大きな総胆管結石では、内視鏡的乳頭括約筋切開術に大口径バルーンによる乳頭拡張術を組み合わせることがある。米国ASGEの2019年指針では、大きな結石の除去にこの併用法が提案されている。",
+      "title": "胆管結石症の病態と治療",
+      "reference_pages": [
+        629,
+        630
+      ]
+    },
+    {
+      "id": 906295,
+      "source_id": "09-629-05",
+      "chapter": 9,
+      "pages": [
+        629,
+        630
+      ],
+      "target_page": 630,
+      "topic": "肝内結石症",
+      "category": "経過観察・発癌リスク",
+      "medical_update": "無症状の肝内結石症では肝内胆管癌、肝萎縮、胆管狭窄・拡張がなければ、国内2021年指針は手術をせず経過観察することを提案している。胆管癌の早期発見のため、経過中の画像検査なども重要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 胆石症診療ガイドライン2021 英語版（2023年刊行）",
+          "url": "https://link.springer.com/article/10.1007/s00535-023-02014-6",
+          "access_scope": "公開本文・該当箇所"
+        }
+      ],
+      "editorial_note": "CQ3-(3)-1。経過観察の条件を明示。",
+      "question_id": "09-629-05",
+      "comment": "無症状の肝内結石症では肝内胆管癌、肝萎縮、胆管狭窄・拡張がなければ、国内2021年指針は手術をせず経過観察することを提案している。胆管癌の早期発見のため、経過中の画像検査なども重要である。",
+      "title": "肝内結石症",
+      "reference_pages": [
+        629,
+        630
+      ]
+    },
+    {
+      "id": 906313,
+      "source_id": "09-631-03",
+      "chapter": 9,
+      "pages": [
+        631,
+        632
+      ],
+      "target_page": 631,
+      "topic": "急性胆嚢炎の検査・合併症と処置",
+      "category": "手術・ドレナージ",
+      "medical_update": "急性胆嚢炎は重症度と手術リスクに応じて治療する。Tokyo Guidelines 2018では手術可能な患者に早期腹腔鏡下胆嚢摘出術を検討し、手術リスクが高い場合には胆嚢ドレナージなどを選択する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Tokyo Guidelines 2018 急性胆嚢炎治療フローチャート",
+          "url": "https://onlinelibrary.wiley.com/doi/full/10.1002/jhbp.516",
+          "access_scope": "公開本文の検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "軽症～中等症と重症の適応条件は異なる。個別の適応は指針を参照。",
+      "question_id": "09-631-03",
+      "comment": "急性胆嚢炎は重症度と手術リスクに応じて治療する。Tokyo Guidelines 2018では手術可能な患者に早期腹腔鏡下胆嚢摘出術を検討し、手術リスクが高い場合には胆嚢ドレナージなどを選択する。",
+      "title": "急性胆嚢炎の検査・合併症と処置",
+      "reference_pages": [
+        631,
+        632
+      ]
+    },
+    {
+      "id": 906314,
+      "source_id": "09-631-04",
+      "chapter": 9,
+      "pages": [
+        631,
+        632
+      ],
+      "target_page": 632,
+      "topic": "胆管炎の病態",
+      "category": "胆道ドレナージ",
+      "medical_update": "急性胆管炎では抗菌薬だけでなく、閉塞した胆管の減圧が重要である。2021年の米国ASGE指針では、可能なら内視鏡的胆道ドレナージを優先し、48時間以内の減圧を提案する。重症例では緊急対応が必要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "米国消化器内視鏡学会 ASGE 胆管炎診療ガイドライン2021",
+          "url": "https://www.asge.org/home/resources/publications/guidelines/asge-guideline-on-the-management-of-cholangitis",
+          "access_scope": "学会公開抄録"
+        },
+        {
+          "name": "Tokyo Guidelines 2018 急性胆管炎診断基準・重症度分類",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.512/full",
+          "access_scope": "公開本文の検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "48時間は待機を許容する一律の期限ではない。胆嚢ドレナージと区別。",
+      "question_id": "09-631-04",
+      "comment": "急性胆管炎では抗菌薬だけでなく、閉塞した胆管の減圧が重要である。2021年の米国ASGE指針では、可能なら内視鏡的胆道ドレナージを優先し、48時間以内の減圧を提案する。重症例では緊急対応が必要である。",
+      "title": "胆管炎の病態",
+      "reference_pages": [
+        631,
+        632
+      ]
+    },
+    {
+      "id": 906315,
+      "source_id": "09-631-05",
+      "chapter": 9,
+      "pages": [
+        631,
+        632
+      ],
+      "target_page": 632,
+      "topic": "胆管炎の症状と検査",
+      "category": "診断基準",
+      "medical_update": "Charcot三徴がそろわなくても急性胆管炎を否定できない。Tokyo Guidelines 2018では全身の炎症所見、胆汁うっ滞を示す所見、画像での胆管拡張や閉塞原因などを組み合わせて診断する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Tokyo Guidelines 2018 急性胆管炎診断基準・重症度分類",
+          "url": "https://onlinelibrary.wiley.com/doi/10.1002/jhbp.512/full",
+          "access_scope": "公開本文の検索取得該当箇所"
+        }
+      ],
+      "editorial_note": "古典的徴候と診断基準を区別。",
+      "question_id": "09-631-05",
+      "comment": "Charcot三徴がそろわなくても急性胆管炎を否定できない。Tokyo Guidelines 2018では全身の炎症所見、胆汁うっ滞を示す所見、画像での胆管拡張や閉塞原因などを組み合わせて診断する。",
+      "title": "胆管炎の症状と検査",
+      "reference_pages": [
+        631,
+        632
+      ]
+    },
+    {
+      "id": 906331,
+      "source_id": "09-633-01",
+      "chapter": 9,
+      "pages": [
+        633,
+        634
+      ],
+      "target_page": 633,
+      "topic": "急性膵炎の病態",
+      "category": "栄養療法",
+      "medical_update": "急性膵炎では長期の絶食による膵の安静より、食事を摂れる場合は早期の経口摂取が重視される。経口摂取が困難な場合も、腸管が使用できれば早期の経腸栄養を検討する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "IAP等 急性膵炎国際ガイドライン2025",
+          "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/157076480/International-association-of-pancreatology-revised-guidelines-on-acute-pancreatitis-2025.pdf",
+          "access_scope": "診断・治療推奨の取得該当箇所（診断ページは画像確認）"
+        },
+        {
+          "name": "ACG 急性膵炎診療ガイドライン2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "2025年国際指針と2024年米国指針。腸管虚血などの禁忌に注意。原本p.635の治療にも関連。",
+      "question_id": "09-633-01",
+      "comment": "急性膵炎では長期の絶食による膵の安静より、食事を摂れる場合は早期の経口摂取が重視される。経口摂取が困難な場合も、腸管が使用できれば早期の経腸栄養を検討する。",
+      "title": "急性膵炎の病態",
+      "reference_pages": [
+        633,
+        634
+      ]
+    },
+    {
+      "id": 906332,
+      "source_id": "09-633-02",
+      "chapter": 9,
+      "pages": [
+        633,
+        634
+      ],
+      "target_page": 633,
+      "topic": "急性膵炎の原因",
+      "category": "胆石性膵炎の治療",
+      "medical_update": "胆石性急性膵炎では胆管炎を合併する場合に早期ERCPが重要となる。一方、胆管炎のない症例では一律の早期ERCPは推奨されず、軽症例では再発予防のため退院前の胆嚢摘出が検討される。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "IAP等 急性膵炎国際ガイドライン2025",
+          "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/157076480/International-association-of-pancreatology-revised-guidelines-on-acute-pancreatitis-2025.pdf",
+          "access_scope": "診断・治療推奨の取得該当箇所（診断ページは画像確認）"
+        },
+        {
+          "name": "ACG 急性膵炎診療ガイドライン2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "原因別の治療選択。持続性胆道閉塞など個別の適応は専門的判断を要する。",
+      "question_id": "09-633-02",
+      "comment": "胆石性急性膵炎では胆管炎を合併する場合に早期ERCPが重要となる。一方、胆管炎のない症例では一律の早期ERCPは推奨されず、軽症例では再発予防のため退院前の胆嚢摘出が検討される。",
+      "title": "急性膵炎の原因",
+      "reference_pages": [
+        633,
+        634
+      ]
+    },
+    {
+      "id": 906335,
+      "source_id": "09-633-05",
+      "chapter": 9,
+      "pages": [
+        633,
+        634
+      ],
+      "target_page": 634,
+      "topic": "急性膵炎の検査と診断",
+      "category": "診断基準",
+      "medical_update": "2025年国際ガイドラインでは、急性上腹部痛、血清リパーゼまたはアミラーゼが基準上限の3倍超、画像所見の3項目中2項目で急性膵炎を診断する。診断が明らかな場合は初期CTを一律に行わない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "IAP等 急性膵炎国際ガイドライン2025",
+          "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/157076480/International-association-of-pancreatology-revised-guidelines-on-acute-pancreatitis-2025.pdf",
+          "access_scope": "診断・治療推奨の取得該当箇所（診断ページは画像確認）"
+        },
+        {
+          "name": "ACG 急性膵炎診療ガイドライン2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "国際基準として明記。国内の診断・重症度判定基準と混同しない。",
+      "question_id": "09-633-05",
+      "comment": "2025年国際ガイドラインでは、急性上腹部痛、血清リパーゼまたはアミラーゼが基準上限の3倍超、画像所見の3項目中2項目で急性膵炎を診断する。診断が明らかな場合は初期CTを一律に行わない。",
+      "title": "急性膵炎の検査と診断",
+      "reference_pages": [
+        633,
+        634
+      ]
+    },
+    {
+      "id": 906351,
+      "source_id": "09-635-01",
+      "chapter": 9,
+      "pages": [
+        635,
+        636
+      ],
+      "target_page": 635,
+      "topic": "慢性膵炎の病態",
+      "category": "疾患概念",
+      "medical_update": "慢性膵炎は、持続する病的な線維化・炎症によって膵臓が障害される疾患として捉えられている。国内の2019年臨床診断基準では、進行した膵石や線維化だけでなく早期慢性膵炎の診断も扱う。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 慢性膵炎診療ガイドライン2021 英語版",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9522716/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "2019年国内診断基準を反映した2021年指針。",
+      "question_id": "09-635-01",
+      "comment": "慢性膵炎は、持続する病的な線維化・炎症によって膵臓が障害される疾患として捉えられている。国内の2019年臨床診断基準では、進行した膵石や線維化だけでなく早期慢性膵炎の診断も扱う。",
+      "title": "慢性膵炎の病態",
+      "reference_pages": [
+        635,
+        636
+      ]
+    },
+    {
+      "id": 906353,
+      "source_id": "09-635-03",
+      "chapter": 9,
+      "pages": [
+        635,
+        636
+      ],
+      "target_page": 636,
+      "topic": "慢性膵炎の非代償期",
+      "category": "膵外分泌不全",
+      "medical_update": "非代償期の慢性膵炎では、膵消化酵素薬パンクレリパーゼで脂肪などの消化吸収を補う。国内の2021年指針では一律の脂肪制限を推奨せず、酵素補充と十分なエネルギー摂取で低栄養を防ぐ。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 慢性膵炎診療ガイドライン2021 英語版",
+          "url": "https://link.springer.com/article/10.1007/s00535-022-01911-6",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "原本p.636–637の治療に関連。代償期の疼痛時の食事療法と区別。",
+      "question_id": "09-635-03",
+      "comment": "非代償期の慢性膵炎では、膵消化酵素薬パンクレリパーゼで脂肪などの消化吸収を補う。国内の2021年指針では一律の脂肪制限を推奨せず、酵素補充と十分なエネルギー摂取で低栄養を防ぐ。",
+      "title": "慢性膵炎の非代償期",
+      "reference_pages": [
+        635,
+        636
+      ]
+    },
+    {
+      "id": 906355,
+      "source_id": "09-635-05",
+      "chapter": 9,
+      "pages": [
+        635,
+        636
+      ],
+      "target_page": 636,
+      "topic": "慢性膵炎の検査",
+      "category": "画像診断",
+      "medical_update": "早期慢性膵炎の診断には超音波内視鏡（EUS）が利用される。2019年の国内診断基準ではEUS所見を7項目から4項目に整理し、特異性を高める工夫がなされた。画像所見だけで診断するものではない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本消化器病学会 慢性膵炎診療ガイドライン2021 英語版",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC9522716/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "2019年改訂内容。診断項目の全体は未掲載。",
+      "question_id": "09-635-05",
+      "comment": "早期慢性膵炎の診断には超音波内視鏡（EUS）が利用される。2019年の国内診断基準ではEUS所見を7項目から4項目に整理し、特異性を高める工夫がなされた。画像所見だけで診断するものではない。",
+      "title": "慢性膵炎の検査",
+      "reference_pages": [
+        635,
+        636
+      ]
+    },
+    {
+      "id": 906371,
+      "source_id": "09-637-01",
+      "chapter": 9,
+      "pages": [
+        637,
+        638
+      ],
+      "target_page": 637,
+      "topic": "膵嚢胞の特徴",
+      "category": "膵炎の局所合併症",
+      "medical_update": "急性膵炎に伴う液体貯留は内容物と被膜形成の有無で区別する。壊死組織を含む被包化壊死（WON）は膵仮性嚢胞と異なり、通常約4週間で被膜が形成される。安定例では介入時期も考慮する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "IAP等 急性膵炎国際ガイドライン2025",
+          "url": "https://pure.amsterdamumc.nl/ws/portalfiles/portal/157076480/International-association-of-pancreatology-revised-guidelines-on-acute-pancreatitis-2025.pdf",
+          "access_scope": "診断・治療推奨の取得該当箇所（診断ページは画像確認）"
+        },
+        {
+          "name": "ACG 急性膵炎診療ガイドライン2024",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13221274/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "改訂Atlanta分類は2012年であり、新分類ではなく2025年指針での臨床補足。",
+      "question_id": "09-637-01",
+      "comment": "急性膵炎に伴う液体貯留は内容物と被膜形成の有無で区別する。壊死組織を含む被包化壊死（WON）は膵仮性嚢胞と異なり、通常約4週間で被膜が形成される。安定例では介入時期も考慮する。",
+      "title": "膵嚢胞の特徴",
+      "reference_pages": [
+        637,
+        638
+      ]
+    },
+    {
+      "id": 906372,
+      "source_id": "09-637-02",
+      "chapter": 9,
+      "pages": [
+        637,
+        638
+      ],
+      "target_page": 637,
+      "topic": "膵嚢胞の画像診断",
+      "category": "膵嚢胞性腫瘍",
+      "medical_update": "膵嚢胞の中には膵管内乳頭粘液性腫瘍（IPMN）がある。2024年の京都ガイドラインでは悪性化を疑う所見の評価に超音波内視鏡や、必要に応じて実施した穿刺吸引細胞診の結果も取り入れている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "国際エビデンスに基づくIPMN京都ガイドライン2024",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38182527/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "膵炎後の嚢胞と腫瘍性嚢胞を区別する。穿刺を全例に行う意味ではない。",
+      "question_id": "09-637-02",
+      "comment": "膵嚢胞の中には膵管内乳頭粘液性腫瘍（IPMN）がある。2024年の京都ガイドラインでは悪性化を疑う所見の評価に超音波内視鏡や、必要に応じて実施した穿刺吸引細胞診の結果も取り入れている。",
+      "title": "膵嚢胞の画像診断",
+      "reference_pages": [
+        637,
+        638
+      ]
+    },
+    {
+      "id": 906374,
+      "source_id": "09-637-04",
+      "chapter": 9,
+      "pages": [
+        637,
+        638
+      ],
+      "target_page": 638,
+      "topic": "ダンピング症候群の症状と食事対策",
+      "category": "食後低血糖の治療",
+      "medical_update": "晩発性ダンピング症候群の食後低血糖には、少量分割食や吸収の速い糖質を控える食事療法が基本となる。2020年国際合意では、食事療法で不十分な場合に糖質の消化を遅らせるアカルボースも選択肢となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ダンピング症候群の診断・管理に関する国際コンセンサス2020",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC7351708/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "国際合意。日本での当該適応・保険適用は未確認。",
+      "question_id": "09-637-04",
+      "comment": "晩発性ダンピング症候群の食後低血糖には、少量分割食や吸収の速い糖質を控える食事療法が基本となる。2020年国際合意では、食事療法で不十分な場合に糖質の消化を遅らせるアカルボースも選択肢となる。",
+      "title": "ダンピング症候群の症状と食事対策",
+      "reference_pages": [
+        637,
+        638
+      ]
+    },
+    {
+      "id": 906395,
+      "source_id": "09-639-05",
+      "chapter": 9,
+      "pages": [
+        639,
+        640
+      ],
+      "target_page": 640,
+      "topic": "蛋白尿の病態",
+      "category": "蛋白尿の定量",
+      "medical_update": "CKDの評価では尿試験紙だけでなく、尿中アルブミン量を尿中クレアチニン量で補正したACRが国際的に重視される。随時尿でも測定できるが、異常値は早朝尿などで再確認する。尿細管性蛋白尿には注意が必要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO CKDガイドライン2024 解説（2025）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+          "access_scope": "公開資料の取得該当箇所"
+        },
+        {
+          "name": "KDIGO CKDガイドライン2024",
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf#page=39",
+          "access_scope": "検索取得の定量確認・早朝尿に関する実践ポイント"
+        }
+      ],
+      "editorial_note": "国内の蛋白尿評価・アルブミン測定の保険適用は別途確認。",
+      "question_id": "09-639-05",
+      "comment": "CKDの評価では尿試験紙だけでなく、尿中アルブミン量を尿中クレアチニン量で補正したACRが国際的に重視される。随時尿でも測定できるが、異常値は早朝尿などで再確認する。尿細管性蛋白尿には注意が必要である。",
+      "title": "蛋白尿の病態",
+      "reference_pages": [
+        639,
+        640
+      ]
+    },
+    {
+      "id": 906415,
+      "source_id": "09-641-05",
+      "chapter": 9,
+      "pages": [
+        641,
+        642
+      ],
+      "target_page": 642,
+      "topic": "糸球体濾過量の評価",
+      "category": "腎機能の推定",
+      "medical_update": "血清クレアチニンは筋肉量の影響を受けるため、筋肉量が少ない患者ではeGFRが過大評価され得る。KDIGO 2024ではシスタチンCも利用できる場合、両者を組み合わせた推算GFRによる評価を推奨する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO CKDガイドライン2024 解説（2025）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+          "access_scope": "公開資料の取得該当箇所"
+        },
+        {
+          "name": "KDIGO CKDガイドライン2024 推奨概要",
+          "url": "https://www.guidelinecentral.com/guideline/25092/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "原本p.640参照。国内推算式の個別運用とは区別。",
+      "question_id": "09-641-05",
+      "comment": "血清クレアチニンは筋肉量の影響を受けるため、筋肉量が少ない患者ではeGFRが過大評価され得る。KDIGO 2024ではシスタチンCも利用できる場合、両者を組み合わせた推算GFRによる評価を推奨する。",
+      "title": "糸球体濾過量の評価",
+      "reference_pages": [
+        641,
+        642
+      ]
+    },
+    {
+      "id": 906435,
+      "source_id": "09-643-05",
+      "chapter": 9,
+      "pages": [
+        643,
+        644
+      ],
+      "target_page": 644,
+      "topic": "グッドパスチャー症候群",
+      "category": "抗GBM抗体病",
+      "medical_update": "グッドパスチャー症候群の背景にある抗GBM抗体病では、血漿交換で病原性抗体を除去し、免疫抑制療法で抗体産生を抑える。急速に腎機能を失うことがあり、疑った段階から迅速な専門的対応が重要となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "McAdoo・Pusey, Anti-glomerular basement membrane disease—treatment standard（2025年オンライン、2026年誌面）",
+          "url": "https://academic.oup.com/ndt/article/41/1/42/8257581",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "新規治療ではなく現在の標準診療の補足。病期・肺出血・組織所見で適応を判断。",
+      "question_id": "09-643-05",
+      "comment": "グッドパスチャー症候群の背景にある抗GBM抗体病では、血漿交換で病原性抗体を除去し、免疫抑制療法で抗体産生を抑える。急速に腎機能を失うことがあり、疑った段階から迅速な専門的対応が重要となる。",
+      "title": "グッドパスチャー症候群",
+      "reference_pages": [
+        643,
+        644
+      ]
+    },
+    {
+      "id": 906452,
+      "source_id": "09-645-02",
+      "chapter": 9,
+      "pages": [
+        645,
+        646
+      ],
+      "target_page": 645,
+      "topic": "微小変化型ネフローゼ症候群の臨床像",
+      "category": "小児ネフローゼの診断",
+      "medical_update": "小児の一次性ネフローゼ症候群では、ステロイドへの反応性が治療方針を決める重要な情報となる。KDIGO 2025では腎生検や遺伝学的検査を行う時期を整理し、ステロイド感受性・抵抗性に応じた診療を示している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 小児ネフローゼ症候群ガイドライン2025 Executive summary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40254362/",
+          "access_scope": "抄録"
+        },
+        {
+          "name": "KDIGO 小児ネフローゼ症候群2025 公開ページ",
+          "url": "https://kdigo.org/guidelines/nephrotic-syndrome-in-children/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "小児の臨床診断と組織学的微小変化型を同一視しない。",
+      "question_id": "09-645-02",
+      "comment": "小児の一次性ネフローゼ症候群では、ステロイドへの反応性が治療方針を決める重要な情報となる。KDIGO 2025では腎生検や遺伝学的検査を行う時期を整理し、ステロイド感受性・抵抗性に応じた診療を示している。",
+      "title": "微小変化型ネフローゼ症候群の臨床像",
+      "reference_pages": [
+        645,
+        646
+      ]
+    },
+    {
+      "id": 906454,
+      "source_id": "09-645-04",
+      "chapter": 9,
+      "pages": [
+        645,
+        646
+      ],
+      "target_page": 646,
+      "topic": "微小変化型ネフローゼ症候群の病理と治療",
+      "category": "再発予防",
+      "medical_update": "小児の頻回再発型でステロイドの重い副作用がある場合や、ステロイド依存性ネフローゼ症候群では、KDIGO 2025はステロイド節約薬を推奨する。リツキシマブやカルシニューリン阻害薬などが選択肢となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 小児ネフローゼ症候群ガイドライン2025",
+          "url": "https://kdigo.org/wp-content/uploads/2025/04/KDIGO-2025-Guideline-for-Nephrotic-Syndrome-in-Children.pdf#page=19",
+          "access_scope": "検索取得の推奨・実践ポイント"
+        },
+        {
+          "name": "KDIGO 小児ネフローゼ症候群ガイドライン2025 Executive summary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40254362/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "小児の指針。成人微小変化型の治療や国内各薬剤の適応とは区別する。",
+      "question_id": "09-645-04",
+      "comment": "小児の頻回再発型でステロイドの重い副作用がある場合や、ステロイド依存性ネフローゼ症候群では、KDIGO 2025はステロイド節約薬を推奨する。リツキシマブやカルシニューリン阻害薬などが選択肢となる。",
+      "title": "微小変化型ネフローゼ症候群の病理と治療",
+      "reference_pages": [
+        645,
+        646
+      ]
+    },
+    {
+      "id": 906455,
+      "source_id": "09-645-05",
+      "chapter": 9,
+      "pages": [
+        645,
+        646
+      ],
+      "target_page": 646,
+      "topic": "巣状糸球体硬化症",
+      "category": "FSGSの病型別治療",
+      "medical_update": "巣状分節性糸球体硬化症（FSGS）は病理組織所見を表す名称であり、原因は一つではない。KDIGO 2021では成人の一次性と二次性などを区別し、二次性FSGSには免疫抑制薬を用いず原因への対処を重視する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 糸球体疾患ガイドライン2021 FSGS",
+          "url": "https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf#page=170",
+          "access_scope": "検索取得の実践ポイント6.2.1.1"
+        }
+      ],
+      "editorial_note": "成人対象。遺伝性も含め原因を評価する。",
+      "question_id": "09-645-05",
+      "comment": "巣状分節性糸球体硬化症（FSGS）は病理組織所見を表す名称であり、原因は一つではない。KDIGO 2021では成人の一次性と二次性などを区別し、二次性FSGSには免疫抑制薬を用いず原因への対処を重視する。",
+      "title": "巣状糸球体硬化症",
+      "reference_pages": [
+        645,
+        646
+      ]
+    },
+    {
+      "id": 906471,
+      "source_id": "09-647-01",
+      "chapter": 9,
+      "pages": [
+        647,
+        648
+      ],
+      "target_page": 647,
+      "topic": "膜性腎症の特徴",
+      "category": "自己抗体による診断",
+      "medical_update": "膜性腎症では足細胞のPLA2Rに対する自己抗体が診断に役立つ。KDIGO 2021ではネフローゼ症候群を呈し抗PLA2R抗体が陽性の患者で、膜性腎症の診断確定のための腎生検は必須ではないとしている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 糸球体疾患ガイドライン2021 膜性腎症",
+          "url": "https://kdigo.org/wp-content/uploads/2021/10/KDIGO-2021-Guideline-for-the-Management-of-Glomerular-Diseases.pdf#page=133",
+          "access_scope": "検索取得の実践ポイント3.1.1"
+        },
+        {
+          "name": "Contemporary review of primary membranous nephropathy（2026）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13327930/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "腎生検の予後・併存病変評価の意義は残る。二次性原因の検索は必要。",
+      "question_id": "09-647-01",
+      "comment": "膜性腎症では足細胞のPLA2Rに対する自己抗体が診断に役立つ。KDIGO 2021ではネフローゼ症候群を呈し抗PLA2R抗体が陽性の患者で、膜性腎症の診断確定のための腎生検は必須ではないとしている。",
+      "title": "膜性腎症の特徴",
+      "reference_pages": [
+        647,
+        648
+      ]
+    },
+    {
+      "id": 906472,
+      "source_id": "09-647-02",
+      "chapter": 9,
+      "pages": [
+        647,
+        648
+      ],
+      "target_page": 647,
+      "topic": "膜性腎症の臨床経過",
+      "category": "リスク別治療",
+      "medical_update": "膜性腎症では蛋白尿、腎機能などから進行リスクを評価し、支持療法や免疫抑制療法を選ぶ。KDIGO 2021では進行リスクがある患者に抗CD20抗体リツキシマブなどを用いる選択肢が示されている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 糸球体疾患ガイドライン2021 Executive summary",
+          "url": "https://kdigo.org/wp-content/uploads/2017/02/KDIGO-2021-GD-Guideline-Executive-Summary.pdf#page=8",
+          "access_scope": "検索取得の膜性腎症管理部分"
+        },
+        {
+          "name": "Contemporary review of primary membranous nephropathy（2026）",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13327930/",
+          "access_scope": "公開資料の取得該当箇所"
+        }
+      ],
+      "editorial_note": "国際指針。国内適応・保険適用は未確認。",
+      "question_id": "09-647-02",
+      "comment": "膜性腎症では蛋白尿、腎機能などから進行リスクを評価し、支持療法や免疫抑制療法を選ぶ。KDIGO 2021では進行リスクがある患者に抗CD20抗体リツキシマブなどを用いる選択肢が示されている。",
+      "title": "膜性腎症の臨床経過",
+      "reference_pages": [
+        647,
+        648
+      ]
+    },
+    {
+      "id": 906474,
+      "source_id": "09-647-04",
+      "chapter": 9,
+      "pages": [
+        647,
+        648
+      ],
+      "target_page": 648,
+      "topic": "IgA腎症の臨床像",
+      "category": "IgA腎症の治療目標",
+      "medical_update": "KDIGO 2025ではIgA腎症の蛋白尿を1日0.5g未満、可能なら0.3g未満に抑え、腎機能を維持することを目標とする。IgAに関連する免疫障害への治療と、残存ネフロンを守る治療の両方を重視する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO IgA腎症・IgA血管炎ガイドライン2025 Executive summary",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40975525/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "国際指針の目標。国内個別治療の適応とは区別。",
+      "question_id": "09-647-04",
+      "comment": "KDIGO 2025ではIgA腎症の蛋白尿を1日0.5g未満、可能なら0.3g未満に抑え、腎機能を維持することを目標とする。IgAに関連する免疫障害への治療と、残存ネフロンを守る治療の両方を重視する。",
+      "title": "IgA腎症の臨床像",
+      "reference_pages": [
+        647,
+        648
+      ]
+    },
+    {
+      "id": 906475,
+      "source_id": "09-647-05",
+      "chapter": 9,
+      "pages": [
+        647,
+        648
+      ],
+      "target_page": 648,
+      "topic": "IgA腎症の検査",
+      "category": "新規治療薬",
+      "medical_update": "2026年9月16日、日本で補体B因子阻害薬イプタコパンにIgA腎症の適応が追加された。補体第二経路を抑えることで腎障害の進行を抑制する治療であり、髄膜炎菌などによる重篤な感染症への対策が重要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "PMDA 市販直後調査に関する情報",
+          "url": "https://www.pmda.go.jp/review-services/drug-reviews/review-information/p-drugs/0006.html",
+          "access_scope": "公開資料の取得該当箇所"
+        },
+        {
+          "name": "PMDA ファビハルタ 医療用医薬品情報",
+          "url": "https://www.pmda.go.jp/PmdaSearch/rdDetail/iyaku/3999064M1020_1?user=1",
+          "access_scope": "公開資料の取得該当箇所"
+        },
+        {
+          "name": "ノバルティス 2026年9月16日 IgA腎症追加承認発表",
+          "url": "https://www.novartis.com/jp-ja/news/media-releases/prkk20260916",
+          "access_scope": "公開資料の取得該当箇所"
+        },
+        {
+          "name": "PMDA 適正使用ガイド C3腎症・IgA腎症",
+          "url": "https://www.pmda.go.jp/RMP/www/300242/b2826be4-7f0a-4763-ba9c-951dbc678464/300242_3999064M1020_04_002RMPm.pdf#page=1",
+          "access_scope": "検索取得の警告欄"
+        }
+      ],
+      "editorial_note": "国内追加承認日を確認。全患者に適用する意味ではない。ワクチン接種等は添付文書を確認。",
+      "question_id": "09-647-05",
+      "comment": "2026年9月16日、日本で補体B因子阻害薬イプタコパンにIgA腎症の適応が追加された。補体第二経路を抑えることで腎障害の進行を抑制する治療であり、髄膜炎菌などによる重篤な感染症への対策が重要である。",
+      "title": "IgA腎症の検査",
+      "reference_pages": [
+        647,
+        648
+      ]
+    },
+    {
+      "id": 906492,
+      "source_id": "09-649-02",
+      "chapter": 9,
+      "pages": [
+        649,
+        650
+      ],
+      "target_page": 649,
+      "topic": "膜性増殖性糸球体腎炎の形態分類",
+      "category": "疾患分類",
+      "medical_update": "膜性増殖性糸球体腎炎（MPGN）は単一の疾患名ではなく組織障害のパターンとして捉える。従来のI～III型分類に代わり、免疫グロブリンや補体の沈着所見を基に原因を検索し、C3腎症などを鑑別する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "C3 Glomerulopathy: recent advances and an update on management (2026)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13263063/",
+          "access_scope": "公開本文・分類の該当箇所"
+        }
+      ],
+      "editorial_note": "病理分類の更新。従来の形態分類の学習と区別する。",
+      "question_id": "09-649-02",
+      "comment": "膜性増殖性糸球体腎炎（MPGN）は単一の疾患名ではなく組織障害のパターンとして捉える。従来のI～III型分類に代わり、免疫グロブリンや補体の沈着所見を基に原因を検索し、C3腎症などを鑑別する。",
+      "title": "膜性増殖性糸球体腎炎の形態分類",
+      "reference_pages": [
+        649,
+        650
+      ]
+    },
+    {
+      "id": 906493,
+      "source_id": "09-649-03",
+      "chapter": 9,
+      "pages": [
+        649,
+        650
+      ],
+      "target_page": 650,
+      "topic": "急速進行性腎炎の病態",
+      "category": "早期診療",
+      "medical_update": "急速進行性腎炎で小血管炎に合う臨床所見とMPO-ANCAまたはPR3-ANCA陽性を認め、腎機能が急速に悪化する場合は、腎生検の結果を待つために免疫抑制治療の開始を遅らせないことが重要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO ANCA関連血管炎診療ガイドライン2024 要約",
+          "url": "https://www.guidelinecentral.com/guideline/3495827/",
+          "access_scope": "推奨・practice pointの公開要約"
+        }
+      ],
+      "editorial_note": "KDIGO 2024 practice point。感染症などの鑑別と専門医の判断が前提。",
+      "question_id": "09-649-03",
+      "comment": "急速進行性腎炎で小血管炎に合う臨床所見とMPO-ANCAまたはPR3-ANCA陽性を認め、腎機能が急速に悪化する場合は、腎生検の結果を待つために免疫抑制治療の開始を遅らせないことが重要である。",
+      "title": "急速進行性腎炎の病態",
+      "reference_pages": [
+        649,
+        650
+      ]
+    },
+    {
+      "id": 906531,
+      "source_id": "09-653-01",
+      "chapter": 9,
+      "pages": [
+        653,
+        654
+      ],
+      "target_page": 653,
+      "topic": "溶血性尿毒症症候群の臨床像",
+      "category": "原因別治療",
+      "medical_update": "溶血性尿毒症症候群（HUS）には志賀毒素産生大腸菌によるものと補体制御異常による非典型HUSなどがある。後者では補体C5を阻害するエクリズマブやラブリズマブが治療選択肢となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本腎臓学会 2024年度専門医セルフトレーニング解説（aHUS診療ガイド2023を引用）",
+          "url": "https://cdn.jsn.or.jp/medic/specialistsystem/answer-unitupdate-2024.php",
+          "access_scope": "公開解説の該当箇所"
+        },
+        {
+          "name": "日本血栓止血学会誌 2026 非典型溶血性尿毒症症候群―腎障害、および今後の抗補体薬について―",
+          "url": "https://www.jstage.jst.go.jp/article/jjsth/37/3/37_2026_JJTH_37_3_328-333/_html/-char/ja",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "抗C5抗体は全HUSに一律に用いる薬剤ではない。髄膜炎菌感染対策も必要。",
+      "question_id": "09-653-01",
+      "comment": "溶血性尿毒症症候群（HUS）には志賀毒素産生大腸菌によるものと補体制御異常による非典型HUSなどがある。後者では補体C5を阻害するエクリズマブやラブリズマブが治療選択肢となる。",
+      "title": "溶血性尿毒症症候群の臨床像",
+      "reference_pages": [
+        653,
+        654
+      ]
+    },
+    {
+      "id": 906532,
+      "source_id": "09-653-02",
+      "chapter": 9,
+      "pages": [
+        653,
+        654
+      ],
+      "target_page": 653,
+      "topic": "糖尿病性腎症の経過と治療",
+      "category": "疾患名称・腎保護",
+      "medical_update": "日本ではDKDの訳語を糖尿病関連腎臓病とする。糖尿病性腎症の典型的経過だけでなく、多様な腎障害を評価する。2型糖尿病とCKDを合併する適格例ではSGLT2阻害薬が腎保護のために用いられる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "日本糖尿病学会・日本腎臓学会 DKDの訳語について（2023）",
+          "url": "https://www.jds.or.jp/modules/important/index.php?content_id=327",
+          "access_scope": "公式告知"
+        },
+        {
+          "name": "KDIGO CKD診療ガイドライン2024 要約",
+          "url": "https://www.guidelinecentral.com/guideline/25092/",
+          "access_scope": "公開推奨の該当箇所"
+        },
+        {
+          "name": "KDIGO 2024 CKD guideline: a primer (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+          "access_scope": "公開論文の概要・分類記載"
+        }
+      ],
+      "editorial_note": "2016年以降の名称と治療の変化。適応・腎機能等の条件あり。",
+      "question_id": "09-653-02",
+      "comment": "日本ではDKDの訳語を糖尿病関連腎臓病とする。糖尿病性腎症の典型的経過だけでなく、多様な腎障害を評価する。2型糖尿病とCKDを合併する適格例ではSGLT2阻害薬が腎保護のために用いられる。",
+      "title": "糖尿病性腎症の経過と治療",
+      "reference_pages": [
+        653,
+        654
+      ]
+    },
+    {
+      "id": 906533,
+      "source_id": "09-653-03",
+      "chapter": 9,
+      "pages": [
+        653,
+        654
+      ],
+      "target_page": 653,
+      "topic": "糖尿病性腎症の病理",
+      "category": "腎保護薬",
+      "medical_update": "2型糖尿病に伴うCKDでは、ACE阻害薬またはARBを使用してもアルブミン尿が残る適格例に、非ステロイド型ミネラルコルチコイド受容体拮抗薬フィネレノンが選択肢となる。高カリウム血症に注意する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO CKD診療ガイドライン2024 要約",
+          "url": "https://www.guidelinecentral.com/guideline/25092/",
+          "access_scope": "公開推奨の該当箇所"
+        }
+      ],
+      "editorial_note": "病理問題への関連治療の補足。国際指針では腎機能・血清Kなどの条件を確認する。",
+      "question_id": "09-653-03",
+      "comment": "2型糖尿病に伴うCKDでは、ACE阻害薬またはARBを使用してもアルブミン尿が残る適格例に、非ステロイド型ミネラルコルチコイド受容体拮抗薬フィネレノンが選択肢となる。高カリウム血症に注意する。",
+      "title": "糖尿病性腎症の病理",
+      "reference_pages": [
+        653,
+        654
+      ]
+    },
+    {
+      "id": 906534,
+      "source_id": "09-653-04",
+      "chapter": 9,
+      "pages": [
+        653,
+        654
+      ],
+      "target_page": 654,
+      "topic": "IgA血管炎（旧称：シェーンライン・ヘノッホ紫斑病）の腎障害",
+      "category": "腎炎の予防",
+      "medical_update": "IgA血管炎では皮膚の紫斑が改善しても尿検査や腎機能の経過観察が重要である。KDIGO 2025は、腎外病変だけの患者に腎炎発症予防を目的とした全身性ステロイド投与を行わないよう推奨している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO IgA腎症・IgA血管炎診療ガイドライン2025 要約",
+          "url": "https://www.guidelinecentral.com/guideline/4906423/",
+          "access_scope": "推奨1.9.1.1"
+        }
+      ],
+      "editorial_note": "腎炎の治療や重症の腎外病変へのステロイド使用とは区別。",
+      "question_id": "09-653-04",
+      "comment": "IgA血管炎では皮膚の紫斑が改善しても尿検査や腎機能の経過観察が重要である。KDIGO 2025は、腎外病変だけの患者に腎炎発症予防を目的とした全身性ステロイド投与を行わないよう推奨している。",
+      "title": "IgA血管炎（旧称：シェーンライン・ヘノッホ紫斑病）の腎障害",
+      "reference_pages": [
+        653,
+        654
+      ]
+    },
+    {
+      "id": 906551,
+      "source_id": "09-655-01",
+      "chapter": 9,
+      "pages": [
+        655,
+        656
+      ],
+      "target_page": 655,
+      "topic": "多発血管炎性肉芽腫症の検査",
+      "category": "免疫抑制治療",
+      "medical_update": "多発血管炎性肉芽腫症などのANCA関連血管炎では、ステロイドとリツキシマブまたはシクロホスファミドを組み合わせて寛解導入を行う。KDIGO 2024ではステロイド曝露を減らす方針も重視する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO ANCA関連血管炎診療ガイドライン2024 要約",
+          "url": "https://www.guidelinecentral.com/guideline/3495827/",
+          "access_scope": "推奨・practice pointの公開要約"
+        },
+        {
+          "name": "KDIGO ANCA関連血管炎公式ページ・論文撤回に関する注意喚起",
+          "url": "https://kdigo.org/guidelines/antineutrophilic-cytoplasmic-antibody-anca-associated-vasculitis-aav/",
+          "access_scope": "公式ページの注意書きと概要"
+        }
+      ],
+      "editorial_note": "アバコパンはADVOCATE試験論文撤回に関するKDIGO注意喚起があるため、確立した推奨として採用しない。",
+      "question_id": "09-655-01",
+      "comment": "多発血管炎性肉芽腫症などのANCA関連血管炎では、ステロイドとリツキシマブまたはシクロホスファミドを組み合わせて寛解導入を行う。KDIGO 2024ではステロイド曝露を減らす方針も重視する。",
+      "title": "多発血管炎性肉芽腫症の検査",
+      "reference_pages": [
+        655,
+        656
+      ]
+    },
+    {
+      "id": 906552,
+      "source_id": "09-655-02",
+      "chapter": 9,
+      "pages": [
+        655,
+        656
+      ],
+      "target_page": 655,
+      "topic": "血栓性血小板減少性紫斑病の臨床像",
+      "category": "診断・分子標的治療",
+      "medical_update": "TTPは古典的五徴がそろわなくても疑い、ADAMTS13活性10％未満が診断の重要な根拠となる。免疫性TTPでは血漿交換などに加え、血小板の凝集を抑えるカプラシズマブが治療選択肢となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Diagnostic and treatment guidelines for TTP in Japan 2023",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10615956/",
+          "access_scope": "公開論文・診断基準"
+        },
+        {
+          "name": "ISTH 2025 focused update of TTP guidelines",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40533296/",
+          "access_scope": "抄録"
+        }
+      ],
+      "editorial_note": "2025年ISTH改訂でも免疫性TTPの推奨は維持。薬剤はVWFへの結合を介して血小板との相互作用を抑制。",
+      "question_id": "09-655-02",
+      "comment": "TTPは古典的五徴がそろわなくても疑い、ADAMTS13活性10％未満が診断の重要な根拠となる。免疫性TTPでは血漿交換などに加え、血小板の凝集を抑えるカプラシズマブが治療選択肢となる。",
+      "title": "血栓性血小板減少性紫斑病の臨床像",
+      "reference_pages": [
+        655,
+        656
+      ]
+    },
+    {
+      "id": 906553,
+      "source_id": "09-655-03",
+      "chapter": 9,
+      "pages": [
+        655,
+        656
+      ],
+      "target_page": 655,
+      "topic": "ループス腎炎の病態",
+      "category": "新規薬物療法",
+      "medical_update": "活動性の増殖性ループス腎炎では、従来の免疫抑制療法に加えて、B細胞の生存に関わる因子を標的とするベリムマブや、カルシニューリン阻害薬ボクロスポリンを組み合わせる治療も選択肢となった。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO ループス腎炎診療ガイドライン2024",
+          "url": "https://kdigo.org/guidelines/lupus%20nephritis/",
+          "access_scope": "公式概要"
+        },
+        {
+          "name": "KDIGO ループス腎炎診療ガイドライン2024 要約",
+          "url": "https://www.guidelinecentral.com/guideline/3368876/",
+          "access_scope": "公開要約"
+        }
+      ],
+      "editorial_note": "KDIGO 2024。病理型、腎機能、再燃リスク等により選択。国内承認条件は未確認。",
+      "question_id": "09-655-03",
+      "comment": "活動性の増殖性ループス腎炎では、従来の免疫抑制療法に加えて、B細胞の生存に関わる因子を標的とするベリムマブや、カルシニューリン阻害薬ボクロスポリンを組み合わせる治療も選択肢となった。",
+      "title": "ループス腎炎の病態",
+      "reference_pages": [
+        655,
+        656
+      ]
+    },
+    {
+      "id": 906555,
+      "source_id": "09-655-05",
+      "chapter": 9,
+      "pages": [
+        655,
+        656
+      ],
+      "target_page": 656,
+      "topic": "アミロイド腎",
+      "category": "原因蛋白の同定",
+      "medical_update": "アミロイド腎では沈着を確認するだけでなく、沈着蛋白の種類を同定することが治療選択につながる。AL型、AA型などの鑑別が重要で、2024年の総説では多様な原因蛋白と質量分析などの分類技術が扱われている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Leung & Nasr, 2024 Update on Classification, Etiology, and Typing of Renal Amyloidosis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/38514011/",
+          "access_scope": "抄録・キーワード"
+        }
+      ],
+      "editorial_note": "抄録とキーワードに基づく。検査の国内利用条件は未確認。",
+      "question_id": "09-655-05",
+      "comment": "アミロイド腎では沈着を確認するだけでなく、沈着蛋白の種類を同定することが治療選択につながる。AL型、AA型などの鑑別が重要で、2024年の総説では多様な原因蛋白と質量分析などの分類技術が扱われている。",
+      "title": "アミロイド腎",
+      "reference_pages": [
+        655,
+        656
+      ]
+    },
+    {
+      "id": 906572,
+      "source_id": "09-657-02",
+      "chapter": 9,
+      "pages": [
+        657,
+        658
+      ],
+      "target_page": 657,
+      "topic": "複雑性腎盂腎炎",
+      "category": "疾患分類",
+      "medical_update": "欧州泌尿器科学会の尿路感染症指針では、従来の単純性・複雑性という分類に代わり、局所性と全身性の感染を区別する。尿路結石や尿路閉塞などは治療成績に影響するリスク因子として評価する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 尿路感染症診療ガイドライン（2026年版）",
+          "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+          "access_scope": "公開分類・診療の該当箇所"
+        },
+        {
+          "name": "IDSA 複雑性尿路感染症ガイドライン2025",
+          "url": "https://www.idsociety.org/practice-guideline/complicated-urinary-tract-infections",
+          "access_scope": "公開分類の説明"
+        }
+      ],
+      "editorial_note": "欧州と米国は分類用語が異なる。国内分類を一律に変更する趣旨ではない。",
+      "question_id": "09-657-02",
+      "comment": "欧州泌尿器科学会の尿路感染症指針では、従来の単純性・複雑性という分類に代わり、局所性と全身性の感染を区別する。尿路結石や尿路閉塞などは治療成績に影響するリスク因子として評価する。",
+      "title": "複雑性腎盂腎炎",
+      "reference_pages": [
+        657,
+        658
+      ]
+    },
+    {
+      "id": 906575,
+      "source_id": "09-657-05",
+      "chapter": 9,
+      "pages": [
+        657,
+        658
+      ],
+      "target_page": 658,
+      "topic": "水腎症の原因と対応",
+      "category": "感染性尿路閉塞",
+      "medical_update": "尿路結石による水腎症に感染を合併した場合は、抗菌薬だけでは感染源の制御が不十分となり得る。欧州泌尿器科学会の指針では、尿管ステントや経皮的腎瘻による緊急の尿路減圧が重要とされる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 尿路結石症診療ガイドライン",
+          "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+          "access_scope": "公開本文・感染性閉塞の該当箇所"
+        }
+      ],
+      "editorial_note": "感染を伴う閉塞の緊急性を補足。",
+      "question_id": "09-657-05",
+      "comment": "尿路結石による水腎症に感染を合併した場合は、抗菌薬だけでは感染源の制御が不十分となり得る。欧州泌尿器科学会の指針では、尿管ステントや経皮的腎瘻による緊急の尿路減圧が重要とされる。",
+      "title": "水腎症の原因と対応",
+      "reference_pages": [
+        657,
+        658
+      ]
+    },
+    {
+      "id": 906592,
+      "source_id": "09-659-02",
+      "chapter": 9,
+      "pages": [
+        659,
+        660
+      ],
+      "target_page": 659,
+      "topic": "膀胱尿管逆流現象の診断と合併症",
+      "category": "リスク別管理",
+      "medical_update": "小児の膀胱尿管逆流では逆流の程度だけでなく、発熱性尿路感染の反復や膀胱・腸管機能障害も評価する。欧州の指針では感染リスクに応じて予防的抗菌薬や外科治療を選び、全例に同一の治療を行わない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 小児泌尿器科学ガイドライン 膀胱尿管逆流",
+          "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/vesicoureteric-reflux",
+          "access_scope": "公開本文・リスク別治療の該当箇所"
+        }
+      ],
+      "editorial_note": "小児の先天性逆流を対象。",
+      "question_id": "09-659-02",
+      "comment": "小児の膀胱尿管逆流では逆流の程度だけでなく、発熱性尿路感染の反復や膀胱・腸管機能障害も評価する。欧州の指針では感染リスクに応じて予防的抗菌薬や外科治療を選び、全例に同一の治療を行わない。",
+      "title": "膀胱尿管逆流現象の診断と合併症",
+      "reference_pages": [
+        659,
+        660
+      ]
+    },
+    {
+      "id": 906611,
+      "source_id": "09-661-01",
+      "chapter": 9,
+      "pages": [
+        661,
+        662
+      ],
+      "target_page": 661,
+      "topic": "急性腎不全の経過",
+      "category": "長期経過観察",
+      "medical_update": "急性腎障害（AKI）は尿量やクレアチニンが改善しても慢性腎臓病に移行することがある。KDIGOはAKI発症から3か月後に腎機能の回復やCKDの新規発症・増悪を評価するよう勧めている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO AKI診療ガイドライン2012 推奨要約",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089654/",
+          "access_scope": "公開推奨要約"
+        },
+        {
+          "name": "KDIGO AKI/AKDガイドライン改訂状況",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "access_scope": "公式ページ・公開草案と改訂概要"
+        }
+      ],
+      "editorial_note": "2012年からの推奨を補足。改訂草案でも長期予後を重視する。",
+      "question_id": "09-661-01",
+      "comment": "急性腎障害（AKI）は尿量やクレアチニンが改善しても慢性腎臓病に移行することがある。KDIGOはAKI発症から3か月後に腎機能の回復やCKDの新規発症・増悪を評価するよう勧めている。",
+      "title": "急性腎不全の経過",
+      "reference_pages": [
+        661,
+        662
+      ]
+    },
+    {
+      "id": 906612,
+      "source_id": "09-661-02",
+      "chapter": 9,
+      "pages": [
+        661,
+        662
+      ],
+      "target_page": 661,
+      "topic": "急性腎不全の血液検査",
+      "category": "AKI診断基準",
+      "medical_update": "急性腎障害（AKI）は、血清Crが48時間以内に0.3mg/dL以上上昇、7日以内に基準値の1.5倍以上に上昇、または尿量0.5mL/kg/時未満が6時間以上続く場合に診断する（KDIGO 2012）。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO AKI診療ガイドライン2012 推奨要約",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC4089654/",
+          "access_scope": "公開推奨要約"
+        },
+        {
+          "name": "KDIGO AKI/AKDガイドライン改訂状況",
+          "url": "https://kdigo.org/guidelines/acute-kidney-injury/",
+          "access_scope": "公式ページ・公開草案と改訂概要"
+        }
+      ],
+      "editorial_note": "2026年に改訂草案公開。正式版の公表は今回確認できず、新基準案は確定基準として採用しない。",
+      "question_id": "09-661-02",
+      "comment": "急性腎障害（AKI）は、血清Crが48時間以内に0.3mg/dL以上上昇、7日以内に基準値の1.5倍以上に上昇、または尿量0.5mL/kg/時未満が6時間以上続く場合に診断する（KDIGO 2012）。",
+      "title": "急性腎不全の血液検査",
+      "reference_pages": [
+        661,
+        662
+      ]
+    },
+    {
+      "id": 906613,
+      "source_id": "09-661-03",
+      "chapter": 9,
+      "pages": [
+        661,
+        662
+      ],
+      "target_page": 661,
+      "topic": "腎前性急性腎不全の尿所見",
+      "category": "検査の限界",
+      "medical_update": "ナトリウム排泄分画（FENa）は腎前性と腎性の急性腎障害の鑑別に役立つが、利尿薬使用中やCKD合併例では判別精度が低下する。単独で原因を確定せず、循環動態や尿沈渣なども評価する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Abdelhafez et al. Diagnostic Performance of Fractional Excretion of Sodium for the Differential Diagnosis of AKI (2022)",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/35545442/",
+          "access_scope": "メタ解析抄録"
+        }
+      ],
+      "editorial_note": "2022年系統的レビュー。乏尿などの臨床状況も重要。",
+      "question_id": "09-661-03",
+      "comment": "ナトリウム排泄分画（FENa）は腎前性と腎性の急性腎障害の鑑別に役立つが、利尿薬使用中やCKD合併例では判別精度が低下する。単独で原因を確定せず、循環動態や尿沈渣なども評価する。",
+      "title": "腎前性急性腎不全の尿所見",
+      "reference_pages": [
+        661,
+        662
+      ]
+    },
+    {
+      "id": 906631,
+      "source_id": "09-663-01",
+      "chapter": 9,
+      "pages": [
+        663,
+        664
+      ],
+      "target_page": 663,
+      "topic": "慢性腎不全の病態",
+      "category": "CKD分類",
+      "medical_update": "慢性腎臓病（CKD）は健康に影響する腎構造・機能の異常が3か月以上続く状態である。KDIGO 2024では原因（C）、GFR区分（G）、アルブミン尿区分（A）を組み合わせ、腎不全や心血管疾患のリスクを評価する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 2024 CKD guideline: a primer (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+          "access_scope": "公開論文の概要・分類記載"
+        }
+      ],
+      "editorial_note": "CKD概念は2016年以前から存在。国内の蛋白尿区分の運用と区別する。",
+      "question_id": "09-663-01",
+      "comment": "慢性腎臓病（CKD）は健康に影響する腎構造・機能の異常が3か月以上続く状態である。KDIGO 2024では原因（C）、GFR区分（G）、アルブミン尿区分（A）を組み合わせ、腎不全や心血管疾患のリスクを評価する。",
+      "title": "慢性腎不全の病態",
+      "reference_pages": [
+        663,
+        664
+      ]
+    },
+    {
+      "id": 906632,
+      "source_id": "09-663-02",
+      "chapter": 9,
+      "pages": [
+        663,
+        664
+      ],
+      "target_page": 663,
+      "topic": "慢性腎不全の内分泌・代謝障害",
+      "category": "腎性貧血",
+      "medical_update": "腎性貧血には赤血球造血刺激因子製剤（ESA）のほか、低酸素応答を利用するHIF-PH阻害薬がある。KDIGO 2026では鉄欠乏などを評価・是正した上で、第一選択としてESAを優先することを提案している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO 腎性貧血診療ガイドライン2026 Synopsis",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/42735412/",
+          "access_scope": "公開抄録"
+        },
+        {
+          "name": "KDIGO 腎性貧血診療ガイドライン2026",
+          "url": "https://kdigo.org/guidelines/anemia-in-ckd/",
+          "access_scope": "公式概要"
+        }
+      ],
+      "editorial_note": "2026年正式版。国際推奨と国内承認条件は区別。",
+      "question_id": "09-663-02",
+      "comment": "腎性貧血には赤血球造血刺激因子製剤（ESA）のほか、低酸素応答を利用するHIF-PH阻害薬がある。KDIGO 2026では鉄欠乏などを評価・是正した上で、第一選択としてESAを優先することを提案している。",
+      "title": "慢性腎不全の内分泌・代謝障害",
+      "reference_pages": [
+        663,
+        664
+      ]
+    },
+    {
+      "id": 906633,
+      "source_id": "09-663-03",
+      "chapter": 9,
+      "pages": [
+        663,
+        664
+      ],
+      "target_page": 663,
+      "topic": "腎性骨異栄養症",
+      "category": "疾患概念・管理",
+      "medical_update": "腎性骨異栄養症は骨病変を指すが、CKD-MBDは骨に加えてミネラル代謝異常や血管石灰化を含む全身性の病態である。カルシウム、リン、副甲状腺ホルモンの推移を合わせて評価する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO CKD-MBDガイドライン2017改訂",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC6340919/",
+          "access_scope": "公開本文・推奨4.1.1"
+        },
+        {
+          "name": "日本透析医学会 CKD-MBD診療ガイドライン2025年改訂版（2026年誌面掲載）",
+          "url": "https://www.jstage.jst.go.jp/article/jsdt/59/4/59_127/_article/-char/ja",
+          "access_scope": "刊行情報・訂正情報のみ"
+        }
+      ],
+      "editorial_note": "国内2025年改訂版は刊行・訂正情報のみ確認。管理方針はKDIGO 2017の該当推奨に基づく。",
+      "question_id": "09-663-03",
+      "comment": "腎性骨異栄養症は骨病変を指すが、CKD-MBDは骨に加えてミネラル代謝異常や血管石灰化を含む全身性の病態である。カルシウム、リン、副甲状腺ホルモンの推移を合わせて評価する。",
+      "title": "腎性骨異栄養症",
+      "reference_pages": [
+        663,
+        664
+      ]
+    },
+    {
+      "id": 906635,
+      "source_id": "09-663-05",
+      "chapter": 9,
+      "pages": [
+        663,
+        664
+      ],
+      "target_page": 664,
+      "topic": "慢性腎不全の全身合併症",
+      "category": "心腎保護",
+      "medical_update": "SGLT2阻害薬は血糖降下薬として開発されたが、現在は糖尿病のないCKDにも一定の条件で用いられる。腎機能低下の進行を抑えるとともに、心血管リスクを考慮した治療に位置づけられている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO CKD診療ガイドライン2024 要約",
+          "url": "https://www.guidelinecentral.com/guideline/25092/",
+          "access_scope": "公開推奨の該当箇所"
+        },
+        {
+          "name": "KDIGO 2024 CKD guideline: a primer (2025)",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC12158546/",
+          "access_scope": "公開論文の概要・分類記載"
+        }
+      ],
+      "editorial_note": "KDIGO 2024。全CKD患者への一律投与を意味しない。",
+      "question_id": "09-663-05",
+      "comment": "SGLT2阻害薬は血糖降下薬として開発されたが、現在は糖尿病のないCKDにも一定の条件で用いられる。腎機能低下の進行を抑えるとともに、心血管リスクを考慮した治療に位置づけられている。",
+      "title": "慢性腎不全の全身合併症",
+      "reference_pages": [
+        663,
+        664
+      ]
+    },
+    {
+      "id": 906651,
+      "source_id": "09-665-01",
+      "chapter": 9,
+      "pages": [
+        665,
+        666
+      ],
+      "target_page": 665,
+      "topic": "慢性腎不全の検査と保存療法",
+      "category": "食事療法",
+      "medical_update": "CKDのカリウム制限は腎機能だけで一律に決めない。KDIGO 2024では高カリウム血症のリスクに応じ、加工食品に含まれる吸収されやすいカリウムや薬剤も考慮して食事指導を個別化する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "KDIGO CKD診療ガイドライン2024",
+          "url": "https://kdigo.org/wp-content/uploads/2024/03/KDIGO-2024-CKD-Guideline.pdf",
+          "access_scope": "該当箇所の公開テキスト（図32・食事療法）"
+        }
+      ],
+      "editorial_note": "KDIGO公開テキスト確認。PDF画像取得は失敗。",
+      "question_id": "09-665-01",
+      "comment": "CKDのカリウム制限は腎機能だけで一律に決めない。KDIGO 2024では高カリウム血症のリスクに応じ、加工食品に含まれる吸収されやすいカリウムや薬剤も考慮して食事指導を個別化する。",
+      "title": "慢性腎不全の検査と保存療法",
+      "reference_pages": [
+        665,
+        666
+      ]
+    },
+    {
+      "id": 906653,
+      "source_id": "09-665-03",
+      "chapter": 9,
+      "pages": [
+        665,
+        666
+      ],
+      "target_page": 665,
+      "topic": "腹膜透析",
+      "category": "合併症管理",
+      "medical_update": "腹膜透析中の排液混濁や腹痛は腹膜炎を疑う所見である。ISPD 2022では症状、排液中の白血球数・分画、培養結果の3項目のうち2項目以上を満たすことを診断基準としている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ISPD 腹膜炎予防・治療ガイドライン2022",
+          "url": "https://journals.sagepub.com/doi/full/10.1177/08968608221080586",
+          "access_scope": "診断基準の公開本文"
+        }
+      ],
+      "editorial_note": "排液細胞数には貯留時間などの条件があるため数値は省略。",
+      "question_id": "09-665-03",
+      "comment": "腹膜透析中の排液混濁や腹痛は腹膜炎を疑う所見である。ISPD 2022では症状、排液中の白血球数・分画、培養結果の3項目のうち2項目以上を満たすことを診断基準としている。",
+      "title": "腹膜透析",
+      "reference_pages": [
+        665,
+        666
+      ]
+    },
+    {
+      "id": 906655,
+      "source_id": "09-665-05",
+      "chapter": 9,
+      "pages": [
+        665,
+        666
+      ],
+      "target_page": 666,
+      "topic": "上部尿路結石の症状・検査",
+      "category": "診断技術",
+      "medical_update": "尿路結石の画像診断では単純CTが重要で、結石の大きさや位置、閉塞の程度を評価できる。欧州EAU指針では超音波検査後に単純CTで診断を確認し、放射線被曝を減らす低線量CTも活用する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 尿路結石診療ガイドライン（2026年更新）",
+          "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "海外指針における診断方針。妊娠・小児では別の配慮が必要。",
+      "question_id": "09-665-05",
+      "comment": "尿路結石の画像診断では単純CTが重要で、結石の大きさや位置、閉塞の程度を評価できる。欧州EAU指針では超音波検査後に単純CTで診断を確認し、放射線被曝を減らす低線量CTも活用する。",
+      "title": "上部尿路結石の症状・検査",
+      "reference_pages": [
+        665,
+        666
+      ]
+    },
+    {
+      "id": 906671,
+      "source_id": "09-667-01",
+      "chapter": 9,
+      "pages": [
+        667,
+        668
+      ],
+      "target_page": 667,
+      "topic": "上部尿路結石の検査・治療",
+      "category": "治療方針",
+      "medical_update": "尿管結石の自然排石の可能性は大きさと位置によって異なる。EAU 2026では遠位尿管の5mmを超える結石でα遮断薬による排石促進を選択肢とする。欧州でも排石目的は適応外であり、感染や腎機能悪化時は保存的治療を見直す。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 尿路結石診療ガイドライン（2026年更新）",
+          "url": "https://uroweb.org/guidelines/urolithiasis/chapter/guidelines",
+          "access_scope": "公開本文の該当箇所"
+        },
+        {
+          "name": "尿路結石症診療ガイドライン第3版（2023） Minds",
+          "url": "https://minds.jcqhc.or.jp/summary/c00807/",
+          "access_scope": "公開目次・CQ（推奨本文未確認）"
+        }
+      ],
+      "editorial_note": "EAUで適応外使用と明記。国内承認・保険適用未確認。国内資料はCQの存在のみ確認。",
+      "question_id": "09-667-01",
+      "comment": "尿管結石の自然排石の可能性は大きさと位置によって異なる。EAU 2026では遠位尿管の5mmを超える結石でα遮断薬による排石促進を選択肢とする。欧州でも排石目的は適応外であり、感染や腎機能悪化時は保存的治療を見直す。",
+      "title": "上部尿路結石の検査・治療",
+      "reference_pages": [
+        667,
+        668
+      ]
+    },
+    {
+      "id": 906673,
+      "source_id": "09-667-03",
+      "chapter": 9,
+      "pages": [
+        667,
+        668
+      ],
+      "target_page": 667,
+      "topic": "下部尿路結石の検査・治療",
+      "category": "診断技術",
+      "medical_update": "膀胱結石は超音波検査で検出できないこともある。EAU指針では症状が続く成人で膀胱鏡、CT、腹部単純X線などの追加検査を検討する。結石の存在に加え、残尿などの形成原因を評価することも重要である。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 尿路結石診療ガイドライン・膀胱結石",
+          "url": "https://uroweb.org/guidelines/urolithiasis/chapter/bladder-stones",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "検査選択の補足。",
+      "question_id": "09-667-03",
+      "comment": "膀胱結石は超音波検査で検出できないこともある。EAU指針では症状が続く成人で膀胱鏡、CT、腹部単純X線などの追加検査を検討する。結石の存在に加え、残尿などの形成原因を評価することも重要である。",
+      "title": "下部尿路結石の検査・治療",
+      "reference_pages": [
+        667,
+        668
+      ]
+    },
+    {
+      "id": 906675,
+      "source_id": "09-667-05",
+      "chapter": 9,
+      "pages": [
+        667,
+        668
+      ],
+      "target_page": 668,
+      "topic": "単純性腎嚢胞",
+      "category": "分類",
+      "medical_update": "腎嚢胞性病変は造影CTやMRIで隔壁、壁の肥厚、造影される結節などを評価し、Bosniak分類で悪性リスクを推定する。カナダの2023年指針ではv2019分類を採用し、I・IIには定期画像検査を勧めていない。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "カナダ泌尿器科学会 嚢胞性腎病変ガイドライン2023",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10263289/",
+          "access_scope": "公開推奨本文"
+        }
+      ],
+      "editorial_note": "無症状のI・IIを対象。複雑性嚢胞と区別。",
+      "question_id": "09-667-05",
+      "comment": "腎嚢胞性病変は造影CTやMRIで隔壁、壁の肥厚、造影される結節などを評価し、Bosniak分類で悪性リスクを推定する。カナダの2023年指針ではv2019分類を採用し、I・IIには定期画像検査を勧めていない。",
+      "title": "単純性腎嚢胞",
+      "reference_pages": [
+        667,
+        668
+      ]
+    },
+    {
+      "id": 906692,
+      "source_id": "09-669-02",
+      "chapter": 9,
+      "pages": [
+        669,
+        670
+      ],
+      "target_page": 669,
+      "topic": "膀胱炎の臨床像",
+      "category": "治療方針",
+      "medical_update": "尿路感染症の診療では、症状のない細菌尿と症状を伴う膀胱炎を区別する。EAU指針では高齢者施設入所者などの無症候性細菌尿を原則治療しない。妊娠中や粘膜損傷を伴う泌尿器科処置前は例外となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 尿路感染症ガイドライン（2026年更新）",
+          "url": "https://uroweb.org/guidelines/urological-infections/chapter/the-guideline",
+          "access_scope": "公開本文の該当箇所"
+        },
+        {
+          "name": "EAU 患者向け無症候性細菌尿の治療（2026年4月更新）",
+          "url": "https://patients-new.uroweb.org/condition/urinary-infections/asymptomatic-bacteriuria/treatment-for-asymptomatic-bacteriuria",
+          "access_scope": "公開解説"
+        }
+      ],
+      "editorial_note": "無症候性細菌尿の補足。発熱等の全身症状がある場合は別途評価。",
+      "question_id": "09-669-02",
+      "comment": "尿路感染症の診療では、症状のない細菌尿と症状を伴う膀胱炎を区別する。EAU指針では高齢者施設入所者などの無症候性細菌尿を原則治療しない。妊娠中や粘膜損傷を伴う泌尿器科処置前は例外となる。",
+      "title": "膀胱炎の臨床像",
+      "reference_pages": [
+        669,
+        670
+      ]
+    },
+    {
+      "id": 906695,
+      "source_id": "09-669-05",
+      "chapter": 9,
+      "pages": [
+        669,
+        670
+      ],
+      "target_page": 670,
+      "topic": "神経因性膀胱の症状と診療",
+      "category": "治療方針",
+      "medical_update": "神経因性膀胱の蓄尿症状には抗ムスカリン薬やβ3受容体作動薬が用いられる。EAU 2026ではβ3受容体作動薬による症状改善と、尿流動態検査で確認される排尿筋過活動の抑制を区別している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 神経泌尿器科ガイドライン2026",
+          "url": "https://uroweb.org/guidelines/neuro-urology/chapter/the-guideline",
+          "access_scope": "公開本文の該当箇所"
+        },
+        {
+          "name": "EAU 神経泌尿器科2026年改訂要約",
+          "url": "https://www.sciencedirect.com/science/article/abs/pii/S0302283826021159",
+          "access_scope": "公開抜粋"
+        }
+      ],
+      "editorial_note": "海外指針。薬剤ごとの国内適応は未確認。",
+      "question_id": "09-669-05",
+      "comment": "神経因性膀胱の蓄尿症状には抗ムスカリン薬やβ3受容体作動薬が用いられる。EAU 2026ではβ3受容体作動薬による症状改善と、尿流動態検査で確認される排尿筋過活動の抑制を区別している。",
+      "title": "神経因性膀胱の症状と診療",
+      "reference_pages": [
+        669,
+        670
+      ]
+    },
+    {
+      "id": 906711,
+      "source_id": "09-671-01",
+      "chapter": 9,
+      "pages": [
+        671,
+        672
+      ],
+      "target_page": 671,
+      "topic": "尿道炎の臨床像",
+      "category": "病因",
+      "medical_update": "非淋菌性尿道炎の原因にはクラミジアだけでなくMycoplasma genitaliumもある。CDC 2021では症状が持続・再発する場合の検査対象として重視しており、薬剤耐性を考慮した治療が必要となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "CDC STI診療ガイドライン2021 尿道炎・子宮頸管炎",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "薬剤選択の国内運用は未確認。",
+      "question_id": "09-671-01",
+      "comment": "非淋菌性尿道炎の原因にはクラミジアだけでなくMycoplasma genitaliumもある。CDC 2021では症状が持続・再発する場合の検査対象として重視しており、薬剤耐性を考慮した治療が必要となる。",
+      "title": "尿道炎の臨床像",
+      "reference_pages": [
+        671,
+        672
+      ]
+    },
+    {
+      "id": 906712,
+      "source_id": "09-671-02",
+      "chapter": 9,
+      "pages": [
+        671,
+        672
+      ],
+      "target_page": 671,
+      "topic": "尿道炎の検査",
+      "category": "診断技術",
+      "medical_update": "尿道炎の原因検索には核酸増幅検査（NAAT）が用いられ、男性では初尿が検体となる。淋菌やクラミジアの同定に役立つ一方、薬剤感受性を調べるには淋菌の培養検査が必要となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "CDC STI診療ガイドライン2021 尿道炎・子宮頸管炎",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+          "access_scope": "公開本文"
+        },
+        {
+          "name": "EAU 尿路感染症ガイドライン2026 推奨要約",
+          "url": "https://www.guidelinecentral.com/guideline/4543237/",
+          "access_scope": "公開推奨要約"
+        }
+      ],
+      "editorial_note": "CDCおよびEAUの推奨要約。",
+      "question_id": "09-671-02",
+      "comment": "尿道炎の原因検索には核酸増幅検査（NAAT）が用いられ、男性では初尿が検体となる。淋菌やクラミジアの同定に役立つ一方、薬剤感受性を調べるには淋菌の培養検査が必要となる。",
+      "title": "尿道炎の検査",
+      "reference_pages": [
+        671,
+        672
+      ]
+    },
+    {
+      "id": 906714,
+      "source_id": "09-671-04",
+      "chapter": 9,
+      "pages": [
+        671,
+        672
+      ],
+      "target_page": 672,
+      "topic": "前立腺肥大症の症状と病期",
+      "category": "疾患概念",
+      "medical_update": "前立腺肥大症の診療では、前立腺の大きさや従来の病期だけでなく、下部尿路症状（LUTS）、生活の質、残尿量、病状の進行リスクを組み合わせて治療方針を決めることが重視される。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 男性非神経因性下部尿路症状ガイドライン2026",
+          "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "従来の3期分類に対する補足。",
+      "question_id": "09-671-04",
+      "comment": "前立腺肥大症の診療では、前立腺の大きさや従来の病期だけでなく、下部尿路症状（LUTS）、生活の質、残尿量、病状の進行リスクを組み合わせて治療方針を決めることが重視される。",
+      "title": "前立腺肥大症の症状と病期",
+      "reference_pages": [
+        671,
+        672
+      ]
+    },
+    {
+      "id": 906732,
+      "source_id": "09-673-02",
+      "chapter": 9,
+      "pages": [
+        673,
+        674
+      ],
+      "target_page": 673,
+      "topic": "前立腺肥大症の薬物療法",
+      "category": "薬物療法",
+      "medical_update": "前立腺肥大症の薬物療法にはα遮断薬のほか、5α還元酵素阻害薬やPDE5阻害薬タダラフィルがある。5α還元酵素阻害薬は前立腺縮小を目的とし、α遮断薬とは作用機序が異なる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 男性非神経因性下部尿路症状ガイドライン2026",
+          "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "海外指針。個々の適応や併用条件は未確認。",
+      "question_id": "09-673-02",
+      "comment": "前立腺肥大症の薬物療法にはα遮断薬のほか、5α還元酵素阻害薬やPDE5阻害薬タダラフィルがある。5α還元酵素阻害薬は前立腺縮小を目的とし、α遮断薬とは作用機序が異なる。",
+      "title": "前立腺肥大症の薬物療法",
+      "reference_pages": [
+        673,
+        674
+      ]
+    },
+    {
+      "id": 906733,
+      "source_id": "09-673-03",
+      "chapter": 9,
+      "pages": [
+        673,
+        674
+      ],
+      "target_page": 673,
+      "topic": "前立腺肥大症の治療",
+      "category": "治療技術",
+      "medical_update": "前立腺肥大症の手術には経尿道的前立腺切除術（TURP）だけでなく、ホルミウムレーザーによる前立腺核出術（HoLEP）なども用いられる。前立腺の容積や合併症、患者の希望を踏まえて選択する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 男性非神経因性下部尿路症状ガイドライン2026",
+          "url": "https://uroweb.org/guidelines/management-of-non-neurogenic-male-luts/chapter/disease-management",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "HoLEPは2016年以前から存在。現在の治療選択の補足。",
+      "question_id": "09-673-03",
+      "comment": "前立腺肥大症の手術には経尿道的前立腺切除術（TURP）だけでなく、ホルミウムレーザーによる前立腺核出術（HoLEP）なども用いられる。前立腺の容積や合併症、患者の希望を踏まえて選択する。",
+      "title": "前立腺肥大症の治療",
+      "reference_pages": [
+        673,
+        674
+      ]
+    },
+    {
+      "id": 906751,
+      "source_id": "09-675-01",
+      "chapter": 9,
+      "pages": [
+        675,
+        676
+      ],
+      "target_page": 675,
+      "topic": "前立腺炎の病型と所見",
+      "category": "疾患概念",
+      "medical_update": "慢性前立腺炎のうち感染が確認されない慢性骨盤痛症候群（CP/CPPS）では、痛みや排尿症状などが複合する。AUA 2025では薬物療法だけでなく、複数の治療を組み合わせる多職種連携を重視する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "AUA 男性慢性骨盤痛ガイドライン2025 Part II",
+          "url": "https://www.auajournals.org/doi/10.1097/JU.0000000000004565",
+          "access_scope": "公開抄録"
+        }
+      ],
+      "editorial_note": "公開抄録に基づく。各治療の推奨強度は未確認。",
+      "question_id": "09-675-01",
+      "comment": "慢性前立腺炎のうち感染が確認されない慢性骨盤痛症候群（CP/CPPS）では、痛みや排尿症状などが複合する。AUA 2025では薬物療法だけでなく、複数の治療を組み合わせる多職種連携を重視する。",
+      "title": "前立腺炎の病型と所見",
+      "reference_pages": [
+        675,
+        676
+      ]
+    },
+    {
+      "id": 906753,
+      "source_id": "09-675-03",
+      "chapter": 9,
+      "pages": [
+        675,
+        676
+      ],
+      "target_page": 676,
+      "topic": "精巣捻転の診断・治療",
+      "category": "診断・治療",
+      "medical_update": "精巣捻転は時間経過とともに精巣温存が難しくなる緊急疾患である。EAU小児泌尿器科指針ではドプラー超音波による血流評価が有用とする一方、検査によって緊急治療を遅らせてはならないとしている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "EAU 小児泌尿器科ガイドライン 急性陰嚢症",
+          "url": "https://uroweb.org/guidelines/paediatric-urology/chapter/acute-scrotum",
+          "access_scope": "公開本文の該当箇所"
+        }
+      ],
+      "editorial_note": "従来からの緊急治療原則を現在の指針で補足。",
+      "question_id": "09-675-03",
+      "comment": "精巣捻転は時間経過とともに精巣温存が難しくなる緊急疾患である。EAU小児泌尿器科指針ではドプラー超音波による血流評価が有用とする一方、検査によって緊急治療を遅らせてはならないとしている。",
+      "title": "精巣捻転の診断・治療",
+      "reference_pages": [
+        675,
+        676
+      ]
+    },
+    {
+      "id": 906771,
+      "source_id": "09-677-01",
+      "chapter": 9,
+      "pages": [
+        677,
+        678
+      ],
+      "target_page": 677,
+      "topic": "うっ滞性乳腺炎の病態",
+      "category": "疾患概念",
+      "medical_update": "ABM 2022では授乳期乳腺炎を乳管周囲の炎症や浮腫から細菌性乳腺炎、膿瘍に至る連続的な病態として捉える。乳房を空にしようとする過剰な搾乳や強いマッサージは炎症を悪化させ得るため避ける。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Academy of Breastfeeding Medicine Protocol #36（2022年改訂）",
+          "url": "https://abm.memberclicks.net/assets/ABM%20Protocol%20%2336.pdf",
+          "access_scope": "公開本文の該当箇所・p.368画像"
+        }
+      ],
+      "editorial_note": "国際的な授乳医学指針。2016年版の乳汁うっ滞説明を補足。",
+      "question_id": "09-677-01",
+      "comment": "ABM 2022では授乳期乳腺炎を乳管周囲の炎症や浮腫から細菌性乳腺炎、膿瘍に至る連続的な病態として捉える。乳房を空にしようとする過剰な搾乳や強いマッサージは炎症を悪化させ得るため避ける。",
+      "title": "うっ滞性乳腺炎の病態",
+      "reference_pages": [
+        677,
+        678
+      ]
+    },
+    {
+      "id": 906772,
+      "source_id": "09-677-02",
+      "chapter": 9,
+      "pages": [
+        677,
+        678
+      ],
+      "target_page": 677,
+      "topic": "化膿性乳腺炎の臨床像",
+      "category": "治療方針",
+      "medical_update": "授乳期の細菌性乳腺炎でも通常は授乳を中断する必要はない。ABM 2022では細菌感染が疑われる場合の抗菌薬治療と、膿瘍形成時の排膿を区別し、授乳を継続できるよう支援することを重視している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "Academy of Breastfeeding Medicine Protocol #36（2022年改訂）",
+          "url": "https://abm.memberclicks.net/assets/ABM%20Protocol%20%2336.pdf",
+          "access_scope": "公開本文の該当箇所・p.368画像"
+        }
+      ],
+      "editorial_note": "個別の薬剤・児の状態によって対応は異なる。",
+      "question_id": "09-677-02",
+      "comment": "授乳期の細菌性乳腺炎でも通常は授乳を中断する必要はない。ABM 2022では細菌感染が疑われる場合の抗菌薬治療と、膿瘍形成時の排膿を区別し、授乳を継続できるよう支援することを重視している。",
+      "title": "化膿性乳腺炎の臨床像",
+      "reference_pages": [
+        677,
+        678
+      ]
+    },
+    {
+      "id": 906773,
+      "source_id": "09-677-03",
+      "chapter": 9,
+      "pages": [
+        677,
+        678
+      ],
+      "target_page": 678,
+      "topic": "卵管炎の特徴",
+      "category": "治療方針",
+      "medical_update": "卵管炎や子宮内膜炎は骨盤内炎症性疾患（PID）として扱われることがある。CDC 2021では不妊や異所性妊娠などの後遺症を防ぐため、疑わしい症例では早期に適切な抗菌薬治療を始めることを重視する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "CDC STI診療ガイドライン2021 骨盤内炎症性疾患",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/pid.htm",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "海外指針。国内薬剤選択は未確認。",
+      "question_id": "09-677-03",
+      "comment": "卵管炎や子宮内膜炎は骨盤内炎症性疾患（PID）として扱われることがある。CDC 2021では不妊や異所性妊娠などの後遺症を防ぐため、疑わしい症例では早期に適切な抗菌薬治療を始めることを重視する。",
+      "title": "卵管炎の特徴",
+      "reference_pages": [
+        677,
+        678
+      ]
+    },
+    {
+      "id": 906775,
+      "source_id": "09-677-05",
+      "chapter": 9,
+      "pages": [
+        677,
+        678
+      ],
+      "target_page": 678,
+      "topic": "子宮頸管炎の特徴",
+      "category": "診断技術",
+      "medical_update": "子宮頸管炎ではクラミジアと淋菌の核酸増幅検査に加え、上行感染による骨盤内炎症性疾患の有無も評価する。CDC 2021では感染に応じて性交相手の検査・治療や再感染予防も重視している。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "CDC STI診療ガイドライン2021 尿道炎・子宮頸管炎",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/urethritis-and-cervicitis.htm",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "海外指針。",
+      "question_id": "09-677-05",
+      "comment": "子宮頸管炎ではクラミジアと淋菌の核酸増幅検査に加え、上行感染による骨盤内炎症性疾患の有無も評価する。CDC 2021では感染に応じて性交相手の検査・治療や再感染予防も重視している。",
+      "title": "子宮頸管炎の特徴",
+      "reference_pages": [
+        677,
+        678
+      ]
+    },
+    {
+      "id": 906792,
+      "source_id": "09-679-02",
+      "chapter": 9,
+      "pages": [
+        679,
+        680
+      ],
+      "target_page": 679,
+      "topic": "子宮内膜症の症状・分類・検査",
+      "category": "診断技術",
+      "medical_update": "子宮内膜症の診断は腹腔鏡による直接観察だけに依存しない。ESHRE 2022では超音波やMRIを用い、画像で病変が見えなくても否定できない場合や経験的治療が無効・不適切な場合には腹腔鏡を検討する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ESHRE 子宮内膜症ガイドライン2022",
+          "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC8951218/",
+          "access_scope": "公開推奨本文"
+        },
+        {
+          "name": "NICE 子宮内膜症ガイドライン NG73（2024年改訂箇所を含む）",
+          "url": "https://www.nice.org.uk/guidance/ng73/chapter/Recommendations",
+          "access_scope": "公開推奨本文"
+        }
+      ],
+      "editorial_note": "NICE 2024も画像正常でも腹腔鏡を検討する。",
+      "question_id": "09-679-02",
+      "comment": "子宮内膜症の診断は腹腔鏡による直接観察だけに依存しない。ESHRE 2022では超音波やMRIを用い、画像で病変が見えなくても否定できない場合や経験的治療が無効・不適切な場合には腹腔鏡を検討する。",
+      "title": "子宮内膜症の症状・分類・検査",
+      "reference_pages": [
+        679,
+        680
+      ]
+    },
+    {
+      "id": 906812,
+      "source_id": "09-681-02",
+      "chapter": 9,
+      "pages": [
+        681,
+        682
+      ],
+      "target_page": 681,
+      "topic": "無月経の分類・原因・治療",
+      "category": "診断基準",
+      "medical_update": "ASRM 2024では二次性徴が正常でも15歳までに初経がない場合は評価を要する。続発性無月経ではまず妊娠を除外し、甲状腺機能、プロラクチン、FSHなどを調べて原因を推定する。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "ASRM 無月経の評価2024",
+          "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/current-evaluation-of-amenorrhea",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "米国の評価開始基準。国内の用語・定義と区別。",
+      "question_id": "09-681-02",
+      "comment": "ASRM 2024では二次性徴が正常でも15歳までに初経がない場合は評価を要する。続発性無月経ではまず妊娠を除外し、甲状腺機能、プロラクチン、FSHなどを調べて原因を推定する。",
+      "title": "無月経の分類・原因・治療",
+      "reference_pages": [
+        681,
+        682
+      ]
+    },
+    {
+      "id": 906813,
+      "source_id": "09-681-03",
+      "chapter": 9,
+      "pages": [
+        681,
+        682
+      ],
+      "target_page": 682,
+      "topic": "萎縮性腟炎の臨床像",
+      "category": "疾患概念",
+      "medical_update": "閉経に伴う腟萎縮や乾燥、性交痛、尿路症状をまとめて閉経関連尿路性器症候群（GSM）と呼ぶ。2025年の米国学会指針では症状に応じ、低用量の腟局所エストロゲンなどを治療選択肢としている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "AUA/SUFU/AUGS 閉経関連尿路性器症候群ガイドライン2025",
+          "url": "https://pubmed.ncbi.nlm.nih.gov/40298120/",
+          "access_scope": "公開抄録"
+        },
+        {
+          "name": "AUA 2025年GSM指針の学会解説",
+          "url": "https://www.auanews.net/issues/articles/2025/june-2025/aua2025-plenary-recap-first-comprehensive-guideline-for-genitourinary-syndrome-of-menopause-released-by-aua-with-sufu-and-augs",
+          "access_scope": "公開学会解説"
+        }
+      ],
+      "editorial_note": "国内製剤の適応・禁忌は未確認。",
+      "question_id": "09-681-03",
+      "comment": "閉経に伴う腟萎縮や乾燥、性交痛、尿路症状をまとめて閉経関連尿路性器症候群（GSM）と呼ぶ。2025年の米国学会指針では症状に応じ、低用量の腟局所エストロゲンなどを治療選択肢としている。",
+      "title": "萎縮性腟炎の臨床像",
+      "reference_pages": [
+        681,
+        682
+      ]
+    },
+    {
+      "id": 906814,
+      "source_id": "09-681-04",
+      "chapter": 9,
+      "pages": [
+        681,
+        682
+      ],
+      "target_page": 682,
+      "topic": "トリコモナス腟炎の特徴",
+      "category": "治療方針",
+      "medical_update": "トリコモナス症は性交相手も治療し、再感染を防ぐことが重要である。CDC 2021では女性の治療にメトロニダゾールの7日間内服を推奨し、治療後約3か月で再検査することを勧めている。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "CDC STI診療ガイドライン2021 トリコモナス症",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/trichomoniasis.htm",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "米国推奨。国内用法・用量とは区別。",
+      "question_id": "09-681-04",
+      "comment": "トリコモナス症は性交相手も治療し、再感染を防ぐことが重要である。CDC 2021では女性の治療にメトロニダゾールの7日間内服を推奨し、治療後約3か月で再検査することを勧めている。",
+      "title": "トリコモナス腟炎の特徴",
+      "reference_pages": [
+        681,
+        682
+      ]
+    },
+    {
+      "id": 906831,
+      "source_id": "09-683-01",
+      "chapter": 9,
+      "pages": [
+        683,
+        684,
+        685
+      ],
+      "target_page": 683,
+      "topic": "腟カンジダ症の特徴",
+      "category": "治療方針",
+      "medical_update": "外陰腟カンジダ症は通常、性交によって感染する疾患ではない。CDC 2021では単純性の症例で無症状の性交相手への治療を支持していない。相手にカンジダ性亀頭炎の症状がある場合は治療の対象となる。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "CDC STI診療ガイドライン2021 外陰腟カンジダ症",
+          "url": "https://www.cdc.gov/std/treatment-guidelines/candidiasis.htm",
+          "access_scope": "公開本文"
+        }
+      ],
+      "editorial_note": "単純性の外陰腟カンジダ症に限定。",
+      "question_id": "09-683-01",
+      "comment": "外陰腟カンジダ症は通常、性交によって感染する疾患ではない。CDC 2021では単純性の症例で無症状の性交相手への治療を支持していない。相手にカンジダ性亀頭炎の症状がある場合は治療の対象となる。",
+      "title": "腟カンジダ症の特徴",
+      "reference_pages": [
+        683,
+        684,
+        685
+      ]
+    },
+    {
+      "id": 906832,
+      "source_id": "09-683-02",
+      "chapter": 9,
+      "pages": [
+        683,
+        684,
+        685
+      ],
+      "target_page": 683,
+      "topic": "不妊症の原因・分類・治療",
+      "category": "診療・制度",
+      "medical_update": "WHO 2025は避妊なしの性交を12か月以上続けても妊娠しない状態を不妊症と定義する。米国では女性が35歳以上なら6か月で評価を開始する。日本では2022年4月から人工授精や体外受精などが条件付きで保険適用となった。",
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "name": "WHO 不妊症の予防・診断・治療ガイドライン2025",
+          "url": "https://www.who.int/publications/b/78506",
+          "access_scope": "公開概要"
+        },
+        {
+          "name": "ASRM 不妊症の定義2023",
+          "url": "https://www.asrm.org/practice-guidance/practice-committee-documents/definition-of-infertility/",
+          "access_scope": "公開本文"
+        },
+        {
+          "name": "こども家庭庁 不妊治療に関する取組",
+          "url": "https://www.cfa.go.jp/policies/boshihoken/funin",
+          "access_scope": "公的公開情報"
+        }
+      ],
+      "editorial_note": "定義・評価開始時期・国内制度を区別。診療報酬の最新細則は未確認。",
+      "question_id": "09-683-02",
+      "comment": "WHO 2025は避妊なしの性交を12か月以上続けても妊娠しない状態を不妊症と定義する。米国では女性が35歳以上なら6か月で評価を開始する。日本では2022年4月から人工授精や体外受精などが条件付きで保険適用となった。",
+      "title": "不妊症の原因・分類・治療",
+      "reference_pages": [
+        683,
+        684,
+        685
+      ]
+    }
+  ],
+  "source_metadata": {
+    "question_status": {
+      "09-585-01": "not_selected",
+      "09-585-02": "comment_created",
+      "09-585-03": "not_selected",
+      "09-585-04": "comment_created",
+      "09-585-05": "not_selected",
+      "09-587-01": "comment_created",
+      "09-587-02": "comment_created",
+      "09-587-03": "not_selected",
+      "09-587-04": "pending",
+      "09-587-05": "not_selected",
+      "09-589-01": "not_selected",
+      "09-589-02": "not_selected",
+      "09-589-03": "comment_created",
+      "09-589-04": "comment_created",
+      "09-589-05": "comment_created",
+      "09-591-01": "not_selected",
+      "09-591-02": "not_selected",
+      "09-591-03": "pending",
+      "09-591-04": "not_selected",
+      "09-591-05": "not_selected",
+      "09-593-01": "not_selected",
+      "09-593-02": "not_selected",
+      "09-593-03": "comment_created",
+      "09-593-04": "comment_created",
+      "09-593-05": "comment_created",
+      "09-595-01": "not_selected",
+      "09-595-02": "not_selected",
+      "09-595-03": "pending",
+      "09-595-04": "not_selected",
+      "09-595-05": "comment_created",
+      "09-597-01": "not_selected",
+      "09-597-02": "comment_created",
+      "09-597-03": "not_selected",
+      "09-597-04": "not_selected",
+      "09-597-05": "not_selected",
+      "09-599-01": "pending",
+      "09-599-02": "pending",
+      "09-599-03": "comment_created",
+      "09-599-04": "comment_created",
+      "09-599-05": "pending",
+      "09-601-01": "not_selected",
+      "09-601-02": "pending",
+      "09-601-03": "comment_created",
+      "09-601-04": "comment_created",
+      "09-601-05": "comment_created",
+      "09-603-01": "pending",
+      "09-603-02": "comment_created",
+      "09-603-03": "not_selected",
+      "09-603-04": "not_selected",
+      "09-603-05": "not_selected",
+      "09-605-01": "not_selected",
+      "09-605-02": "comment_created",
+      "09-605-03": "pending",
+      "09-605-04": "comment_created",
+      "09-605-05": "comment_created",
+      "09-607-01": "pending",
+      "09-607-02": "not_selected",
+      "09-607-03": "not_selected",
+      "09-607-04": "comment_created",
+      "09-607-05": "not_selected",
+      "09-609-01": "comment_created",
+      "09-609-02": "comment_created",
+      "09-609-03": "pending",
+      "09-609-04": "not_selected",
+      "09-609-05": "comment_created",
+      "09-611-01": "comment_created",
+      "09-611-02": "pending",
+      "09-611-03": "not_selected",
+      "09-611-04": "comment_created",
+      "09-611-05": "not_selected",
+      "09-613-01": "pending",
+      "09-613-02": "comment_created",
+      "09-613-03": "comment_created",
+      "09-613-04": "comment_created",
+      "09-613-05": "not_selected",
+      "09-615-01": "comment_created",
+      "09-615-02": "pending",
+      "09-615-03": "comment_created",
+      "09-615-04": "pending",
+      "09-615-05": "comment_created",
+      "09-617-01": "comment_created",
+      "09-617-02": "pending",
+      "09-617-03": "comment_created",
+      "09-617-04": "not_selected",
+      "09-617-05": "pending",
+      "09-619-01": "pending",
+      "09-619-02": "comment_created",
+      "09-619-03": "pending",
+      "09-619-04": "comment_created",
+      "09-619-05": "pending",
+      "09-621-01": "comment_created",
+      "09-621-02": "pending",
+      "09-621-03": "pending",
+      "09-621-04": "comment_created",
+      "09-621-05": "pending",
+      "09-623-01": "pending",
+      "09-623-02": "not_selected",
+      "09-623-03": "comment_created",
+      "09-623-04": "comment_created",
+      "09-623-05": "not_selected",
+      "09-625-01": "comment_created",
+      "09-625-02": "not_selected",
+      "09-625-03": "not_selected",
+      "09-625-04": "not_selected",
+      "09-625-05": "not_selected",
+      "09-627-01": "pending",
+      "09-627-02": "comment_created",
+      "09-627-03": "pending",
+      "09-627-04": "not_selected",
+      "09-627-05": "comment_created",
+      "09-629-01": "not_selected",
+      "09-629-02": "comment_created",
+      "09-629-03": "pending",
+      "09-629-04": "comment_created",
+      "09-629-05": "comment_created",
+      "09-631-01": "not_selected",
+      "09-631-02": "not_selected",
+      "09-631-03": "comment_created",
+      "09-631-04": "comment_created",
+      "09-631-05": "comment_created",
+      "09-633-01": "comment_created",
+      "09-633-02": "comment_created",
+      "09-633-03": "not_selected",
+      "09-633-04": "pending",
+      "09-633-05": "comment_created",
+      "09-635-01": "comment_created",
+      "09-635-02": "pending",
+      "09-635-03": "comment_created",
+      "09-635-04": "pending",
+      "09-635-05": "comment_created",
+      "09-637-01": "comment_created",
+      "09-637-02": "comment_created",
+      "09-637-03": "not_selected",
+      "09-637-04": "comment_created",
+      "09-637-05": "pending",
+      "09-639-01": "pending",
+      "09-639-02": "pending",
+      "09-639-03": "pending",
+      "09-639-04": "not_selected",
+      "09-639-05": "comment_created",
+      "09-641-01": "pending",
+      "09-641-02": "pending",
+      "09-641-03": "not_selected",
+      "09-641-04": "not_selected",
+      "09-641-05": "comment_created",
+      "09-643-01": "pending",
+      "09-643-02": "not_selected",
+      "09-643-03": "pending",
+      "09-643-04": "not_selected",
+      "09-643-05": "comment_created",
+      "09-645-01": "pending",
+      "09-645-02": "comment_created",
+      "09-645-03": "not_selected",
+      "09-645-04": "comment_created",
+      "09-645-05": "comment_created",
+      "09-647-01": "comment_created",
+      "09-647-02": "comment_created",
+      "09-647-03": "pending",
+      "09-647-04": "comment_created",
+      "09-647-05": "comment_created",
+      "09-649-01": "pending",
+      "09-649-02": "comment_created",
+      "09-649-03": "comment_created",
+      "09-649-04": "pending",
+      "09-649-05": "pending",
+      "09-651-01": "pending",
+      "09-651-02": "not_selected",
+      "09-651-03": "not_selected",
+      "09-651-04": "pending",
+      "09-651-05": "pending",
+      "09-653-01": "comment_created",
+      "09-653-02": "comment_created",
+      "09-653-03": "comment_created",
+      "09-653-04": "comment_created",
+      "09-653-05": "pending",
+      "09-655-01": "comment_created",
+      "09-655-02": "comment_created",
+      "09-655-03": "comment_created",
+      "09-655-04": "pending",
+      "09-655-05": "comment_created",
+      "09-657-01": "pending",
+      "09-657-02": "comment_created",
+      "09-657-03": "pending",
+      "09-657-04": "not_selected",
+      "09-657-05": "comment_created",
+      "09-659-01": "not_selected",
+      "09-659-02": "comment_created",
+      "09-659-03": "not_selected",
+      "09-659-04": "pending",
+      "09-659-05": "not_selected",
+      "09-661-01": "comment_created",
+      "09-661-02": "comment_created",
+      "09-661-03": "comment_created",
+      "09-661-04": "not_selected",
+      "09-661-05": "pending",
+      "09-663-01": "comment_created",
+      "09-663-02": "comment_created",
+      "09-663-03": "comment_created",
+      "09-663-04": "not_selected",
+      "09-663-05": "comment_created",
+      "09-665-01": "comment_created",
+      "09-665-02": "pending",
+      "09-665-03": "comment_created",
+      "09-665-04": "pending",
+      "09-665-05": "comment_created",
+      "09-667-01": "comment_created",
+      "09-667-02": "not_selected",
+      "09-667-03": "comment_created",
+      "09-667-04": "pending",
+      "09-667-05": "comment_created",
+      "09-669-01": "pending",
+      "09-669-02": "comment_created",
+      "09-669-03": "pending",
+      "09-669-04": "not_selected",
+      "09-669-05": "comment_created",
+      "09-671-01": "comment_created",
+      "09-671-02": "comment_created",
+      "09-671-03": "not_selected",
+      "09-671-04": "comment_created",
+      "09-671-05": "not_selected",
+      "09-673-01": "pending",
+      "09-673-02": "comment_created",
+      "09-673-03": "comment_created",
+      "09-673-04": "pending",
+      "09-673-05": "pending",
+      "09-675-01": "comment_created",
+      "09-675-02": "not_selected",
+      "09-675-03": "comment_created",
+      "09-675-04": "pending",
+      "09-675-05": "not_selected",
+      "09-677-01": "comment_created",
+      "09-677-02": "comment_created",
+      "09-677-03": "comment_created",
+      "09-677-04": "not_selected",
+      "09-677-05": "comment_created",
+      "09-679-01": "pending",
+      "09-679-02": "comment_created",
+      "09-679-03": "pending",
+      "09-679-04": "not_selected",
+      "09-679-05": "pending",
+      "09-681-01": "pending",
+      "09-681-02": "comment_created",
+      "09-681-03": "comment_created",
+      "09-681-04": "comment_created",
+      "09-681-05": "not_selected",
+      "09-683-01": "comment_created",
+      "09-683-02": "comment_created",
+      "09-683-03": "not_selected",
+      "09-683-04": "pending",
+      "09-683-05": "not_selected"
+    }
+  }
+}
