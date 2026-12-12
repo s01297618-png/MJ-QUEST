@@ -1,0 +1,234 @@
+{
+  "project": "MJ Quest",
+  "chapter": 10,
+  "stage": "D",
+  "version": "V001",
+  "status": "all_lots_produced_pending_final_review",
+  "base_question_file": "MJQuest_C10_B_p690-732_105_V003.json",
+  "checked_date": "2026-12-12",
+  "schema_status": "provisional_pending_HQ_schema",
+  "sample": true,
+  "source_file": "MJQuest_C10_D_p690-732_105_V001.json",
+  "sample_question_ids": [
+    "10-702-01",
+    "10-702-02",
+    "10-702-03",
+    "10-702-04",
+    "10-702-05"
+  ],
+  "printed_page_range": "702-704",
+  "question_count": 5,
+  "comments": [
+    {
+      "article_id": "C10-ICD-007",
+      "question_id": "10-702-01",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "妊娠高血圧症候群（病型）",
+      "reference_pages": [
+        702
+      ],
+      "title": "妊娠高血圧と妊娠高血圧腎症を区別",
+      "code_pairs": [
+        {
+          "condition": "妊娠高血圧症",
+          "icd10": "O13",
+          "icd11": "JA23"
+        },
+        {
+          "condition": "妊娠高血圧腎症（上位分類）",
+          "icd10": "O14",
+          "icd11": "JA24"
+        }
+      ],
+      "comment": "妊娠高血圧症と妊娠高血圧腎症は別の病型である。ICD-10のO14は子癇前症という名称だが、ICD-11の日本語資料では妊娠高血圧腎症と表記されている。病名の意味も押さえたい。",
+      "character_count": 88,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "article_id": "C10-ICD-009",
+      "question_id": "10-702-04",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "HELLP症候群",
+      "reference_pages": [
+        702,
+        703,
+        704
+      ],
+      "title": "HELLP症候群には専用の分類番号がある",
+      "code_pairs": [
+        {
+          "condition": "HELLP症候群",
+          "icd10": "O14.2",
+          "icd11": "JA24.2"
+        }
+      ],
+      "comment": "溶血、肝酵素の上昇、血小板減少を特徴とするHELLP症候群には、両版とも専用の番号がある。肝障害だけに着目せず、医師が診断した産科の病態として記録することが大切である。",
+      "character_count": 84,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "article_id": "C10-ICD-010",
+      "question_id": "10-702-05",
+      "chapter": 10,
+      "display_title": "ICD 2026",
+      "topic": "子癇",
+      "reference_pages": [
+        702,
+        703
+      ],
+      "title": "子癇はけいれんが起きた時期で分類する",
+      "code_pairs": [
+        {
+          "condition": "妊娠子癇",
+          "icd10": "O15.0",
+          "icd11": "JA25.0"
+        },
+        {
+          "condition": "分娩子癇",
+          "icd10": "O15.1",
+          "icd11": "JA25.1"
+        },
+        {
+          "condition": "産褥子癇",
+          "icd10": "O15.2",
+          "icd11": "JA25.2"
+        }
+      ],
+      "comment": "子癇は分娩前だけでなく、分娩中や産後にも起こる。両版とも発症した時期によって分類が分かれている。産後に発症した場合も分娩日時と発症日時を確認することが重要である。",
+      "character_count": 81,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    },
+    {
+      "article_id": "C10-PR-007",
+      "question_id": "10-702-01",
+      "chapter": 10,
+      "display_title": "PRACTICE 2026",
+      "topic": "妊娠高血圧症候群（病型）",
+      "reference_pages": [
+        702
+      ],
+      "title": "高血圧の病名は妊娠前の記録も確認",
+      "case": "妊娠中の患者の病名が高血圧症だけで、以前からの高血圧かどうかわからない。",
+      "point": "妊娠前の病歴は妊娠高血圧症の病型を区別する手がかりになる。初診記録や紹介状を確認し、病型が不明なら医師に照会する。分類コードだけを見て病名を決めない。",
+      "character_count": 111,
+      "checked_date": "2026-12-12",
+      "sources": [
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-10（2013年版）準拠 内容例示表 第XV章",
+          "publication_year_or_version": "2013年版",
+          "url": "https://www.mhlw.go.jp/toukei/sippei/dl/naiyou15.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "ICD-11準拠 基本分類表案（2025年6月11日差替）",
+          "publication_year_or_version": "2023年版／2025年資料",
+          "url": "https://www.mhlw.go.jp/content/10701000/001501794.pdf",
+          "checked_date": "2026-12-12"
+        },
+        {
+          "organization": "厚生労働省",
+          "title": "保険診療の理解のために",
+          "publication_year_or_version": "公開資料",
+          "url": "https://www.mhlw.go.jp/seisakunitsuite/bunya/kenkou_iryou/iryouhoken/dl/shidou_kansa_01.pdf",
+          "checked_date": "2026-12-12"
+        }
+      ]
+    }
+  ],
+  "question_screening": [
+    {
+      "question_id": "10-702-01",
+      "topic": "妊娠高血圧症候群（病型）",
+      "article_ids": [
+        "C10-ICD-007",
+        "C10-PR-007"
+      ],
+      "status": "selected"
+    },
+    {
+      "question_id": "10-702-02",
+      "topic": "妊娠高血圧症候群（病態）",
+      "article_ids": [],
+      "status": "not_selected"
+    },
+    {
+      "question_id": "10-702-03",
+      "topic": "妊娠高血圧症候群（検査）",
+      "article_ids": [],
+      "status": "not_selected"
+    },
+    {
+      "question_id": "10-702-04",
+      "topic": "HELLP症候群",
+      "article_ids": [
+        "C10-ICD-009"
+      ],
+      "status": "selected"
+    },
+    {
+      "question_id": "10-702-05",
+      "topic": "子癇",
+      "article_ids": [
+        "C10-ICD-010"
+      ],
+      "status": "selected"
+    }
+  ],
+  "screened_question_count": 5,
+  "linked_question_count": 3,
+  "article_count": 4,
+  "icd_count": 3,
+  "practice_count": 1
+}

@@ -1,0 +1,346 @@
+{
+  "project": "MJ Quest",
+  "chapter": 10,
+  "stage": "A",
+  "version": "V001",
+  "status": "stage_A_available_source_complete_stage_B_pending",
+  "source": "text c10.pdf",
+  "schema_status": "provisional_HQ_schema_unverified",
+  "id_status": "provisional_pending_HQ_approval",
+  "sample": true,
+  "source_file": "MJQuest_C10_A_p690-732_105_V001.json",
+  "sample_question_ids": [
+    "10-702-01",
+    "10-702-02",
+    "10-702-03",
+    "10-702-04",
+    "10-702-05"
+  ],
+  "printed_page_range": "702-704",
+  "question_count": 5,
+  "questions": [
+    {
+      "id": "10-702-01",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 31,
+      "reference_pages": [
+        702
+      ],
+      "primary_page": 702,
+      "topic": "妊娠高血圧症候群（病型）",
+      "question_type": "correct",
+      "question": "妊娠高血圧症候群の病型について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "妊娠前に高血圧がなく妊娠20週以降に高血圧と蛋白尿を発症した病型は加重型妊娠高血圧腎症に分類する。",
+          "is_correct": false,
+          "explanation": "妊娠高血圧腎症の代表的な病型である。加重型では妊娠前や妊娠早期の高血圧または腎疾患が背景にある。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠前から蛋白尿を呈する腎疾患があり妊娠後半に高血圧を発症した場合は単純な妊娠高血圧に分類する。",
+          "is_correct": false,
+          "explanation": "原本では加重型妊娠高血圧腎症の一型としている。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 3,
+          "text": "妊娠前から高血圧と蛋白尿があり妊娠20週以降に増悪した場合は子癇に分類する。",
+          "is_correct": false,
+          "explanation": "加重型妊娠高血圧腎症に相当する。子癇ではけいれんが問題となる。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 4,
+          "text": "発症時期による早発型と遅発型は妊娠20週を境に区別する。",
+          "is_correct": false,
+          "explanation": "原本では妊娠32週を境に早発型と遅発型を区別する。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 5,
+          "text": "妊娠前から高血圧があり妊娠20週以降に蛋白尿が加わる病態は加重型妊娠高血圧腎症に該当する。",
+          "is_correct": true,
+          "explanation": "妊娠前の高血圧を背景に新たな蛋白尿が出現する病型である。",
+          "reference_pages": [
+            702
+          ]
+        }
+      ],
+      "answer": 5,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-702-02",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 32,
+      "reference_pages": [
+        702
+      ],
+      "primary_page": 702,
+      "topic": "妊娠高血圧症候群（病態）",
+      "question_type": "correct",
+      "question": "妊娠高血圧症候群の病態について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子宮動脈の血管れん縮は絨毛間腔への血流増加を引き起こす。",
+          "is_correct": false,
+          "explanation": "子宮胎盤循環の血流に悪影響を及ぼし、胎盤機能不全につながり得る。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 2,
+          "text": "血管抵抗の増大は母体の高血圧に関与する。",
+          "is_correct": true,
+          "explanation": "原本では全身の血管れん縮と血管抵抗増加を基本的な病態として説明している。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 3,
+          "text": "脳血管系のれん縮は主に胎盤機能不全を起こす機序である。",
+          "is_correct": false,
+          "explanation": "脳血管系の障害は脳内出血や子癇に関係する。胎盤機能不全には子宮胎盤循環の障害が関与する。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 4,
+          "text": "肝動脈のれん縮は主に子宮内胎児発育障害の直接の機序として説明される。",
+          "is_correct": false,
+          "explanation": "原本では肝動脈のれん縮をHELLP症候群との関連で説明している。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 5,
+          "text": "胎盤機能不全による胎児発育への影響は胎児の過成長が代表的である。",
+          "is_correct": false,
+          "explanation": "子宮内胎児発育障害につながり得る。",
+          "reference_pages": [
+            702
+          ]
+        }
+      ],
+      "answer": 2,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-702-03",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 33,
+      "reference_pages": [
+        703
+      ],
+      "primary_page": 703,
+      "topic": "妊娠高血圧症候群（検査）",
+      "question_type": "correct",
+      "question": "妊娠高血圧症候群の評価に用いる検査について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "尿酸値は病態が重症になるほど低下する傾向がある。",
+          "is_correct": false,
+          "explanation": "原本では尿酸値は重症度とともに上昇する傾向を示している。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 2,
+          "text": "妊娠初期から蛋白尿・血尿・尿沈渣異常を認める場合は子癇を第一に考える。",
+          "is_correct": false,
+          "explanation": "原本では腎炎の合併を考えるとしている。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "随時尿で蛋白が1回陽性となれば、正常妊娠や尿路感染症との区別は不要である。",
+          "is_correct": false,
+          "explanation": "正常妊婦や尿路感染症でも認め得るため、原本では反復検査や尿蛋白定量を挙げている。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 4,
+          "text": "妊娠高血圧腎症では血液凝固系の評価が妊娠継続の判断に役立つ。",
+          "is_correct": true,
+          "explanation": "凝固系の亢進や線溶系の変化を評価し、病態の重症度を把握する。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 5,
+          "text": "正常妊婦でもみられる浮腫は蛋白尿より特異性の高い診断指標である。",
+          "is_correct": false,
+          "explanation": "浮腫は診断基準から除かれ、正常妊婦でもみられる。",
+          "reference_pages": [
+            703
+          ]
+        }
+      ],
+      "answer": 4,
+      "difficulty": 4,
+      "importance": 5
+    },
+    {
+      "id": "10-702-04",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 34,
+      "reference_pages": [
+        702,
+        703,
+        704
+      ],
+      "primary_page": 703,
+      "topic": "HELLP症候群",
+      "question_type": "correct",
+      "question": "HELLP症候群について、正しい記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "溶血、肝酵素上昇、血小板減少が特徴となる。",
+          "is_correct": true,
+          "explanation": "HELLPはHemolysis、Elevated Liver enzymes、Low Plateletを表す。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 2,
+          "text": "HELLP症候群では溶血と肝酵素上昇を伴う一方、血小板数は増加する。",
+          "is_correct": false,
+          "explanation": "血小板減少を伴う。Low Plateletが名称に含まれる。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "初発症状として無痛性の性器出血が代表的である。",
+          "is_correct": false,
+          "explanation": "悪心、嘔吐、心窩部痛や季肋部痛などが初発症状となり得る。",
+          "reference_pages": [
+            703
+          ]
+        },
+        {
+          "number": 4,
+          "text": "HELLP症候群はけいれんを主徴とする病型である。",
+          "is_correct": false,
+          "explanation": "けいれんを特徴とするのは子癇であり、HELLP症候群は血液・肝機能異常を特徴とする。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 5,
+          "text": "HELLP症候群の合併時は妊娠終了の判断よりも胎児の成熟を待つことが原則である。",
+          "is_correct": false,
+          "explanation": "母体のDICや胎児状態悪化を来し得るため、早期の妊娠終了を検討する。",
+          "reference_pages": [
+            703,
+            704
+          ]
+        }
+      ],
+      "answer": 1,
+      "difficulty": 3,
+      "importance": 5
+    },
+    {
+      "id": "10-702-05",
+      "chapter": 10,
+      "set_number": 7,
+      "question_number": 35,
+      "reference_pages": [
+        702,
+        703
+      ],
+      "primary_page": 703,
+      "topic": "子癇",
+      "question_type": "incorrect",
+      "question": "子癇について、誤っている記述はどれか。",
+      "options": [
+        {
+          "number": 1,
+          "text": "子癇では他の原因によるけいれん発作との鑑別が必要となる。",
+          "is_correct": true,
+          "explanation": "てんかんや二次性けいれんを除外することが重要である。",
+          "reference_pages": [
+            702
+          ]
+        },
+        {
+          "number": 2,
+          "text": "子癇は妊娠中だけでなく分娩時にも発症し得る。",
+          "is_correct": true,
+          "explanation": "発作の時期によって妊娠子癇、分娩子癇などに区別する。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 3,
+          "text": "子癇はけいれんを伴わない肝酵素上昇と血小板減少を主徴とする。",
+          "is_correct": false,
+          "explanation": "肝酵素上昇、血小板減少、溶血はHELLP症候群の特徴であり、子癇はけいれん発作を特徴とする。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 4,
+          "text": "分娩後に発作を生じる産褥子癇がある。",
+          "is_correct": true,
+          "explanation": "分娩終了後にも発症し得る。",
+          "reference_pages": [
+            702,
+            703
+          ]
+        },
+        {
+          "number": 5,
+          "text": "子癇は妊産婦死亡につながることがある。",
+          "is_correct": true,
+          "explanation": "母体の生命を脅かす重篤な合併症である。",
+          "reference_pages": [
+            703
+          ]
+        }
+      ],
+      "answer": 3,
+      "difficulty": 3,
+      "importance": 5
+    }
+  ]
+}

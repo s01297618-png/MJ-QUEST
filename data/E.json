@@ -1,0 +1,44 @@
+{
+  "project": "MJ Quest",
+  "chapter": 10,
+  "stage": "E",
+  "version": "V001",
+  "status": "制作完了・確認前",
+  "base_question_file": "MJQuest_C10_B_p690-732_105_V003.json",
+  "base_question_version": "V003",
+  "schema_status": "暫定仕様・HQ共通JSON詳細仕様未確認",
+  "sample": true,
+  "source_file": "MJQuest_C10_E_p690-732_105_V001.json",
+  "sample_question_ids": [
+    "10-702-01",
+    "10-702-02",
+    "10-702-03",
+    "10-702-04",
+    "10-702-05"
+  ],
+  "printed_page_range": "702-704",
+  "question_count": 5,
+  "hints": [
+    {
+      "question_id": "10-702-01",
+      "hint": "高血圧や蛋白尿が妊娠前からあったかどうかに注目しよう。"
+    },
+    {
+      "question_id": "10-702-02",
+      "hint": "母体の血管の収縮が、血圧と胎盤血流に与える影響を考えよう。"
+    },
+    {
+      "question_id": "10-702-03",
+      "hint": "母体の腎機能や凝固系に異常がないか、検査の目的を整理しよう。"
+    },
+    {
+      "question_id": "10-702-04",
+      "hint": "HELLPという名称を構成する英語の略語を思い出そう。"
+    },
+    {
+      "question_id": "10-702-05",
+      "hint": "子癇の中心となる症状と、発症し得る時期を整理しよう。"
+    }
+  ],
+  "hint_count": 5
+}
