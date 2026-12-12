@@ -1,9 +1,9 @@
-const CORE='mjclassroom-v003-core';
+const CORE='mjclassroom-v004-core';
 const FONTS='mjclassroom-fonts-v1';
 const BASE=new URL('./',self.location.href);
 const abs=p=>new URL(p,BASE).href;
-const FIXED=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','winter.webp',...'ABCDEFG'.split('').map(k=>'data/'+k+'.json'),'data/toc-index.json'];
-async function required(){const r=await fetch(abs('data/toc-index.json'),{cache:'reload'});if(!r.ok)throw Error('目次一覧');const arr=await r.json();return [...FIXED,...arr.filter(p=>typeof p==='string'&&p.startsWith('data/')&&!p.includes('..'))].map(abs)}
+const FIXED=['./','index.html','manifest.webmanifest','icon-192.png','icon-512.png','winter.webp','data/chapters.json','data/toc-index.json','data/daily-index.json'];
+async function required(){async function read(p){const r=await fetch(abs(p),{cache:'reload'});if(!r.ok)throw Error(p);return r.json()}const toc=await read('data/toc-index.json'),catalog=await read('data/chapters.json'),daily=await read('data/daily-index.json');return [...FIXED,...toc,...catalog.chapters.flatMap(c=>['manifest.json',...'ABCDEFG'.split('').map(k=>k+'.json')].map(k=>`data/c${String(c.chapter).padStart(2,'0')}/${k}`)),...(daily.enabled?['data/daily_quest.json']:[])].map(abs)}
 self.addEventListener('install',e=>e.waitUntil((async()=>{const urls=await required();const c=await caches.open(CORE);await c.addAll(urls.map(u=>new Request(u,{cache:'reload'})));await self.skipWaiting()})()));
 self.addEventListener('activate',e=>e.waitUntil((async()=>{for(const k of await caches.keys())if(k.startsWith('mjclassroom-')&&k!==CORE&&k!==FONTS)await caches.delete(k);await self.clients.claim()})()));
 self.addEventListener('fetch',e=>{const r=e.request,u=new URL(r.url);if(r.method!=='GET')return;if(u.origin===BASE.origin&&u.pathname.startsWith(BASE.pathname)){e.respondWith((async()=>{const c=await caches.open(CORE);if(r.mode==='navigate')return (await c.match(abs('index.html')))||fetch(r);return (await c.match(r))||fetch(r)})());}else if(['fonts.googleapis.com','fonts.gstatic.com'].includes(u.hostname)){e.respondWith((async()=>{const c=await caches.open(FONTS);const old=await c.match(r);if(old)return old;const res=await fetch(r);if(res.ok||res.type==='opaque')await c.put(r,res.clone()).catch(()=>{});return res})())}});

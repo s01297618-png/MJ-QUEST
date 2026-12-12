@@ -1,0 +1,2681 @@
+{
+  "project": "MJ Quest",
+  "chapter": 7,
+  "chapter_title": "臨床医学各論Ⅳ",
+  "version": "V001",
+  "status": "toc_transcribed_question_links_pending",
+  "source": {
+    "file": "text c7.pdf",
+    "edition": "2016年版",
+    "printed_page_start": 391,
+    "printed_page_end": 470,
+    "pdf_pages_reviewed": 41
+  },
+  "schema_status": "暫定・HQの正式TOC仕様との照合未実施",
+  "heading_policy": "日本語の大見出し・番号付き中見出し・疾患／主題見出し・明示的な病型別小見出しを収録。繰り返される特徴・症状・検査・治療などの汎用見出し、本文中のみの語句、図表キャプションは対象外。空白・番号の体裁は正規化。旧病名・分類表記は原本に準拠する。",
+  "question_linking": {
+    "status": "pending",
+    "source_question_file": null,
+    "question_count": null,
+    "verified_linked_question_count": 0,
+    "note": "第7章の既存問題ファイルを確認できないため、question_idsは空配列、question_countはnull（未確認）とする。0は実データ照合後に問題なしと判明した場合に限る。toc_idは目次用識別子であり、固定問題IDではない。親項目の問題数は照合後に配下を含むユニークな問題ID数として集計する。"
+  },
+  "heading_count": 235,
+  "items": [
+    {
+      "toc_id": "C07-TOC-001",
+      "level": 1,
+      "title": "精神および行動の障害",
+      "printed_page": 391,
+      "source_icd_label": "F00-F98",
+      "question_ids": [],
+      "question_count": null,
+      "link_status": "pending_question_data",
+      "children": [
+        {
+          "toc_id": "C07-TOC-002",
+          "level": 2,
+          "title": "1. 症状性を含む器質性精神障害",
+          "printed_page": 391,
+          "source_icd_label": "F00-F09",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-003",
+              "level": 3,
+              "title": "アルツハイマー病の認知症",
+              "printed_page": 391,
+              "source_icd_label": "F00.-*、G30.-†",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-004",
+              "level": 3,
+              "title": "血管性認知症",
+              "printed_page": 392,
+              "source_icd_label": "F01",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-005",
+                  "level": 4,
+                  "title": "1. 多発梗塞性認知症",
+                  "printed_page": 392,
+                  "source_icd_label": "F01.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-006",
+                  "level": 4,
+                  "title": "2. 皮質下血管性認知症",
+                  "printed_page": 392,
+                  "source_icd_label": "F01.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-007",
+              "level": 3,
+              "title": "他に分類されるその他の疾患の認知症",
+              "printed_page": 393,
+              "source_icd_label": "F02*",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-008",
+                  "level": 4,
+                  "title": "1. ピック病の認知症",
+                  "printed_page": 393,
+                  "source_icd_label": "G31.0†、F02.0*",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-009",
+                  "level": 4,
+                  "title": "2. クロイツフェルト・ヤコブ病の認知症",
+                  "printed_page": 393,
+                  "source_icd_label": "A81.0†、F02.1*",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-010",
+                  "level": 4,
+                  "title": "3. ハンチントン病の認知症",
+                  "printed_page": 393,
+                  "source_icd_label": "G10†、F02.2*",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-011",
+                  "level": 4,
+                  "title": "4. パーキンソン病の認知症",
+                  "printed_page": 393,
+                  "source_icd_label": "G20†、F02.3*",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-012",
+                  "level": 4,
+                  "title": "5. ヒト免疫不全ウイルス［HIV］病の認知症",
+                  "printed_page": 393,
+                  "source_icd_label": "B22.0†、F02.4*",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-013",
+              "level": 3,
+              "title": "せん妄、アルコールその他の精神作用物質によらないもの",
+              "printed_page": 394,
+              "source_icd_label": "F05",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-014",
+              "level": 3,
+              "title": "軽度認知障害",
+              "printed_page": 394,
+              "source_icd_label": "F06.7",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-015",
+          "level": 2,
+          "title": "2. 精神作用物質使用による精神および行動の障害",
+          "printed_page": 394,
+          "source_icd_label": "F10-F19",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-016",
+              "level": 3,
+              "title": "0. 急性中毒",
+              "printed_page": 394,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-017",
+              "level": 3,
+              "title": "1. 有害な使用",
+              "printed_page": 395,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-018",
+              "level": 3,
+              "title": "2. 依存症候群",
+              "printed_page": 395,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-019",
+              "level": 3,
+              "title": "3. 離脱状態",
+              "printed_page": 395,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-020",
+              "level": 3,
+              "title": "4. せん妄を伴う離脱状態",
+              "printed_page": 395,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-021",
+              "level": 3,
+              "title": "5. 精神病性障害",
+              "printed_page": 395,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-022",
+              "level": 3,
+              "title": "6. 健忘症候群",
+              "printed_page": 395,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-023",
+              "level": 3,
+              "title": "7. 残遺性および遅発性精神病性障害",
+              "printed_page": 396,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-024",
+              "level": 3,
+              "title": "薬物依存の治療法",
+              "printed_page": 396,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-025",
+              "level": 3,
+              "title": "アルコール依存の治療法",
+              "printed_page": 396,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-026",
+          "level": 2,
+          "title": "3. 統合失調症、統合失調症型障害および妄想性障害",
+          "printed_page": 397,
+          "source_icd_label": "F20-F29",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-027",
+              "level": 3,
+              "title": "統合失調症",
+              "printed_page": 397,
+              "source_icd_label": "F20",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-028",
+                  "level": 4,
+                  "title": "Bleulerの基本症状（Bleulerの4 A）",
+                  "printed_page": 397,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-029",
+                  "level": 4,
+                  "title": "Schneiderの一級症状",
+                  "printed_page": 397,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-030",
+              "level": 3,
+              "title": "統合失調症型障害",
+              "printed_page": 398,
+              "source_icd_label": "F21",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-031",
+              "level": 3,
+              "title": "持続性妄想性障害",
+              "printed_page": 398,
+              "source_icd_label": "F22",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-032",
+              "level": 3,
+              "title": "急性一過性精神病性障害",
+              "printed_page": 399,
+              "source_icd_label": "F23",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-033",
+              "level": 3,
+              "title": "感応性妄想性障害",
+              "printed_page": 399,
+              "source_icd_label": "F24",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-034",
+              "level": 3,
+              "title": "統合失調感情障害",
+              "printed_page": 400,
+              "source_icd_label": "F25",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-035",
+          "level": 2,
+          "title": "4. 気分［感情］障害",
+          "printed_page": 400,
+          "source_icd_label": "F30-F39",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-036",
+              "level": 3,
+              "title": "躁病エピソード",
+              "printed_page": 400,
+              "source_icd_label": "F30",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-037",
+                  "level": 4,
+                  "title": "1. 軽躁病",
+                  "printed_page": 400,
+                  "source_icd_label": "F30.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-038",
+                  "level": 4,
+                  "title": "2. 精神病症状を伴わない躁病",
+                  "printed_page": 401,
+                  "source_icd_label": "F30.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-039",
+              "level": 3,
+              "title": "双極性感情障害＜躁うつ病＞",
+              "printed_page": 401,
+              "source_icd_label": "F31",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-040",
+              "level": 3,
+              "title": "うつ病エピソード",
+              "printed_page": 402,
+              "source_icd_label": "F32",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-041",
+              "level": 3,
+              "title": "反復性うつ病性障害",
+              "printed_page": 402,
+              "source_icd_label": "F33",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-042",
+              "level": 3,
+              "title": "持続性気分［感情］障害",
+              "printed_page": 402,
+              "source_icd_label": "F34",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-043",
+                  "level": 4,
+                  "title": "1. 気分循環症",
+                  "printed_page": 403,
+                  "source_icd_label": "F34.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-044",
+                  "level": 4,
+                  "title": "2. 気分変調症",
+                  "printed_page": 403,
+                  "source_icd_label": "F34.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-045",
+          "level": 2,
+          "title": "5. 神経症性障害、ストレス関連障害および身体表現性障害",
+          "printed_page": 403,
+          "source_icd_label": "F40-F48",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-046",
+              "level": 3,
+              "title": "恐怖症性不安障害",
+              "printed_page": 403,
+              "source_icd_label": "F40",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-047",
+                  "level": 4,
+                  "title": "1. 広場恐怖（症）",
+                  "printed_page": 404,
+                  "source_icd_label": "F40.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-048",
+                  "level": 4,
+                  "title": "2. 社会恐怖",
+                  "printed_page": 404,
+                  "source_icd_label": "F40.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-049",
+                  "level": 4,
+                  "title": "3. 特定の［個別的］恐怖（症）",
+                  "printed_page": 405,
+                  "source_icd_label": "F40.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-050",
+              "level": 3,
+              "title": "その他の不安障害",
+              "printed_page": 405,
+              "source_icd_label": "F41",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-051",
+                  "level": 4,
+                  "title": "1. 恐慌性＜パニック＞障害［挿間性発作性不安］",
+                  "printed_page": 405,
+                  "source_icd_label": "F41.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-052",
+                  "level": 4,
+                  "title": "2. 全般性不安障害",
+                  "printed_page": 406,
+                  "source_icd_label": "F41.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-053",
+                  "level": 4,
+                  "title": "3. 混合性不安抑うつ障害",
+                  "printed_page": 406,
+                  "source_icd_label": "F41.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-054",
+              "level": 3,
+              "title": "強迫性障害＜強迫神経症＞",
+              "printed_page": 407,
+              "source_icd_label": "F42",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-055",
+              "level": 3,
+              "title": "重度ストレスへの反応および適応障害",
+              "printed_page": 407,
+              "source_icd_label": "F43",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-056",
+                  "level": 4,
+                  "title": "1. 急性ストレス反応",
+                  "printed_page": 407,
+                  "source_icd_label": "F43.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-057",
+                  "level": 4,
+                  "title": "2. 外傷後ストレス障害［PTSD］",
+                  "printed_page": 408,
+                  "source_icd_label": "F43.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-058",
+                  "level": 4,
+                  "title": "3. 適応障害",
+                  "printed_page": 408,
+                  "source_icd_label": "F43.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-059",
+              "level": 3,
+              "title": "解離性［転換性］障害",
+              "printed_page": 409,
+              "source_icd_label": "F44",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-060",
+                  "level": 4,
+                  "title": "1. 解離性健忘",
+                  "printed_page": 409,
+                  "source_icd_label": "F44.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-061",
+                  "level": 4,
+                  "title": "2. 解離性遁走＜フーグ＞",
+                  "printed_page": 410,
+                  "source_icd_label": "F44.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-062",
+                  "level": 4,
+                  "title": "3. 解離性昏迷",
+                  "printed_page": 410,
+                  "source_icd_label": "F44.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-063",
+                  "level": 4,
+                  "title": "4. トランスおよび憑依障害",
+                  "printed_page": 410,
+                  "source_icd_label": "F44.3",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-064",
+                  "level": 4,
+                  "title": "5. 解離性運動障害",
+                  "printed_page": 410,
+                  "source_icd_label": "F44.4",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-065",
+                  "level": 4,
+                  "title": "6. 解離性けいれん＜痙攣＞",
+                  "printed_page": 410,
+                  "source_icd_label": "F44.5",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-066",
+                  "level": 4,
+                  "title": "7. その他の解離性［転換性］障害",
+                  "printed_page": 411,
+                  "source_icd_label": "F44.8",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-067",
+              "level": 3,
+              "title": "身体表現性障害",
+              "printed_page": 411,
+              "source_icd_label": "F45",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-068",
+                  "level": 4,
+                  "title": "1. 身体化障害",
+                  "printed_page": 411,
+                  "source_icd_label": "F45.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-069",
+                  "level": 4,
+                  "title": "2. 心気障害",
+                  "printed_page": 411,
+                  "source_icd_label": "F45.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-070",
+                  "level": 4,
+                  "title": "3. 持続性身体表現性疼痛障害",
+                  "printed_page": 411,
+                  "source_icd_label": "F45.4",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-071",
+              "level": 3,
+              "title": "離人・現実感喪失症候群",
+              "printed_page": 412,
+              "source_icd_label": "F48.1",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-072",
+          "level": 2,
+          "title": "6. 生理的障害および身体的要因に関連した行動症候群",
+          "printed_page": 412,
+          "source_icd_label": "F50-F59",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-073",
+              "level": 3,
+              "title": "摂食障害",
+              "printed_page": 412,
+              "source_icd_label": "F50",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-074",
+                  "level": 4,
+                  "title": "1. 神経性無食欲症",
+                  "printed_page": 412,
+                  "source_icd_label": "F50.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-075",
+                  "level": 4,
+                  "title": "2. 神経性大食症",
+                  "printed_page": 413,
+                  "source_icd_label": "F50.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-076",
+              "level": 3,
+              "title": "非器質性睡眠障害",
+              "printed_page": 413,
+              "source_icd_label": "F51",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-077",
+                  "level": 4,
+                  "title": "1. 非器質性不眠症",
+                  "printed_page": 413,
+                  "source_icd_label": "F51.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-078",
+                  "level": 4,
+                  "title": "2. 非器質性過眠症",
+                  "printed_page": 413,
+                  "source_icd_label": "F51.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-079",
+                  "level": 4,
+                  "title": "3. 非器質性睡眠・覚醒スケジュール障害",
+                  "printed_page": 413,
+                  "source_icd_label": "F51.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-080",
+                  "level": 4,
+                  "title": "4. 睡眠時遊行症［夢遊病］",
+                  "printed_page": 414,
+                  "source_icd_label": "F51.3",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-081",
+                  "level": 4,
+                  "title": "5. 睡眠時驚愕症［夜驚症］",
+                  "printed_page": 414,
+                  "source_icd_label": "F51.4",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-082",
+          "level": 2,
+          "title": "7. 成人のパーソナリティおよび行動の障害",
+          "printed_page": 414,
+          "source_icd_label": "F60-F69",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-083",
+              "level": 3,
+              "title": "特定のパーソナリティ障害",
+              "printed_page": 414,
+              "source_icd_label": "F60",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-084",
+                  "level": 4,
+                  "title": "1. 妄想性パーソナリティ障害",
+                  "printed_page": 414,
+                  "source_icd_label": "F60.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-085",
+                  "level": 4,
+                  "title": "2. 統合失調症質パーソナリティ障害",
+                  "printed_page": 415,
+                  "source_icd_label": "F60.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-086",
+                  "level": 4,
+                  "title": "3. 非社会性パーソナリティ障害",
+                  "printed_page": 415,
+                  "source_icd_label": "F60.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-087",
+                  "level": 4,
+                  "title": "4. 情緒不安定性パーソナリティ障害",
+                  "printed_page": 416,
+                  "source_icd_label": "F60.3",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": [
+                    {
+                      "toc_id": "C07-TOC-088",
+                      "level": 5,
+                      "title": "1) 衝動型",
+                      "printed_page": 416,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-089",
+                      "level": 5,
+                      "title": "2) 境界型",
+                      "printed_page": 416,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "toc_id": "C07-TOC-090",
+                  "level": 4,
+                  "title": "5. 演技性パーソナリティ障害",
+                  "printed_page": 416,
+                  "source_icd_label": "F60.4",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-091",
+                  "level": 4,
+                  "title": "6. 強迫性パーソナリティ障害",
+                  "printed_page": 416,
+                  "source_icd_label": "F60.5",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-092",
+                  "level": 4,
+                  "title": "7. 不安性［回避性］パーソナリティ障害",
+                  "printed_page": 417,
+                  "source_icd_label": "F60.6",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-093",
+                  "level": 4,
+                  "title": "8. 依存性パーソナリティ障害",
+                  "printed_page": 417,
+                  "source_icd_label": "F60.7",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-094",
+                  "level": 4,
+                  "title": "パーソナリティ障害の治療",
+                  "printed_page": 418,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-095",
+              "level": 3,
+              "title": "習慣および衝動の障害",
+              "printed_page": 418,
+              "source_icd_label": "F63",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-096",
+                  "level": 4,
+                  "title": "1. 病的賭博",
+                  "printed_page": 418,
+                  "source_icd_label": "F63.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-097",
+                  "level": 4,
+                  "title": "2. 病的放火［放火癖］",
+                  "printed_page": 418,
+                  "source_icd_label": "F63.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-098",
+                  "level": 4,
+                  "title": "3. 病的窃盗［窃盗癖］",
+                  "printed_page": 418,
+                  "source_icd_label": "F63.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-099",
+                  "level": 4,
+                  "title": "4. 抜毛症",
+                  "printed_page": 418,
+                  "source_icd_label": "F63.3",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-100",
+              "level": 3,
+              "title": "性同一性障害",
+              "printed_page": 419,
+              "source_icd_label": "F64",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-101",
+                  "level": 4,
+                  "title": "小児＜児童＞期の性同一性障害",
+                  "printed_page": 419,
+                  "source_icd_label": "F64.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-102",
+              "level": 3,
+              "title": "性嗜好の障害",
+              "printed_page": 419,
+              "source_icd_label": "F65",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-103",
+          "level": 2,
+          "title": "8. 知的障害＜精神遅滞＞",
+          "printed_page": 419,
+          "source_icd_label": "F70-F79",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-104",
+              "level": 3,
+              "title": "軽度知的障害＜精神遅滞＞",
+              "printed_page": 419,
+              "source_icd_label": "F70",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-105",
+              "level": 3,
+              "title": "中等度知的障害＜精神遅滞＞",
+              "printed_page": 420,
+              "source_icd_label": "F71",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-106",
+              "level": 3,
+              "title": "重度知的障害＜精神遅滞＞",
+              "printed_page": 420,
+              "source_icd_label": "F72",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-107",
+              "level": 3,
+              "title": "最重度知的障害＜精神遅滞＞",
+              "printed_page": 420,
+              "source_icd_label": "F73",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-108",
+          "level": 2,
+          "title": "9. 心理的発達の障害",
+          "printed_page": 420,
+          "source_icd_label": "F80-F89",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-109",
+              "level": 3,
+              "title": "会話および言語の特異的発達障害",
+              "printed_page": 421,
+              "source_icd_label": "F80",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-110",
+              "level": 3,
+              "title": "学習能力の特異的発達障害",
+              "printed_page": 421,
+              "source_icd_label": "F81",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-111",
+              "level": 3,
+              "title": "広汎性発達障害",
+              "printed_page": 421,
+              "source_icd_label": "F84",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-112",
+                  "level": 4,
+                  "title": "1. 自閉症",
+                  "printed_page": 422,
+                  "source_icd_label": "F84.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-113",
+                  "level": 4,
+                  "title": "2. レット症候群",
+                  "printed_page": 422,
+                  "source_icd_label": "F84.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-114",
+                  "level": 4,
+                  "title": "3. アスペルガー症候群",
+                  "printed_page": 422,
+                  "source_icd_label": "F84.5",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-115",
+          "level": 2,
+          "title": "10. 小児＜児童＞期および青年期に通常発症する行動および情緒の障害",
+          "printed_page": 423,
+          "source_icd_label": "F90-F98",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-116",
+              "level": 3,
+              "title": "多動性障害",
+              "printed_page": 423,
+              "source_icd_label": "F90",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-117",
+              "level": 3,
+              "title": "行為障害",
+              "printed_page": 423,
+              "source_icd_label": "F91",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-118",
+              "level": 3,
+              "title": "チック障害",
+              "printed_page": 424,
+              "source_icd_label": "F95",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-119",
+              "level": 3,
+              "title": "音声性および多発運動性の両者を含むチック障害［ドゥラトゥーレット症候群］",
+              "printed_page": 424,
+              "source_icd_label": "F95.2",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "toc_id": "C07-TOC-120",
+      "level": 1,
+      "title": "神経系の疾患",
+      "printed_page": 425,
+      "source_icd_label": "G00-G99",
+      "question_ids": [],
+      "question_count": null,
+      "link_status": "pending_question_data",
+      "children": [
+        {
+          "toc_id": "C07-TOC-121",
+          "level": 2,
+          "title": "神経系の基礎知識",
+          "printed_page": 425,
+          "source_icd_label": null,
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-122",
+              "level": 3,
+              "title": "1) 中枢神経と末梢神経",
+              "printed_page": 425,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-123",
+              "level": 3,
+              "title": "2) 自律神経",
+              "printed_page": 425,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-124",
+              "level": 3,
+              "title": "3) 髄膜",
+              "printed_page": 425,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-125",
+              "level": 3,
+              "title": "4) 錐体路と錐体外路",
+              "printed_page": 425,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-126",
+              "level": 3,
+              "title": "5) 神経系の主な症状",
+              "printed_page": 425,
+              "source_icd_label": null,
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-127",
+                  "level": 4,
+                  "title": "（1）意識障害",
+                  "printed_page": 425,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-128",
+                  "level": 4,
+                  "title": "（2）運動麻痺",
+                  "printed_page": 426,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-129",
+                  "level": 4,
+                  "title": "（3）運動失調",
+                  "printed_page": 427,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-130",
+                  "level": 4,
+                  "title": "（4）不随意運動",
+                  "printed_page": 427,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-131",
+                  "level": 4,
+                  "title": "（5）歩行障害",
+                  "printed_page": 427,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-132",
+                  "level": 4,
+                  "title": "（6）言語障害",
+                  "printed_page": 427,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-133",
+                  "level": 4,
+                  "title": "（7）高次機能障害",
+                  "printed_page": 427,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-134",
+          "level": 2,
+          "title": "1. 中枢神経系の炎症性疾患",
+          "printed_page": 427,
+          "source_icd_label": "G00-G09",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-135",
+              "level": 3,
+              "title": "急性化膿性髄膜炎",
+              "printed_page": 427,
+              "source_icd_label": "G00",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-136",
+              "level": 3,
+              "title": "脳膿瘍",
+              "printed_page": 428,
+              "source_icd_label": "G06.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-137",
+          "level": 2,
+          "title": "2. 主に中枢神経を障害する系統萎縮症",
+          "printed_page": 429,
+          "source_icd_label": "G10-G13",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-138",
+              "level": 3,
+              "title": "ハンチントン［舞踏］病",
+              "printed_page": 429,
+              "source_icd_label": "G10",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-139",
+              "level": 3,
+              "title": "筋萎縮性側索硬化症",
+              "printed_page": 430,
+              "source_icd_label": "G12.2",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-140",
+          "level": 2,
+          "title": "3. 錐体外路障害および異常運動",
+          "printed_page": 431,
+          "source_icd_label": "G20-G26",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-141",
+              "level": 3,
+              "title": "パーキンソン病",
+              "printed_page": 431,
+              "source_icd_label": "G20-G22",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-142",
+          "level": 2,
+          "title": "4. 神経系のその他の変性疾患",
+          "printed_page": 432,
+          "source_icd_label": "G30-G32",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-143",
+              "level": 3,
+              "title": "アルツハイマー病",
+              "printed_page": 432,
+              "source_icd_label": "G30",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-144",
+          "level": 2,
+          "title": "5. 中枢神経系の脱髄疾患",
+          "printed_page": 433,
+          "source_icd_label": "G35-G37",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-145",
+              "level": 3,
+              "title": "多発性硬化症",
+              "printed_page": 433,
+              "source_icd_label": "G35",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-146",
+          "level": 2,
+          "title": "6. 挿間性および発作性障害",
+          "printed_page": 435,
+          "source_icd_label": "G40-G47",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-147",
+              "level": 3,
+              "title": "てんかん",
+              "printed_page": 435,
+              "source_icd_label": "G40-G41",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-148",
+              "level": 3,
+              "title": "てんかん重積",
+              "printed_page": 436,
+              "source_icd_label": "G41",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-149",
+          "level": 2,
+          "title": "7. 神経、神経根および神経そう＜叢＞の障害",
+          "printed_page": 437,
+          "source_icd_label": "G50-G59",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-150",
+              "level": 3,
+              "title": "三叉神経痛",
+              "printed_page": 437,
+              "source_icd_label": "G50.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-151",
+              "level": 3,
+              "title": "ベル麻痺",
+              "printed_page": 437,
+              "source_icd_label": "G51.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-152",
+              "level": 3,
+              "title": "手根管症候群",
+              "printed_page": 438,
+              "source_icd_label": "G56.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-153",
+          "level": 2,
+          "title": "8. 多発（性）ニューロパチ＜シ＞ーおよびその他の末梢神経系の障害",
+          "printed_page": 439,
+          "source_icd_label": "G60-G64",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-154",
+              "level": 3,
+              "title": "シャルコー・マリー・トゥース病［神経性進行性筋萎縮症］",
+              "printed_page": 439,
+              "source_icd_label": "G60.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-155",
+              "level": 3,
+              "title": "ギラン・バレー症候群［急性感染（後）性多発神経炎］",
+              "printed_page": 440,
+              "source_icd_label": "G61.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-156",
+          "level": 2,
+          "title": "9. 神経筋接合部および筋の疾患",
+          "printed_page": 441,
+          "source_icd_label": "G70-G73",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-157",
+              "level": 3,
+              "title": "重症筋無力症",
+              "printed_page": 441,
+              "source_icd_label": "G70.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-158",
+              "level": 3,
+              "title": "進行性筋ジストロフィー",
+              "printed_page": 443,
+              "source_icd_label": "G71.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-159",
+              "level": 3,
+              "title": "デュシェンヌ型筋ジストロフィー",
+              "printed_page": 444,
+              "source_icd_label": "G71.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-160",
+          "level": 2,
+          "title": "10. 脳性麻痺およびその他の麻痺性症候群",
+          "printed_page": 444,
+          "source_icd_label": "G80-G83",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-161",
+              "level": 3,
+              "title": "脳性［小児］麻痺",
+              "printed_page": 444,
+              "source_icd_label": "G80",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-162",
+          "level": 2,
+          "title": "11. 神経系のその他の障害",
+          "printed_page": 445,
+          "source_icd_label": "G90-G99",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-163",
+              "level": 3,
+              "title": "水頭症",
+              "printed_page": 445,
+              "source_icd_label": "G91",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-164",
+                  "level": 4,
+                  "title": "1. 交通性水頭症",
+                  "printed_page": 445,
+                  "source_icd_label": "G91.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-165",
+                  "level": 4,
+                  "title": "2. 閉塞性水頭症［非交通性水頭症］",
+                  "printed_page": 446,
+                  "source_icd_label": "G91.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-166",
+                  "level": 4,
+                  "title": "3. 正常圧水頭症",
+                  "printed_page": 446,
+                  "source_icd_label": "G91.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "toc_id": "C07-TOC-167",
+      "level": 1,
+      "title": "眼および付属器の疾患",
+      "printed_page": 447,
+      "source_icd_label": "H00-H59",
+      "question_ids": [],
+      "question_count": null,
+      "link_status": "pending_question_data",
+      "children": [
+        {
+          "toc_id": "C07-TOC-168",
+          "level": 2,
+          "title": "1. 眼瞼、涙器および眼窩の障害",
+          "printed_page": 447,
+          "source_icd_label": "H00-H06",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-169",
+              "level": 3,
+              "title": "麦粒腫および霰粒腫",
+              "printed_page": 447,
+              "source_icd_label": "H00",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-170",
+                  "level": 4,
+                  "title": "1. 麦粒腫",
+                  "printed_page": 447,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-171",
+                  "level": 4,
+                  "title": "2. 霰粒腫",
+                  "printed_page": 447,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-172",
+          "level": 2,
+          "title": "2. 結膜の障害",
+          "printed_page": 448,
+          "source_icd_label": "H10-H13",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-173",
+              "level": 3,
+              "title": "結膜炎",
+              "printed_page": 448,
+              "source_icd_label": "H10",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-174",
+                  "level": 4,
+                  "title": "1. 感染性結膜炎",
+                  "printed_page": 448,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": [
+                    {
+                      "toc_id": "C07-TOC-175",
+                      "level": 5,
+                      "title": "1) 流行性角結膜炎",
+                      "printed_page": 448,
+                      "source_icd_label": "H16.2（B30.0†、H19.2*）",
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-176",
+                      "level": 5,
+                      "title": "2) 咽頭結膜熱",
+                      "printed_page": 449,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-177",
+                      "level": 5,
+                      "title": "3) 急性出血性結膜炎",
+                      "printed_page": 449,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-178",
+                      "level": 5,
+                      "title": "4) 細菌性結膜炎",
+                      "printed_page": 449,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "toc_id": "C07-TOC-179",
+                  "level": 4,
+                  "title": "2. アレルギー性結膜炎",
+                  "printed_page": 449,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": [
+                    {
+                      "toc_id": "C07-TOC-180",
+                      "level": 5,
+                      "title": "1) 通年性アレルギー性結膜炎",
+                      "printed_page": 449,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-181",
+                      "level": 5,
+                      "title": "2) 季節性アレルギー性結膜炎",
+                      "printed_page": 449,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-182",
+                      "level": 5,
+                      "title": "3) 春季カタル",
+                      "printed_page": 450,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    }
+                  ]
+                },
+                {
+                  "toc_id": "C07-TOC-183",
+                  "level": 4,
+                  "title": "3. その他の結膜炎",
+                  "printed_page": 450,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": [
+                    {
+                      "toc_id": "C07-TOC-184",
+                      "level": 5,
+                      "title": "フリクテン性結膜炎",
+                      "printed_page": 450,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-185",
+          "level": 2,
+          "title": "3. 水晶体の障害",
+          "printed_page": 451,
+          "source_icd_label": "H25-H28",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-186",
+              "level": 3,
+              "title": "老人性白内障［加齢白内障］",
+              "printed_page": 451,
+              "source_icd_label": "H25",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-187",
+          "level": 2,
+          "title": "4. 脈絡膜および網膜の障害",
+          "printed_page": 452,
+          "source_icd_label": "H30-H36",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-188",
+              "level": 3,
+              "title": "裂孔原性網膜剥離",
+              "printed_page": 452,
+              "source_icd_label": "H33.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-189",
+          "level": 2,
+          "title": "5. 緑内障",
+          "printed_page": 453,
+          "source_icd_label": "H40-H42",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-190",
+              "level": 3,
+              "title": "緑内障",
+              "printed_page": 453,
+              "source_icd_label": "H40",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-191",
+                  "level": 4,
+                  "title": "1. 原発開放隅角緑内障",
+                  "printed_page": 453,
+                  "source_icd_label": "H40.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-192",
+                  "level": 4,
+                  "title": "2. 原発閉塞隅角緑内障",
+                  "printed_page": 454,
+                  "source_icd_label": "H40.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-193",
+                  "level": 4,
+                  "title": "3. 先天（性）緑内障",
+                  "printed_page": 455,
+                  "source_icd_label": "Q15.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-194",
+                  "level": 4,
+                  "title": "4. 続発緑内障",
+                  "printed_page": 455,
+                  "source_icd_label": "H40.3-H40.6",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-195",
+          "level": 2,
+          "title": "6. 硝子体および眼球の障害",
+          "printed_page": 456,
+          "source_icd_label": "H43-H45",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-196",
+              "level": 3,
+              "title": "硝子体の障害",
+              "printed_page": 456,
+              "source_icd_label": "H43",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-197",
+                  "level": 4,
+                  "title": "1. 硝子体脱出",
+                  "printed_page": 456,
+                  "source_icd_label": "H43.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-198",
+                  "level": 4,
+                  "title": "2. 硝子体出血",
+                  "printed_page": 456,
+                  "source_icd_label": "H43.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-199",
+                  "level": 4,
+                  "title": "3. 硝子体内結晶沈着および硝子体混濁",
+                  "printed_page": 456,
+                  "source_icd_label": "H43.2-H43.3",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-200",
+                  "level": 4,
+                  "title": "4. 硝子体のその他の障害",
+                  "printed_page": 457,
+                  "source_icd_label": "H43.8",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": [
+                    {
+                      "toc_id": "C07-TOC-201",
+                      "level": 5,
+                      "title": "1) 硝子体変性",
+                      "printed_page": 457,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-202",
+                      "level": 5,
+                      "title": "2) 後部硝子体剥離",
+                      "printed_page": 457,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-203",
+              "level": 3,
+              "title": "眼球の障害",
+              "printed_page": 457,
+              "source_icd_label": "H44",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-204",
+                  "level": 4,
+                  "title": "1. 化膿性眼内炎",
+                  "printed_page": 457,
+                  "source_icd_label": "H44.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-205",
+                  "level": 4,
+                  "title": "2. 交感性眼炎",
+                  "printed_page": 458,
+                  "source_icd_label": "H44.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-206",
+          "level": 2,
+          "title": "7. 視神経および視（覚）路の障害",
+          "printed_page": 458,
+          "source_icd_label": "H46-H48",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-207",
+              "level": 3,
+              "title": "視神経炎",
+              "printed_page": 458,
+              "source_icd_label": "H46",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-208",
+              "level": 3,
+              "title": "視神経［第2脳神経］および視（覚）路のその他の障害",
+              "printed_page": 459,
+              "source_icd_label": "H47",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-209",
+                  "level": 4,
+                  "title": "1. 虚血性視神経症",
+                  "printed_page": 459,
+                  "source_icd_label": "H47.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-210",
+                  "level": 4,
+                  "title": "2. 乳頭浮腫",
+                  "printed_page": 460,
+                  "source_icd_label": "H47.1",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-211",
+                  "level": 4,
+                  "title": "3. 視神経萎縮",
+                  "printed_page": 460,
+                  "source_icd_label": "H47.2",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": [
+                    {
+                      "toc_id": "C07-TOC-212",
+                      "level": 5,
+                      "title": "1) 単性視神経萎縮",
+                      "printed_page": 460,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    },
+                    {
+                      "toc_id": "C07-TOC-213",
+                      "level": 5,
+                      "title": "2) 炎症性視神経萎縮",
+                      "printed_page": 460,
+                      "source_icd_label": null,
+                      "question_ids": [],
+                      "question_count": null,
+                      "link_status": "pending_question_data",
+                      "children": []
+                    }
+                  ]
+                }
+              ]
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-214",
+          "level": 2,
+          "title": "8. 眼筋、眼球運動、調節および屈折の障害",
+          "printed_page": 461,
+          "source_icd_label": "H49-H52",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-215",
+              "level": 3,
+              "title": "麻痺性斜視",
+              "printed_page": 461,
+              "source_icd_label": "H49",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-216",
+              "level": 3,
+              "title": "その他の斜視",
+              "printed_page": 462,
+              "source_icd_label": "H50",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-217",
+                  "level": 4,
+                  "title": "1. 先天内斜視",
+                  "printed_page": 462,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-218",
+                  "level": 4,
+                  "title": "2. 調節性内斜視",
+                  "printed_page": 462,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-219",
+                  "level": 4,
+                  "title": "3. 間欠性外斜視",
+                  "printed_page": 463,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-220",
+                  "level": 4,
+                  "title": "4. 偽斜視",
+                  "printed_page": 463,
+                  "source_icd_label": null,
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "toc_id": "C07-TOC-221",
+      "level": 1,
+      "title": "耳および乳様突起の疾患",
+      "printed_page": 464,
+      "source_icd_label": "H60-H95",
+      "question_ids": [],
+      "question_count": null,
+      "link_status": "pending_question_data",
+      "children": [
+        {
+          "toc_id": "C07-TOC-222",
+          "level": 2,
+          "title": "1. 外耳疾患",
+          "printed_page": 464,
+          "source_icd_label": "H60-H62",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-223",
+              "level": 3,
+              "title": "外耳炎",
+              "printed_page": 464,
+              "source_icd_label": "H60",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-224",
+          "level": 2,
+          "title": "2. 中耳および乳様突起の疾患",
+          "printed_page": 464,
+          "source_icd_label": "H65-H75",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-225",
+              "level": 3,
+              "title": "化膿性中耳炎",
+              "printed_page": 464,
+              "source_icd_label": "H66",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": [
+                {
+                  "toc_id": "C07-TOC-226",
+                  "level": 4,
+                  "title": "1. 急性化膿性中耳炎",
+                  "printed_page": 465,
+                  "source_icd_label": "H66.0",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                },
+                {
+                  "toc_id": "C07-TOC-227",
+                  "level": 4,
+                  "title": "2. 慢性化膿性中耳炎",
+                  "printed_page": 465,
+                  "source_icd_label": "H66.3",
+                  "question_ids": [],
+                  "question_count": null,
+                  "link_status": "pending_question_data",
+                  "children": []
+                }
+              ]
+            },
+            {
+              "toc_id": "C07-TOC-228",
+              "level": 3,
+              "title": "非化膿性中耳炎",
+              "printed_page": 466,
+              "source_icd_label": "H65",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-229",
+              "level": 3,
+              "title": "中耳真珠腫（症）",
+              "printed_page": 466,
+              "source_icd_label": "H71",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-230",
+          "level": 2,
+          "title": "3. 内耳疾患",
+          "printed_page": 467,
+          "source_icd_label": "H80-H83",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-231",
+              "level": 3,
+              "title": "耳硬化症",
+              "printed_page": 467,
+              "source_icd_label": "H80",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-232",
+              "level": 3,
+              "title": "メニエール病",
+              "printed_page": 468,
+              "source_icd_label": "H81.0",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            },
+            {
+              "toc_id": "C07-TOC-233",
+              "level": 3,
+              "title": "良性発作性頭位眩暈症",
+              "printed_page": 469,
+              "source_icd_label": "H82",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        },
+        {
+          "toc_id": "C07-TOC-234",
+          "level": 2,
+          "title": "4. 耳のその他の障害",
+          "printed_page": 469,
+          "source_icd_label": "H90-H95",
+          "question_ids": [],
+          "question_count": null,
+          "link_status": "pending_question_data",
+          "children": [
+            {
+              "toc_id": "C07-TOC-235",
+              "level": 3,
+              "title": "突発性難聴（特発性）",
+              "printed_page": 469,
+              "source_icd_label": "H91.2",
+              "question_ids": [],
+              "question_count": null,
+              "link_status": "pending_question_data",
+              "children": []
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

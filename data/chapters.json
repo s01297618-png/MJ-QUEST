@@ -1,0 +1,56 @@
+{
+  "project": "MJ Quest",
+  "schema_version": "HQ-1.00-draft",
+  "question_count": 625,
+  "chapters": [
+    {
+      "chapter": 8,
+      "path": "data/c08/manifest.json",
+      "counts": {
+        "A": 270,
+        "B": 270,
+        "C": 69,
+        "D": 96,
+        "E": 270,
+        "F": 270,
+        "G": 153
+      },
+      "source_zip": "MJQuest_C08_AG_GitHub_Deploy_V001.zip",
+      "original_A_included": false,
+      "publication_approved": false
+    },
+    {
+      "chapter": 9,
+      "path": "data/c09/manifest.json",
+      "counts": {
+        "A": 250,
+        "B": 250,
+        "C": 114,
+        "D": 163,
+        "E": 250,
+        "F": 250,
+        "G": 147
+      },
+      "source_zip": "MJ_Quest_C09_AG_V001_GitHub (1).zip",
+      "original_A_included": false,
+      "publication_approved": false
+    },
+    {
+      "chapter": 10,
+      "path": "data/c10/manifest.json",
+      "counts": {
+        "A": 105,
+        "B": 105,
+        "C": 71,
+        "D": 68,
+        "E": 105,
+        "F": 105,
+        "G": 49
+      },
+      "source_zip": "MJQuest_C10_A-G_p690-732_105_V001_GitHub.zip",
+      "original_A_included": true,
+      "publication_approved": false
+    }
+  ],
+  "publication_approved": false
+}
