@@ -1,0 +1,179 @@
+{
+  "items": [
+    {
+      "id": "esophagus",
+      "chapter": 9,
+      "title": "食道炎・食道裂孔ヘルニアなど",
+      "start": 589,
+      "end": 599,
+      "ranges": [
+        [
+          589,
+          590
+        ],
+        [
+          598,
+          599
+        ],
+        [
+          590,
+          590
+        ],
+        [
+          595,
+          596
+        ]
+      ],
+      "tags": [
+        "食道炎",
+        "逆流性食道炎",
+        "食道裂孔ヘルニア",
+        "アカラシア",
+        "マロリー・ワイス症候群",
+        "急性胃炎",
+        "慢性胃炎"
+      ],
+      "question_ids": [
+        "09-589-01",
+        "09-589-02",
+        "09-589-03",
+        "09-589-04",
+        "09-589-05",
+        "09-591-02",
+        "09-597-04",
+        "09-597-05",
+        "09-595-01",
+        "09-595-02",
+        "09-595-03"
+      ],
+      "path": "data/materials/esophagus/standard.pdf",
+      "levels": {
+        "standard": {
+          "path": "data/materials/esophagus/standard.pdf",
+          "pages": [
+            "data/materials/esophagus/standard-1.webp",
+            "data/materials/esophagus/standard-2.webp",
+            "data/materials/esophagus/standard-3.webp",
+            "data/materials/esophagus/standard-4.webp"
+          ]
+        }
+      },
+      "video_url": null
+    },
+    {
+      "id": "ulcer",
+      "chapter": 9,
+      "title": "胃・十二指腸潰瘍",
+      "start": 592,
+      "end": 594,
+      "ranges": [
+        [
+          592,
+          594
+        ]
+      ],
+      "tags": [
+        "胃潰瘍",
+        "十二指腸潰瘍",
+        "消化性潰瘍"
+      ],
+      "question_ids": [
+        "09-591-03",
+        "09-591-04",
+        "09-591-05",
+        "09-593-01",
+        "09-593-02",
+        "09-593-03",
+        "09-593-04",
+        "09-593-05"
+      ],
+      "path": "data/materials/ulcer/standard.pdf",
+      "levels": {
+        "standard": {
+          "path": "data/materials/ulcer/standard.pdf",
+          "pages": [
+            "data/materials/ulcer/standard-1.webp",
+            "data/materials/ulcer/standard-2.webp"
+          ]
+        }
+      },
+      "video_url": null
+    },
+    {
+      "id": "ibd",
+      "chapter": 9,
+      "title": "クローン病・潰瘍性大腸炎",
+      "start": 599,
+      "end": 602,
+      "ranges": [
+        [
+          599,
+          602
+        ]
+      ],
+      "tags": [
+        "クローン病",
+        "潰瘍性大腸炎"
+      ],
+      "question_ids": [
+        "09-599-01",
+        "09-599-02",
+        "09-599-03",
+        "09-599-04",
+        "09-599-05",
+        "09-601-01",
+        "09-601-02",
+        "09-601-03",
+        "09-601-04",
+        "09-601-05"
+      ],
+      "path": "data/materials/ibd/standard.pdf",
+      "levels": {
+        "standard": {
+          "path": "data/materials/ibd/standard.pdf",
+          "pages": [
+            "data/materials/ibd/standard-1.webp",
+            "data/materials/ibd/standard-2.webp"
+          ]
+        }
+      },
+      "video_url": null
+    },
+    {
+      "id": "ileus",
+      "chapter": 9,
+      "title": "イレウス・腸重積",
+      "start": 604,
+      "end": 605,
+      "ranges": [
+        [
+          604,
+          605
+        ]
+      ],
+      "tags": [
+        "腸閉塞",
+        "イレウス",
+        "腸重積"
+      ],
+      "question_ids": [
+        "09-603-03",
+        "09-603-04",
+        "09-603-05",
+        "09-605-01",
+        "09-605-02",
+        "09-605-03"
+      ],
+      "path": "data/materials/ileus/standard.pdf",
+      "levels": {
+        "standard": {
+          "path": "data/materials/ileus/standard.pdf",
+          "pages": [
+            "data/materials/ileus/standard-1.webp"
+          ]
+        }
+      },
+      "video_url": null
+    }
+  ]
+}
