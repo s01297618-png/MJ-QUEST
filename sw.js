@@ -1,4 +1,4 @@
-const CORE='mjclassroom-v017-core';
+const CORE='mjclassroom-v018-core';
 const FONTS='mjclassroom-fonts-v1';
 const BASE=new URL('./',self.location.href);
 const abs=p=>new URL(p,BASE).href;
