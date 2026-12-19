@@ -1,4 +1,4 @@
-"""Build catalog and bounded-viewer previews. A bad PDF never blocks other PDFs."""
+"""Build catalog and bounded-viewer previews. PDF and HTML catalog; same-stem documents share one level."""
 import argparse, hashlib, json, re, unicodedata, shutil, subprocess
 from pathlib import Path
 import fitz
@@ -108,18 +108,44 @@ def build(root):
     ranges=chapter_ranges(root); groups=[]; diagnostics=[]; detected=0
     for dirname,level in LEVELS.items():
         folder=root/ROOT/dirname
-        for pdf in sorted(folder.rglob("*")):
-            if not pdf.is_file() or pdf.suffix.lower()!=".pdf": continue
-            detected+=1; rel=pdf.relative_to(root).as_posix()
+        pairs={}
+        for file in sorted(folder.rglob("*")):
+            if not file.is_file() or file.suffix.lower() not in (".pdf",".html",".htm"): continue
+            detected+=1
+            # Only exact same stem (and folder) pairs; never merge different diseases on format alone.
+            key=(file.parent,unicodedata.normalize("NFC",file.stem))
+            fmt="pdf" if file.suffix.lower()==".pdf" else "html"
+            if fmt in pairs.get(key,{}):
+                diagnostics.append({"path":file.relative_to(root).as_posix(),"status":"held","message":"同じ形式の重複ファイル"});continue
+            pairs.setdefault(key,{})[fmt]=file
+        for files in pairs.values():
+            source=files.get("pdf") or files["html"]
+            rel=source.relative_to(root).as_posix()
             try:
-                ch,spans,title=parse(pdf,ranges)
+                ch,spans,title=parse(source,ranges)
             except Exception as e:
-                diagnostics.append({"path":rel,"status":"held","message":str(e)}); continue
-            try: pages,warnings=previews(root,pdf)
-            except Exception as e: pages=[]; warnings=[f"プレビュー生成不可: {e}"]
+                for file in files.values():diagnostics.append({"path":file.relative_to(root).as_posix(),"status":"held","message":str(e)})
+                continue
+            pages=[];warnings=[];formats={}
+            if "pdf" in files:
+                pdf=files["pdf"]
+                formats["pdf"]={"path":pdf.relative_to(root).as_posix()}
+                try: pages,warnings=previews(root,pdf)
+                except Exception as e: warnings=[f"プレビュー生成不可: {e}"]
+                formats["pdf"]["pages"]=pages
+            if "html" in files:
+                hf=files["html"]
+                try:
+                    raw=hf.read_text(encoding="utf-8-sig")
+                    if not raw.strip():raise ValueError("HTMLファイルが空です")
+                    formats["html"]={"path":hf.relative_to(root).as_posix()}
+                except Exception as e:
+                    diagnostics.append({"path":hf.relative_to(root).as_posix(),"status":"held","message":str(e)})
+            if not formats:continue
+            rel=(formats.get("pdf") or formats["html"])["path"]
             if ch in ranges and not all(ranges[ch][0]<=a<=b<=ranges[ch][1] for a,b in spans):
                 warnings.append("収録済みの章ページ範囲外。問題未収録の可能性")
-            entry={"path":rel,"pages":pages,"title":title,"ranges":spans}
+            entry={"path":rel,"pages":pages,"title":title,"ranges":spans,"formats":formats}
             # Anchor to the first (normally STANDARD) title/range, not transitive overlap.
             matches=[(score(title,g["title"]),g) for g in groups if g["chapter"]==ch and (overlap(spans,g["_anchor"]) or (norm(title)==norm(g["title"]) and nearby(spans,g["_anchor"]))) and score(title,g["title"])>0]
             matches.sort(key=lambda x:x[0],reverse=True)
@@ -140,10 +166,10 @@ def build(root):
     for g in groups:
         g.pop("_anchor"); g["start"]=g["ranges"][0][0]; g["end"]=g["ranges"][-1][1]
     groups.sort(key=lambda g:(g["chapter"],g["start"],g["end"],g["title"],g["id"]))
-    registered=sum(len(g["levels"]) for g in groups)
+    registered=sum(len(l["formats"]) for g in groups for l in g["levels"].values())
     output=root/"data/materials-auto.json"; output.parent.mkdir(parents=True,exist_ok=True)
-    output.write_text(json.dumps({"schema_version":2,"detected":detected,"registered":registered,"diagnostics":diagnostics,"items":groups},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
-    print(f"教材 {len(groups)}項目 / PDF {registered}/{detected}件 / 注意・保留 {len(diagnostics)}件")
+    output.write_text(json.dumps({"schema_version":3,"detected":detected,"registered":registered,"diagnostics":diagnostics,"items":groups},ensure_ascii=False,indent=2)+"\n",encoding="utf-8")
+    print(f"教材 {len(groups)}項目 / PDF・HTML {registered}/{detected}件 / 注意・保留 {len(diagnostics)}件")
     for d in diagnostics: print(f"{d['status']}: {d['path']}: {d['message']}")
 if __name__=="__main__":
     parser=argparse.ArgumentParser(); parser.add_argument("--root",type=Path,default=Path("."))
